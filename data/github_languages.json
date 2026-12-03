@@ -1,8 +1,8 @@
 {
   "source": "github-languages",
-  "generated_at": "2026-12-02T01:15:29.940Z",
+  "generated_at": "2026-12-03T06:16:28.891Z",
   "totals": {
-    "JavaScript": 245646,
+    "JavaScript": 244723,
     "HTML": 105643,
     "CSS": 45772,
     "PowerShell": 77811,
@@ -13,7 +13,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 245646
+      "bytes": 244723
     },
     {
       "name": "HTML",
