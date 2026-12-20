@@ -1,8 +1,15 @@
 {
   "source": "github-commits",
-  "generated_at": "2026-12-19T20:53:21.683Z",
+  "generated_at": "2026-12-20T03:43:20.953Z",
   "total": 12,
   "items": [
+    {
+      "repo": "maniat1k",
+      "repoType": "principal",
+      "message": "Simplify profile and highlight active open source projects",
+      "date": "2026-12-19T20:59:39Z",
+      "url": "https://github.com/maniat1k/maniat1k/commit/e8b79635027959f0e3cacfc0180d358c6f52a599"
+    },
     {
       "repo": "maniat1k",
       "repoType": "principal",
@@ -79,13 +86,6 @@
       "message": "1er reset del proyecto",
       "date": "2026-06-24T12:50:35Z",
       "url": "https://github.com/maniat1k/Clean_windows/commit/f4aafe3ffdbe7b5be17342d3d695aa006c54bb37"
-    },
-    {
-      "repo": "maniat1k",
-      "repoType": "principal",
-      "message": "Revise README structure and update tool icons",
-      "date": "2026-06-10T19:47:14Z",
-      "url": "https://github.com/maniat1k/maniat1k/commit/10fa9c5c06d6da3b1ee55404316e9c3e197f9b32"
     }
   ]
 }
