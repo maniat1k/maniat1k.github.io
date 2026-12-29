@@ -1,8 +1,36 @@
 {
   "source": "github-commits",
-  "generated_at": "2026-12-28T15:37:45.235Z",
+  "generated_at": "2026-12-29T01:29:39.752Z",
   "total": 12,
   "items": [
+    {
+      "repo": "maniat1k-brand",
+      "repoType": "historico",
+      "message": "Add original avatar expression pack on yellow",
+      "date": "2026-12-28T22:55:01Z",
+      "url": "https://github.com/maniat1k/maniat1k-brand/commit/604cd3b853d12277189408840981296f6546974a"
+    },
+    {
+      "repo": "maniat1k-brand",
+      "repoType": "historico",
+      "message": "Add original avatar expression pack on white",
+      "date": "2026-12-28T22:52:18Z",
+      "url": "https://github.com/maniat1k/maniat1k-brand/commit/190234668f04beff9983198fdf505870c4894cca"
+    },
+    {
+      "repo": "maniat1k-brand",
+      "repoType": "historico",
+      "message": "Add optional minimalist expression pack (Vol. 01)",
+      "date": "2026-12-28T22:49:24Z",
+      "url": "https://github.com/maniat1k/maniat1k-brand/commit/f8a1c5bec343f6ee80c65735a66118c9a00618c6"
+    },
+    {
+      "repo": "maniat1k-brand",
+      "repoType": "historico",
+      "message": "Add optional minimalist avatar proposal (01)",
+      "date": "2026-12-28T22:44:57Z",
+      "url": "https://github.com/maniat1k/maniat1k-brand/commit/f0733a5d50e9af434d1fe8b88bf246e0e5e3921c"
+    },
     {
       "repo": "maniat1k",
       "repoType": "principal",
@@ -58,34 +86,6 @@
       "message": "Add Ko-fi username for funding",
       "date": "2026-07-08T19:35:56Z",
       "url": "https://github.com/maniat1k/wintop/commit/e938f6275a06ea47785aa9a9cee63fcf6e79b950"
-    },
-    {
-      "repo": "maniat1k",
-      "repoType": "principal",
-      "message": "Update Ko-fi link in README",
-      "date": "2026-07-08T14:35:37Z",
-      "url": "https://github.com/maniat1k/maniat1k/commit/db42174ddbcad38ab837bb2e27e6e9db1120efc2"
-    },
-    {
-      "repo": "maniat1k",
-      "repoType": "principal",
-      "message": "Remove YouTube link from README",
-      "date": "2026-07-08T14:26:12Z",
-      "url": "https://github.com/maniat1k/maniat1k/commit/98fe36ee32eeaa34d69db11d9f33f65ca8e2dd59"
-    },
-    {
-      "repo": "wintop",
-      "repoType": "principal",
-      "message": "feat: agrega monitorización de red (Wi-Fi/Ethernet y subida/bajada)",
-      "date": "2026-06-24T16:27:39Z",
-      "url": "https://github.com/maniat1k/wintop/commit/48cbc4ffba21f5adcc4e1bcaee0b4d4445a3537c"
-    },
-    {
-      "repo": "Clean_windows",
-      "repoType": "principal",
-      "message": "1er reset del proyecto",
-      "date": "2026-06-24T12:50:35Z",
-      "url": "https://github.com/maniat1k/Clean_windows/commit/f4aafe3ffdbe7b5be17342d3d695aa006c54bb37"
     }
   ]
 }
