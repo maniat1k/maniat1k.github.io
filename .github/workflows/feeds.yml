@@ -1,4 +1,5 @@
 name: Refresh Site Data
+# Segunda captura aislada para validar movimientos del Radar.
 
 on:
   workflow_dispatch:
