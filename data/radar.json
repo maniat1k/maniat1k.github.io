@@ -1,8 +1,8 @@
 {
   "version": 1,
   "license_policy": "osi-recognized-v1",
-  "generated_at": "2027-01-01T17:52:29.026Z",
-  "previous_at": null,
+  "generated_at": "2027-01-01T17:54:11.770Z",
+  "previous_at": "2027-01-01T17:52:29.026Z",
   "categories": [
     {
       "id": "agents",
@@ -34,7 +34,7 @@
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 333009,
+        "stars": 333010,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
@@ -42,7 +42,7 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 15
+        "starDelta": 1
       },
       {
         "name": "deepseek-ai/deepseek-harness",
@@ -55,7 +55,7 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 11
+        "starDelta": 0
       },
       {
         "name": "NousResearch/hermes-agent",
@@ -68,12 +68,12 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 9
+        "starDelta": 0
       },
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 229570,
+        "stars": 229575,
         "license": "MIT",
         "created": "2026-03-17T03:28:57Z",
         "owner": "stablyai",
@@ -81,7 +81,7 @@
         "rank": 4,
         "previousRank": 4,
         "rankDelta": 0,
-        "starDelta": 71
+        "starDelta": 5
       },
       {
         "name": "firecrawl/firecrawl",
@@ -94,12 +94,12 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 48
+        "starDelta": 0
       },
       {
         "name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 223690,
+        "stars": 223691,
         "license": "MIT",
         "created": "2026-06-12T00:52:37Z",
         "owner": "DietrichGebert",
@@ -107,7 +107,7 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 40
+        "starDelta": 1
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
@@ -125,7 +125,7 @@
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 167943,
+        "stars": 167945,
         "license": "Apache-2.0",
         "created": "2026-04-03T15:49:07Z",
         "owner": "Graphify-Labs",
@@ -133,7 +133,7 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": 22
+        "starDelta": 2
       },
       {
         "name": "langchain-ai/langchain",
@@ -146,7 +146,7 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 0
       },
       {
         "name": "garrytan/gstack",
@@ -159,14 +159,14 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": 3
+        "starDelta": 0
       }
     ],
     "devtools": [
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 333009,
+        "stars": 333010,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
@@ -174,12 +174,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 15
+        "starDelta": 1
       },
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 229570,
+        "stars": 229575,
         "license": "MIT",
         "created": "2026-03-17T03:28:57Z",
         "owner": "stablyai",
@@ -187,12 +187,12 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 71
+        "starDelta": 5
       },
       {
         "name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 223690,
+        "stars": 223691,
         "license": "MIT",
         "created": "2026-06-12T00:52:37Z",
         "owner": "DietrichGebert",
@@ -200,12 +200,12 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 40
+        "starDelta": 1
       },
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 167943,
+        "stars": 167945,
         "license": "Apache-2.0",
         "created": "2026-04-03T15:49:07Z",
         "owner": "Graphify-Labs",
@@ -213,7 +213,7 @@
         "rank": 4,
         "previousRank": 4,
         "rankDelta": 0,
-        "starDelta": 22
+        "starDelta": 2
       },
       {
         "name": "openai/codex",
@@ -226,12 +226,12 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 9
+        "starDelta": 0
       },
       {
         "name": "tt-a1i/archify",
         "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
-        "stars": 116682,
+        "stars": 116683,
         "license": "Apache-2.0",
         "created": "2026-04-15T05:27:37Z",
         "owner": "tt-a1i",
@@ -239,7 +239,7 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 33
+        "starDelta": 1
       },
       {
         "name": "OpenHands/OpenHands",
@@ -252,7 +252,7 @@
         "rank": 7,
         "previousRank": 7,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 0
       },
       {
         "name": "puppeteer/puppeteer",
@@ -265,12 +265,12 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 0
       },
       {
         "name": "rtk-ai/rtk",
         "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-        "stars": 92089,
+        "stars": 92090,
         "license": "Apache-2.0",
         "created": "2026-01-22T16:54:16Z",
         "owner": "rtk-ai",
@@ -278,7 +278,7 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": 4
+        "starDelta": 1
       },
       {
         "name": "ComposioHQ/awesome-claude-skills",
@@ -291,7 +291,7 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": -1
+        "starDelta": 0
       }
     ],
     "devops": [
@@ -306,7 +306,7 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 15
+        "starDelta": 0
       },
       {
         "name": "bregman-arie/devops-exercises",
@@ -332,7 +332,7 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": -1
+        "starDelta": 0
       },
       {
         "name": "binhnguyennus/awesome-scalability",
@@ -438,7 +438,7 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 59
+        "starDelta": 0
       },
       {
         "name": "trimstray/the-book-of-secret-knowledge",
@@ -451,7 +451,7 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 15
+        "starDelta": 0
       },
       {
         "name": "clash-verge-rev/clash-verge-rev",
@@ -464,7 +464,7 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 7
+        "starDelta": 0
       },
       {
         "name": "jlevy/the-art-of-command-line",
@@ -490,7 +490,7 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 7
+        "starDelta": 0
       },
       {
         "name": "sherlock-project/sherlock",
@@ -503,7 +503,7 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 3
+        "starDelta": 0
       },
       {
         "name": "nodejs/node",
@@ -542,7 +542,7 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": -1
+        "starDelta": 0
       },
       {
         "name": "ventoy/Ventoy",
@@ -555,7 +555,7 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 0
       }
     ],
     "data": [
@@ -570,7 +570,7 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 0
       },
       {
         "name": "variety/variety",
@@ -702,12 +702,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 59
+        "starDelta": 0
       },
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 333009,
+        "stars": 333010,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
@@ -715,7 +715,7 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 14
+        "starDelta": 1
       },
       {
         "name": "n8n-io/n8n",
@@ -728,7 +728,7 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 9
+        "starDelta": 0
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
@@ -746,7 +746,7 @@
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 167943,
+        "stars": 167945,
         "license": "Apache-2.0",
         "created": "2026-04-03T15:49:07Z",
         "owner": "Graphify-Labs",
@@ -754,7 +754,7 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 22
+        "starDelta": 2
       },
       {
         "name": "farion1231/cc-switch",
@@ -767,7 +767,7 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 5
+        "starDelta": 0
       },
       {
         "name": "langgenius/dify",
@@ -780,7 +780,7 @@
         "rank": 7,
         "previousRank": 7,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 0
       },
       {
         "name": "open-webui/open-webui",
@@ -793,7 +793,7 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 0
       },
       {
         "name": "Snailclimb/JavaGuide",
@@ -819,7 +819,7 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": 15
+        "starDelta": 0
       }
     ],
     "all": [
@@ -832,22 +832,22 @@
         "owner": "morluto",
         "ownerType": "User",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 333009,
+        "stars": 333010,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
         "ownerType": "User",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 1
       },
       {
         "name": "deepseek-ai/deepseek-harness",
@@ -858,9 +858,9 @@
         "owner": "deepseek-ai",
         "ownerType": "Organization",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "trimstray/the-book-of-secret-knowledge",
@@ -871,22 +871,22 @@
         "owner": "trimstray",
         "ownerType": "User",
         "rank": 4,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 4,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 229570,
+        "stars": 229575,
         "license": "MIT",
         "created": "2026-03-17T03:28:57Z",
         "owner": "stablyai",
         "ownerType": "Organization",
         "rank": 5,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 5,
+        "rankDelta": 0,
+        "starDelta": 5
       },
       {
         "name": "firecrawl/firecrawl",
@@ -897,22 +897,22 @@
         "owner": "firecrawl",
         "ownerType": "Organization",
         "rank": 6,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 6,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 223690,
+        "stars": 223691,
         "license": "MIT",
         "created": "2026-06-12T00:52:37Z",
         "owner": "DietrichGebert",
         "ownerType": "User",
         "rank": 7,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 7,
+        "rankDelta": 0,
+        "starDelta": 1
       },
       {
         "name": "clash-verge-rev/clash-verge-rev",
@@ -923,22 +923,22 @@
         "owner": "clash-verge-rev",
         "ownerType": "Organization",
         "rank": 8,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 8,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 167943,
+        "stars": 167945,
         "license": "Apache-2.0",
         "created": "2026-04-03T15:49:07Z",
         "owner": "Graphify-Labs",
         "ownerType": "Organization",
         "rank": 9,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 9,
+        "rankDelta": 0,
+        "starDelta": 2
       },
       {
         "name": "farion1231/cc-switch",
@@ -949,16 +949,16 @@
         "owner": "farion1231",
         "ownerType": "User",
         "rank": 10,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 10,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ],
     "emerging": [
       {
         "name": "BaaRai/ARTEX",
         "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
-        "stars": 61632,
+        "stars": 61634,
         "license": "AGPL-3.0",
         "created": "2026-10-08T21:14:39Z",
         "owner": "BaaRai",
@@ -966,12 +966,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 40
+        "starDelta": 2
       },
       {
         "name": "walidboulanouar/freefall",
         "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-        "stars": 48657,
+        "stars": 48658,
         "license": "MIT",
         "created": "2026-12-15T00:03:35Z",
         "owner": "walidboulanouar",
@@ -979,7 +979,7 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 15
+        "starDelta": 1
       },
       {
         "name": "wrong-nebula/sculta",
@@ -992,7 +992,7 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 23
+        "starDelta": 0
       },
       {
         "name": "tangency-labs/solidcraft",
@@ -1005,7 +1005,7 @@
         "rank": 4,
         "previousRank": 4,
         "rankDelta": 0,
-        "starDelta": 4
+        "starDelta": 0
       },
       {
         "name": "ersinkoc/phonebox",
@@ -1018,7 +1018,7 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 15
+        "starDelta": 0
       },
       {
         "name": "LewisOrton/tailremote",
@@ -1031,12 +1031,12 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 10
+        "starDelta": 0
       },
       {
         "name": "libracoder/kiri",
         "description": "A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
-        "stars": 19997,
+        "stars": 19998,
         "license": "Apache-2.0",
         "created": "2026-11-02T16:11:30Z",
         "owner": "libracoder",
@@ -1044,7 +1044,7 @@
         "rank": 7,
         "previousRank": 7,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 1
       },
       {
         "name": "erkamyaman/rust-anything",
@@ -1057,7 +1057,7 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": 3
+        "starDelta": 0
       },
       {
         "name": "l0ng-ai/openidea",
@@ -1070,7 +1070,7 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 0
       },
       {
         "name": "horizon-rust/horizon",
@@ -1083,14 +1083,14 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 0
       }
     ],
     "watch": [
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 229570,
+        "stars": 229575,
         "license": "MIT",
         "created": "2026-03-17T03:28:57Z",
         "owner": "stablyai",
@@ -1098,7 +1098,7 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 71
+        "starDelta": 5
       },
       {
         "name": "openai/codex",
@@ -1111,7 +1111,7 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 9
+        "starDelta": 0
       },
       {
         "name": "t8y2/dbx",
@@ -1124,13 +1124,299 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 0
       }
     ]
   },
-  "rising": [],
-  "accelerating": [],
-  "falling": [],
+  "rising": [
+    {
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 229575,
+      "license": "MIT",
+      "created": "2026-03-17T03:28:57Z",
+      "owner": "stablyai",
+      "ownerType": "Organization",
+      "rank": 5,
+      "previousRank": 5,
+      "rankDelta": 0,
+      "starDelta": 5
+    },
+    {
+      "name": "Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 167945,
+      "license": "Apache-2.0",
+      "created": "2026-04-03T15:49:07Z",
+      "owner": "Graphify-Labs",
+      "ownerType": "Organization",
+      "rank": 9,
+      "previousRank": 9,
+      "rankDelta": 0,
+      "starDelta": 2
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+      "stars": 61634,
+      "license": "AGPL-3.0",
+      "created": "2026-10-08T21:14:39Z",
+      "owner": "BaaRai",
+      "ownerType": "User",
+      "rank": 60,
+      "previousRank": 60,
+      "rankDelta": 0,
+      "starDelta": 2
+    },
+    {
+      "name": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 333010,
+      "license": "MIT",
+      "created": "2026-01-18T00:51:51Z",
+      "owner": "affaan-m",
+      "ownerType": "User",
+      "rank": 2,
+      "previousRank": 2,
+      "rankDelta": 0,
+      "starDelta": 1
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 223691,
+      "license": "MIT",
+      "created": "2026-06-12T00:52:37Z",
+      "owner": "DietrichGebert",
+      "ownerType": "User",
+      "rank": 7,
+      "previousRank": 7,
+      "rankDelta": 0,
+      "starDelta": 1
+    },
+    {
+      "name": "Leonxlnx/taste-skill",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "stars": 136201,
+      "license": "MIT",
+      "created": "2026-02-19T21:44:05Z",
+      "owner": "Leonxlnx",
+      "ownerType": "User",
+      "rank": 17,
+      "previousRank": 17,
+      "rankDelta": 0,
+      "starDelta": 1
+    },
+    {
+      "name": "browser-use/browser-use",
+      "description": "Stealth browser infrastructure for AI agents.",
+      "stars": 124826,
+      "license": "MIT",
+      "created": "2024-10-31T16:00:56Z",
+      "owner": "browser-use",
+      "ownerType": "Organization",
+      "rank": 22,
+      "previousRank": 22,
+      "rankDelta": 0,
+      "starDelta": 1
+    },
+    {
+      "name": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+      "stars": 116683,
+      "license": "Apache-2.0",
+      "created": "2026-04-15T05:27:37Z",
+      "owner": "tt-a1i",
+      "ownerType": "User",
+      "rank": 24,
+      "previousRank": 24,
+      "rankDelta": 0,
+      "starDelta": 1
+    },
+    {
+      "name": "rtk-ai/rtk",
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "stars": 92090,
+      "license": "Apache-2.0",
+      "created": "2026-01-22T16:54:16Z",
+      "owner": "rtk-ai",
+      "ownerType": "Organization",
+      "rank": 35,
+      "previousRank": 35,
+      "rankDelta": 0,
+      "starDelta": 1
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": 48658,
+      "license": "MIT",
+      "created": "2026-12-15T00:03:35Z",
+      "owner": "walidboulanouar",
+      "ownerType": "User",
+      "rank": 71,
+      "previousRank": 71,
+      "rankDelta": 0,
+      "starDelta": 1
+    }
+  ],
+  "accelerating": [
+    {
+      "name": "BaaRai/ARTEX",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+      "stars": 61634,
+      "license": "AGPL-3.0",
+      "created": "2026-10-08T21:14:39Z",
+      "owner": "BaaRai",
+      "ownerType": "User",
+      "rank": 60,
+      "previousRank": 60,
+      "rankDelta": 0,
+      "starDelta": 2,
+      "growthPercent": 0.003245067497403946
+    },
+    {
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 229575,
+      "license": "MIT",
+      "created": "2026-03-17T03:28:57Z",
+      "owner": "stablyai",
+      "ownerType": "Organization",
+      "rank": 5,
+      "previousRank": 5,
+      "rankDelta": 0,
+      "starDelta": 5,
+      "growthPercent": 0.002177984928344296
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": 48658,
+      "license": "MIT",
+      "created": "2026-12-15T00:03:35Z",
+      "owner": "walidboulanouar",
+      "ownerType": "User",
+      "rank": 71,
+      "previousRank": 71,
+      "rankDelta": 0,
+      "starDelta": 1,
+      "growthPercent": 0.0020552027457508685
+    },
+    {
+      "name": "Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 167945,
+      "license": "Apache-2.0",
+      "created": "2026-04-03T15:49:07Z",
+      "owner": "Graphify-Labs",
+      "ownerType": "Organization",
+      "rank": 9,
+      "previousRank": 9,
+      "rankDelta": 0,
+      "starDelta": 2,
+      "growthPercent": 0.001190880239128752
+    },
+    {
+      "name": "rtk-ai/rtk",
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "stars": 92090,
+      "license": "Apache-2.0",
+      "created": "2026-01-22T16:54:16Z",
+      "owner": "rtk-ai",
+      "ownerType": "Organization",
+      "rank": 35,
+      "previousRank": 35,
+      "rankDelta": 0,
+      "starDelta": 1,
+      "growthPercent": 0.0010859060256925366
+    },
+    {
+      "name": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+      "stars": 116683,
+      "license": "Apache-2.0",
+      "created": "2026-04-15T05:27:37Z",
+      "owner": "tt-a1i",
+      "ownerType": "User",
+      "rank": 24,
+      "previousRank": 24,
+      "rankDelta": 0,
+      "starDelta": 1,
+      "growthPercent": 0.0008570302188855179
+    },
+    {
+      "name": "browser-use/browser-use",
+      "description": "Stealth browser infrastructure for AI agents.",
+      "stars": 124826,
+      "license": "MIT",
+      "created": "2024-10-31T16:00:56Z",
+      "owner": "browser-use",
+      "ownerType": "Organization",
+      "rank": 22,
+      "previousRank": 22,
+      "rankDelta": 0,
+      "starDelta": 1,
+      "growthPercent": 0.0008011215701982776
+    },
+    {
+      "name": "Leonxlnx/taste-skill",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "stars": 136201,
+      "license": "MIT",
+      "created": "2026-02-19T21:44:05Z",
+      "owner": "Leonxlnx",
+      "ownerType": "User",
+      "rank": 17,
+      "previousRank": 17,
+      "rankDelta": 0,
+      "starDelta": 1,
+      "growthPercent": 0.0007342143906020558
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 223691,
+      "license": "MIT",
+      "created": "2026-06-12T00:52:37Z",
+      "owner": "DietrichGebert",
+      "ownerType": "User",
+      "rank": 7,
+      "previousRank": 7,
+      "rankDelta": 0,
+      "starDelta": 1,
+      "growthPercent": 0.00044704725289463097
+    },
+    {
+      "name": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 333010,
+      "license": "MIT",
+      "created": "2026-01-18T00:51:51Z",
+      "owner": "affaan-m",
+      "ownerType": "User",
+      "rank": 2,
+      "previousRank": 2,
+      "rankDelta": 0,
+      "starDelta": 1,
+      "growthPercent": 0.00030029218429531937
+    }
+  ],
+  "falling": [
+    {
+      "name": "herdrdev/herdr",
+      "description": "the runtime your coding agents live on",
+      "stars": 57118,
+      "license": "Apache-2.0",
+      "created": "2026-03-27T17:54:33Z",
+      "owner": "herdrdev",
+      "ownerType": "Organization",
+      "rank": 63,
+      "previousRank": 63,
+      "rankDelta": 0,
+      "starDelta": -1
+    }
+  ],
   "developers": [
     {
       "name": "morluto",
@@ -1167,12 +1453,12 @@
     },
     {
       "name": "affaan-m",
-      "score": 335302,
+      "score": 335303,
       "repos": [
         {
           "name": "affaan-m/ECC",
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "stars": 333009,
+          "stars": 333010,
           "license": "MIT",
           "created": "2026-01-18T00:51:51Z",
           "owner": "affaan-m",
@@ -1233,12 +1519,12 @@
     },
     {
       "name": "DietrichGebert",
-      "score": 223741,
+      "score": 223742,
       "repos": [
         {
           "name": "DietrichGebert/ponytail",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "stars": 223690,
+          "stars": 223691,
           "license": "MIT",
           "created": "2026-06-12T00:52:37Z",
           "owner": "DietrichGebert",
@@ -1389,12 +1675,12 @@
     },
     {
       "name": "Leonxlnx",
-      "score": 161827,
+      "score": 161828,
       "repos": [
         {
           "name": "Leonxlnx/taste-skill",
           "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-          "stars": 136200,
+          "stars": 136201,
           "license": "MIT",
           "created": "2026-02-19T21:44:05Z",
           "owner": "Leonxlnx",
@@ -1458,7 +1744,7 @@
     "agents": [
       {
         "name": "affaan-m/ECC",
-        "stars": 333009
+        "stars": 333010
       },
       {
         "name": "deepseek-ai/deepseek-harness",
@@ -1470,7 +1756,7 @@
       },
       {
         "name": "stablyai/orca",
-        "stars": 229570
+        "stars": 229575
       },
       {
         "name": "firecrawl/firecrawl",
@@ -1478,7 +1764,7 @@
       },
       {
         "name": "DietrichGebert/ponytail",
-        "stars": 223690
+        "stars": 223691
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
@@ -1486,7 +1772,7 @@
       },
       {
         "name": "Graphify-Labs/graphify",
-        "stars": 167943
+        "stars": 167945
       },
       {
         "name": "langchain-ai/langchain",
@@ -1502,7 +1788,7 @@
       },
       {
         "name": "Leonxlnx/taste-skill",
-        "stars": 136200
+        "stars": 136201
       },
       {
         "name": "paperclipai/paperclip",
@@ -1514,7 +1800,7 @@
       },
       {
         "name": "browser-use/browser-use",
-        "stars": 124825
+        "stars": 124826
       },
       {
         "name": "heygen-com/hyperframes",
@@ -1522,7 +1808,7 @@
       },
       {
         "name": "tt-a1i/archify",
-        "stars": 116682
+        "stars": 116683
       },
       {
         "name": "google-gemini/gemini-cli",
@@ -1584,19 +1870,19 @@
     "devtools": [
       {
         "name": "affaan-m/ECC",
-        "stars": 333009
+        "stars": 333010
       },
       {
         "name": "stablyai/orca",
-        "stars": 229570
+        "stars": 229575
       },
       {
         "name": "DietrichGebert/ponytail",
-        "stars": 223690
+        "stars": 223691
       },
       {
         "name": "Graphify-Labs/graphify",
-        "stars": 167943
+        "stars": 167945
       },
       {
         "name": "openai/codex",
@@ -1604,7 +1890,7 @@
       },
       {
         "name": "tt-a1i/archify",
-        "stars": 116682
+        "stars": 116683
       },
       {
         "name": "OpenHands/OpenHands",
@@ -1616,7 +1902,7 @@
       },
       {
         "name": "rtk-ai/rtk",
-        "stars": 92089
+        "stars": 92090
       },
       {
         "name": "ComposioHQ/awesome-claude-skills",
@@ -1632,7 +1918,7 @@
       },
       {
         "name": "herdrdev/herdr",
-        "stars": 57119
+        "stars": 57118
       },
       {
         "name": "sickn33/agentic-awesome-skills",
@@ -1908,7 +2194,7 @@
       },
       {
         "name": "BaaRai/ARTEX",
-        "stars": 61632
+        "stars": 61634
       },
       {
         "name": "agalwood/Motrix",
@@ -1944,7 +2230,7 @@
       },
       {
         "name": "walidboulanouar/freefall",
-        "stars": 48657
+        "stars": 48658
       },
       {
         "name": "GyulyVGC/sniffnet",
@@ -2092,7 +2378,7 @@
       },
       {
         "name": "affaan-m/ECC",
-        "stars": 333009
+        "stars": 333010
       },
       {
         "name": "n8n-io/n8n",
@@ -2104,7 +2390,7 @@
       },
       {
         "name": "Graphify-Labs/graphify",
-        "stars": 167943
+        "stars": 167945
       },
       {
         "name": "farion1231/cc-switch",
@@ -2132,7 +2418,7 @@
       },
       {
         "name": "browser-use/browser-use",
-        "stars": 124825
+        "stars": 124826
       },
       {
         "name": "heygen-com/hyperframes",
@@ -2218,7 +2504,7 @@
       },
       {
         "name": "affaan-m/ECC",
-        "stars": 333009
+        "stars": 333010
       },
       {
         "name": "deepseek-ai/deepseek-harness",
@@ -2230,7 +2516,7 @@
       },
       {
         "name": "stablyai/orca",
-        "stars": 229570
+        "stars": 229575
       },
       {
         "name": "firecrawl/firecrawl",
@@ -2238,7 +2524,7 @@
       },
       {
         "name": "DietrichGebert/ponytail",
-        "stars": 223690
+        "stars": 223691
       },
       {
         "name": "clash-verge-rev/clash-verge-rev",
@@ -2246,7 +2532,7 @@
       },
       {
         "name": "Graphify-Labs/graphify",
-        "stars": 167943
+        "stars": 167945
       },
       {
         "name": "farion1231/cc-switch",
@@ -2278,7 +2564,7 @@
       },
       {
         "name": "Leonxlnx/taste-skill",
-        "stars": 136200
+        "stars": 136201
       },
       {
         "name": "Panniantong/Agent-Reach",
@@ -2298,7 +2584,7 @@
       },
       {
         "name": "browser-use/browser-use",
-        "stars": 124825
+        "stars": 124826
       },
       {
         "name": "heygen-com/hyperframes",
@@ -2306,7 +2592,7 @@
       },
       {
         "name": "tt-a1i/archify",
-        "stars": 116682
+        "stars": 116683
       },
       {
         "name": "D4Vinci/Scrapling",
@@ -2350,7 +2636,7 @@
       },
       {
         "name": "rtk-ai/rtk",
-        "stars": 92089
+        "stars": 92090
       },
       {
         "name": "unclecode/crawl4ai",
@@ -2450,7 +2736,7 @@
       },
       {
         "name": "BaaRai/ARTEX",
-        "stars": 61632
+        "stars": 61634
       },
       {
         "name": "FiloSottile/mkcert",
@@ -2462,7 +2748,7 @@
       },
       {
         "name": "herdrdev/herdr",
-        "stars": 57119
+        "stars": 57118
       },
       {
         "name": "PowerShell/PowerShell",
@@ -2494,7 +2780,7 @@
       },
       {
         "name": "walidboulanouar/freefall",
-        "stars": 48657
+        "stars": 48658
       },
       {
         "name": "files-community/Files",
@@ -2728,11 +3014,11 @@
     "emerging": [
       {
         "name": "BaaRai/ARTEX",
-        "stars": 61632
+        "stars": 61634
       },
       {
         "name": "walidboulanouar/freefall",
-        "stars": 48657
+        "stars": 48658
       },
       {
         "name": "wrong-nebula/sculta",
@@ -2752,7 +3038,7 @@
       },
       {
         "name": "libracoder/kiri",
-        "stars": 19997
+        "stars": 19998
       },
       {
         "name": "erkamyaman/rust-anything",
@@ -2768,7 +3054,7 @@
       },
       {
         "name": "microsoft/FreeHand",
-        "stars": 15608
+        "stars": 15609
       },
       {
         "name": "gary23w/f-ck_data_brokers",
@@ -2816,11 +3102,11 @@
       },
       {
         "name": "physicsdolphin/nv-uefi-unlocker",
-        "stars": 9092
+        "stars": 9093
       },
       {
         "name": "EL4CTEO/blender-skills",
-        "stars": 8829
+        "stars": 8831
       },
       {
         "name": "EL4CTEO/fast-anything",
@@ -2872,7 +3158,7 @@
       },
       {
         "name": "onehumanbeing/esp32-iphone-agent",
-        "stars": 6713
+        "stars": 6714
       },
       {
         "name": "INK-Q/agy-fast",
@@ -2896,7 +3182,7 @@
       },
       {
         "name": "context-dot-dev/blood-browser",
-        "stars": 6231
+        "stars": 6232
       },
       {
         "name": "pierridotite/mobile-agent-testers",
@@ -2908,7 +3194,7 @@
       },
       {
         "name": "Bndrwe/bob",
-        "stars": 5622
+        "stars": 5623
       },
       {
         "name": "net-merge/net-merge",
@@ -2916,11 +3202,11 @@
       },
       {
         "name": "mrnote-ai/MRNote",
-        "stars": 5065
+        "stars": 5066
       },
       {
         "name": "DeadInternetStudios/wet-pixels",
-        "stars": 5054
+        "stars": 5055
       },
       {
         "name": "wquguru/cicada",
@@ -2928,7 +3214,7 @@
       },
       {
         "name": "NVlabs/nanolize",
-        "stars": 4828
+        "stars": 4829
       },
       {
         "name": "helloHub1212/dsh-windows-mcp",
@@ -2968,7 +3254,7 @@
       },
       {
         "name": "DozenTwelve/Papermorph",
-        "stars": 3579
+        "stars": 3580
       },
       {
         "name": "Minglink/dsh-jailbreak-workflow",
@@ -3342,7 +3628,7 @@
     "watch": [
       {
         "name": "stablyai/orca",
-        "stars": 229570
+        "stars": 229575
       },
       {
         "name": "openai/codex",
