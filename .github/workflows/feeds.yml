@@ -1,12 +1,10 @@
 name: Refresh Site Data
-# Segunda captura aislada para validar movimientos del Radar.
 
 on:
   workflow_dispatch:
   push:
     branches:
       - main
-      - test/open-source-radar-validation
     paths-ignore:
       - "data/*.json"
       - "data/*.data.js"
