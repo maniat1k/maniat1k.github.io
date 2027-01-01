@@ -18,6 +18,15 @@ export const WATCH = [
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'data', 'radar.json');
 const MAX = 10;
+export const LICENSE_POLICY = 'osi-recognized-v1';
+export const OPEN_LICENSES = new Set([
+  'MIT', 'MIT-0', 'Apache-2.0', 'BSD-2-Clause', 'BSD-3-Clause', '0BSD', 'ISC',
+  'MPL-2.0', 'EPL-1.0', 'EPL-2.0', 'BSL-1.0', 'Zlib', 'Artistic-2.0',
+  'GPL-2.0', 'GPL-3.0', 'LGPL-2.1', 'LGPL-3.0', 'AGPL-3.0',
+  ...['GPL-2.0','GPL-3.0','LGPL-2.1','LGPL-3.0','AGPL-3.0'].flatMap(
+    id => [id+'-only', id+'-or-later'])
+]);
+
 const sortStars = (a, b) => b.stars - a.stars || a.name.localeCompare(b.name);
 const uniq = items => [...new Map(items.map(x => [x.name.toLowerCase(), x])).values()];
 const valid = r => r && !r.archived && !r.fork && typeof r.full_name === 'string' && /^[\w.-]+\/[\w.-]+$/.test(r.full_name) && Number.isFinite(r.stargazers_count);
@@ -52,13 +61,14 @@ export function buildRadar({ popular, emerging, watch, owners, previous, now }) 
     items.push(...watched.filter(r => WATCH.find(w => w.name.toLowerCase() === r.name.toLowerCase())?.categories.includes(c.id)));
     return [c.id, rank(items, old[c.id])];
   }));
-  const all = rank(Object.values(group).flat(), old.all);
+  const all = rank(Object.values(group).flat().filter(r => OPEN_LICENSES.has(r.license)),
+    previous?.license_policy === LICENSE_POLICY ? old.all : []);
   const fresh = rank(Object.values(emerging).flat().map(normalize).filter(Boolean), old.emerging);
   const watchRanks = rank(watched, old.watch);
   const movers = all.filter(r => r.starDelta !== null);
   const snapshot = Object.fromEntries(Object.entries({ ...group, all, emerging: fresh, watch: watchRanks }).map(([id, list]) => [id, list.map(({ name, stars }) => ({ name, stars }))]));
   return {
-    version: 1, generated_at: now, previous_at: previous?.generated_at || null,
+    version: 1, license_policy: LICENSE_POLICY, generated_at: now, previous_at: previous?.license_policy === LICENSE_POLICY ? previous.generated_at : null,
     categories: CATEGORIES.map(({ id, label }) => ({ id, label })),
     rankings: Object.fromEntries(Object.entries({ ...group, all, emerging: fresh, watch: watchRanks }).map(([id, list]) => [id, list.slice(0, MAX)])),
     rising: movers.filter(r => r.starDelta > 0).sort((a,b) => b.starDelta - a.starDelta || sortStars(a,b)).slice(0, MAX),
