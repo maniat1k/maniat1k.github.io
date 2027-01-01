@@ -1,8 +1,8 @@
 {
   "version": 1,
   "license_policy": "osi-recognized-v1",
-  "generated_at": "2027-01-01T18:11:40.274Z",
-  "previous_at": "2027-01-01T17:54:11.770Z",
+  "generated_at": "2027-01-01T23:15:56.455Z",
+  "previous_at": "2027-01-01T18:11:40.274Z",
   "categories": [
     {
       "id": "agents",
@@ -34,7 +34,7 @@
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 333023,
+        "stars": 333129,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
@@ -42,12 +42,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 13
+        "starDelta": 106
       },
       {
         "name": "deepseek-ai/deepseek-harness",
         "description": "DeepSeek Harness: Everything is a Plugin.",
-        "stars": 303667,
+        "stars": 303740,
         "license": "MIT",
         "created": "2026-08-13T11:56:32Z",
         "owner": "deepseek-ai",
@@ -55,12 +55,12 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 3
+        "starDelta": 73
       },
       {
         "name": "NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 278737,
+        "stars": 278793,
         "license": "NOASSERTION",
         "created": "2025-07-22T22:22:28Z",
         "owner": "NousResearch",
@@ -68,12 +68,12 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 56
       },
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 229591,
+        "stars": 229830,
         "license": "MIT",
         "created": "2026-03-17T03:28:57Z",
         "owner": "stablyai",
@@ -81,12 +81,12 @@
         "rank": 4,
         "previousRank": 4,
         "rankDelta": 0,
-        "starDelta": 16
+        "starDelta": 239
       },
       {
         "name": "firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 228081,
+        "stars": 228297,
         "license": "AGPL-3.0",
         "created": "2024-04-15T21:02:29Z",
         "owner": "firecrawl",
@@ -94,12 +94,12 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 216
       },
       {
         "name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 223697,
+        "stars": 223840,
         "license": "MIT",
         "created": "2026-06-12T00:52:37Z",
         "owner": "DietrichGebert",
@@ -107,12 +107,12 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 6
+        "starDelta": 143
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188872,
+        "stars": 188876,
         "license": "NOASSERTION",
         "created": "2023-03-16T09:21:07Z",
         "owner": "Significant-Gravitas",
@@ -120,12 +120,12 @@
         "rank": 7,
         "previousRank": 7,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 4
       },
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 167947,
+        "stars": 168076,
         "license": "Apache-2.0",
         "created": "2026-04-03T15:49:07Z",
         "owner": "Graphify-Labs",
@@ -133,12 +133,12 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 129
       },
       {
         "name": "langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 151433,
+        "stars": 151437,
         "license": "MIT",
         "created": "2022-10-17T02:58:36Z",
         "owner": "langchain-ai",
@@ -146,12 +146,12 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 4
       },
       {
         "name": "garrytan/gstack",
         "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-        "stars": 146782,
+        "stars": 146846,
         "license": "MIT",
         "created": "2026-03-11T21:22:45Z",
         "owner": "garrytan",
@@ -159,14 +159,14 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 64
       }
     ],
     "devtools": [
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 333023,
+        "stars": 333129,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
@@ -174,12 +174,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 13
+        "starDelta": 106
       },
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 229591,
+        "stars": 229830,
         "license": "MIT",
         "created": "2026-03-17T03:28:57Z",
         "owner": "stablyai",
@@ -187,12 +187,12 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 16
+        "starDelta": 239
       },
       {
         "name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 223697,
+        "stars": 223840,
         "license": "MIT",
         "created": "2026-06-12T00:52:37Z",
         "owner": "DietrichGebert",
@@ -200,12 +200,12 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 6
+        "starDelta": 143
       },
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 167947,
+        "stars": 168076,
         "license": "Apache-2.0",
         "created": "2026-04-03T15:49:07Z",
         "owner": "Graphify-Labs",
@@ -213,12 +213,12 @@
         "rank": 4,
         "previousRank": 4,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 129
       },
       {
         "name": "openai/codex",
         "description": "Coding agent that runs in your terminal",
-        "stars": 140975,
+        "stars": 140992,
         "license": "Apache-2.0",
         "created": "2025-04-13T05:37:54Z",
         "owner": "openai",
@@ -226,12 +226,12 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 17
       },
       {
         "name": "tt-a1i/archify",
         "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
-        "stars": 116689,
+        "stars": 116779,
         "license": "Apache-2.0",
         "created": "2026-04-15T05:27:37Z",
         "owner": "tt-a1i",
@@ -239,12 +239,12 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 6
+        "starDelta": 90
       },
       {
         "name": "OpenHands/OpenHands",
         "description": "🙌 OpenHands: AI-Driven Development",
-        "stars": 96831,
+        "stars": 96837,
         "license": "MIT",
         "created": "2024-03-13T03:33:31Z",
         "owner": "OpenHands",
@@ -252,12 +252,12 @@
         "rank": 7,
         "previousRank": 7,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 6
       },
       {
         "name": "puppeteer/puppeteer",
         "description": "JavaScript API for Chrome and Firefox",
-        "stars": 96025,
+        "stars": 96028,
         "license": "Apache-2.0",
         "created": "2017-05-09T22:16:13Z",
         "owner": "puppeteer",
@@ -265,12 +265,12 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 3
       },
       {
         "name": "rtk-ai/rtk",
         "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-        "stars": 92093,
+        "stars": 92143,
         "license": "Apache-2.0",
         "created": "2026-01-22T16:54:16Z",
         "owner": "rtk-ai",
@@ -278,12 +278,12 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": 3
+        "starDelta": 50
       },
       {
         "name": "ComposioHQ/awesome-claude-skills",
         "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
-        "stars": 82620,
+        "stars": 82632,
         "license": null,
         "created": "2025-10-17T07:15:01Z",
         "owner": "ComposioHQ",
@@ -291,14 +291,14 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": -1
+        "starDelta": 12
       }
     ],
     "devops": [
       {
         "name": "trimstray/the-book-of-secret-knowledge",
         "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-        "stars": 270843,
+        "stars": 270920,
         "license": "MIT",
         "created": "2018-06-23T10:43:14Z",
         "owner": "trimstray",
@@ -306,12 +306,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 77
       },
       {
         "name": "bregman-arie/devops-exercises",
         "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
-        "stars": 87286,
+        "stars": 87289,
         "license": "NOASSERTION",
         "created": "2019-10-03T17:31:21Z",
         "owner": "bregman-arie",
@@ -319,12 +319,12 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": -1
+        "starDelta": 3
       },
       {
         "name": "netdata/netdata",
         "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-        "stars": 82094,
+        "stars": 82098,
         "license": "GPL-3.0",
         "created": "2013-06-17T18:39:10Z",
         "owner": "netdata",
@@ -332,12 +332,12 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 4
       },
       {
         "name": "binhnguyennus/awesome-scalability",
         "description": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems",
-        "stars": 76980,
+        "stars": 76985,
         "license": "MIT",
         "created": "2017-12-27T03:46:40Z",
         "owner": "binhnguyennus",
@@ -345,12 +345,12 @@
         "rank": 4,
         "previousRank": 4,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 5
       },
       {
         "name": "nektos/act",
         "description": "Run your GitHub Actions locally 🚀",
-        "stars": 73087,
+        "stars": 73088,
         "license": "MIT",
         "created": "2019-01-02T19:53:43Z",
         "owner": "nektos",
@@ -358,12 +358,12 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 1
       },
       {
         "name": "go-gitea/gitea",
         "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-        "stars": 59980,
+        "stars": 59983,
         "license": "MIT",
         "created": "2016-11-01T02:13:26Z",
         "owner": "go-gitea",
@@ -371,12 +371,12 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 3
       },
       {
         "name": "getsentry/sentry",
         "description": "Developer-first error tracking and performance monitoring",
-        "stars": 46082,
+        "stars": 46085,
         "license": "NOASSERTION",
         "created": "2010-08-30T22:06:41Z",
         "owner": "getsentry",
@@ -384,12 +384,12 @@
         "rank": 7,
         "previousRank": 7,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 3
       },
       {
         "name": "Kong/kong",
         "description": "🦍 The API and AI Gateway",
-        "stars": 44598,
+        "stars": 44600,
         "license": "Apache-2.0",
         "created": "2014-11-17T23:56:08Z",
         "owner": "Kong",
@@ -397,12 +397,12 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 2
       },
       {
         "name": "Dokploy/dokploy",
         "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
-        "stars": 39364,
+        "stars": 39366,
         "license": "NOASSERTION",
         "created": "2024-04-19T07:49:30Z",
         "owner": "Dokploy",
@@ -410,7 +410,7 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 2
       },
       {
         "name": "httpie/cli",
@@ -430,7 +430,7 @@
       {
         "name": "morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "stars": 519197,
+        "stars": 519418,
         "license": "MIT",
         "created": "2026-04-14T00:51:32Z",
         "owner": "morluto",
@@ -438,12 +438,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 16
+        "starDelta": 221
       },
       {
         "name": "trimstray/the-book-of-secret-knowledge",
         "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-        "stars": 270843,
+        "stars": 270920,
         "license": "MIT",
         "created": "2018-06-23T10:43:14Z",
         "owner": "trimstray",
@@ -451,12 +451,12 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 77
       },
       {
         "name": "clash-verge-rev/clash-verge-rev",
         "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
-        "stars": 169632,
+        "stars": 169643,
         "license": "GPL-3.0",
         "created": "2023-11-21T18:24:03Z",
         "owner": "clash-verge-rev",
@@ -464,12 +464,12 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 11
       },
       {
         "name": "jlevy/the-art-of-command-line",
         "description": "Master the command line, in one page",
-        "stars": 163026,
+        "stars": 163030,
         "license": null,
         "created": "2015-05-20T15:11:03Z",
         "owner": "jlevy",
@@ -477,12 +477,12 @@
         "rank": 4,
         "previousRank": 4,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 4
       },
       {
         "name": "rustdesk/rustdesk",
         "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-        "stars": 139077,
+        "stars": 139102,
         "license": "AGPL-3.0",
         "created": "2020-09-28T15:36:08Z",
         "owner": "rustdesk",
@@ -490,12 +490,12 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 25
       },
       {
         "name": "sherlock-project/sherlock",
         "description": "Hunt down social media accounts by username across social networks",
-        "stars": 124938,
+        "stars": 124963,
         "license": "MIT",
         "created": "2018-12-24T14:30:48Z",
         "owner": "sherlock-project",
@@ -503,12 +503,12 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 25
       },
       {
         "name": "nodejs/node",
         "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-        "stars": 122888,
+        "stars": 122897,
         "license": "NOASSERTION",
         "created": "2014-11-26T19:57:11Z",
         "owner": "nodejs",
@@ -516,12 +516,12 @@
         "rank": 7,
         "previousRank": 7,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 9
       },
       {
         "name": "bregman-arie/devops-exercises",
         "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
-        "stars": 87286,
+        "stars": 87289,
         "license": "NOASSERTION",
         "created": "2019-10-03T17:31:21Z",
         "owner": "bregman-arie",
@@ -529,12 +529,12 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": -1
+        "starDelta": 3
       },
       {
         "name": "Z4nzu/hackingtool",
         "description": "ALL IN ONE Hacking Tool For Hackers",
-        "stars": 83030,
+        "stars": 83028,
         "license": "MIT",
         "created": "2020-04-11T09:21:31Z",
         "owner": "Z4nzu",
@@ -542,12 +542,12 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": -2
       },
       {
         "name": "ventoy/Ventoy",
         "description": "A new bootable USB solution.",
-        "stars": 82797,
+        "stars": 82805,
         "license": "GPL-3.0",
         "created": "2020-03-10T15:19:19Z",
         "owner": "ventoy",
@@ -555,14 +555,14 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 8
       }
     ],
     "data": [
       {
         "name": "t8y2/dbx",
         "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-        "stars": 35661,
+        "stars": 35667,
         "license": "Apache-2.0",
         "created": "2026-04-29T03:00:36Z",
         "owner": "t8y2",
@@ -570,7 +570,7 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 6
       },
       {
         "name": "variety/variety",
@@ -694,7 +694,7 @@
       {
         "name": "morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "stars": 519197,
+        "stars": 519418,
         "license": "MIT",
         "created": "2026-04-14T00:51:32Z",
         "owner": "morluto",
@@ -702,12 +702,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 16
+        "starDelta": 221
       },
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 333023,
+        "stars": 333129,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
@@ -715,12 +715,12 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 13
+        "starDelta": 106
       },
       {
         "name": "n8n-io/n8n",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-        "stars": 216221,
+        "stars": 216238,
         "license": "NOASSERTION",
         "created": "2019-06-22T09:24:21Z",
         "owner": "n8n-io",
@@ -728,12 +728,12 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": -1
+        "starDelta": 17
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188872,
+        "stars": 188876,
         "license": "NOASSERTION",
         "created": "2023-03-16T09:21:07Z",
         "owner": "Significant-Gravitas",
@@ -741,12 +741,12 @@
         "rank": 4,
         "previousRank": 4,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 4
       },
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 167947,
+        "stars": 168076,
         "license": "Apache-2.0",
         "created": "2026-04-03T15:49:07Z",
         "owner": "Graphify-Labs",
@@ -754,12 +754,12 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 129
       },
       {
         "name": "farion1231/cc-switch",
         "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-        "stars": 165670,
+        "stars": 165683,
         "license": "MIT",
         "created": "2025-08-04T14:16:16Z",
         "owner": "farion1231",
@@ -767,12 +767,12 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 13
       },
       {
         "name": "langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 164077,
+        "stars": 164088,
         "license": "Apache-2.0",
         "created": "2023-04-12T07:40:24Z",
         "owner": "langgenius",
@@ -780,12 +780,12 @@
         "rank": 7,
         "previousRank": 7,
         "rankDelta": 0,
-        "starDelta": -1
+        "starDelta": 11
       },
       {
         "name": "open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 162666,
+        "stars": 162682,
         "license": "NOASSERTION",
         "created": "2023-10-06T22:08:27Z",
         "owner": "open-webui",
@@ -793,12 +793,12 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": 4
+        "starDelta": 16
       },
       {
         "name": "Snailclimb/JavaGuide",
         "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
-        "stars": 160157,
+        "stars": 160159,
         "license": "Apache-2.0",
         "created": "2018-05-07T13:27:00Z",
         "owner": "Snailclimb",
@@ -806,12 +806,12 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 2
       },
       {
         "name": "Panniantong/Agent-Reach",
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "stars": 132106,
+        "stars": 132186,
         "license": "MIT",
         "created": "2026-02-24T02:10:24Z",
         "owner": "Panniantong",
@@ -819,14 +819,14 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": 7
+        "starDelta": 80
       }
     ],
     "all": [
       {
         "name": "morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "stars": 519197,
+        "stars": 519418,
         "license": "MIT",
         "created": "2026-04-14T00:51:32Z",
         "owner": "morluto",
@@ -834,12 +834,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 16
+        "starDelta": 221
       },
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 333023,
+        "stars": 333129,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
@@ -847,12 +847,12 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 13
+        "starDelta": 106
       },
       {
         "name": "deepseek-ai/deepseek-harness",
         "description": "DeepSeek Harness: Everything is a Plugin.",
-        "stars": 303667,
+        "stars": 303740,
         "license": "MIT",
         "created": "2026-08-13T11:56:32Z",
         "owner": "deepseek-ai",
@@ -860,12 +860,12 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 3
+        "starDelta": 73
       },
       {
         "name": "trimstray/the-book-of-secret-knowledge",
         "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-        "stars": 270843,
+        "stars": 270920,
         "license": "MIT",
         "created": "2018-06-23T10:43:14Z",
         "owner": "trimstray",
@@ -873,12 +873,12 @@
         "rank": 4,
         "previousRank": 4,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 77
       },
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 229591,
+        "stars": 229830,
         "license": "MIT",
         "created": "2026-03-17T03:28:57Z",
         "owner": "stablyai",
@@ -886,12 +886,12 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 16
+        "starDelta": 239
       },
       {
         "name": "firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 228081,
+        "stars": 228297,
         "license": "AGPL-3.0",
         "created": "2024-04-15T21:02:29Z",
         "owner": "firecrawl",
@@ -899,12 +899,12 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 216
       },
       {
         "name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 223697,
+        "stars": 223840,
         "license": "MIT",
         "created": "2026-06-12T00:52:37Z",
         "owner": "DietrichGebert",
@@ -912,12 +912,12 @@
         "rank": 7,
         "previousRank": 7,
         "rankDelta": 0,
-        "starDelta": 6
+        "starDelta": 143
       },
       {
         "name": "clash-verge-rev/clash-verge-rev",
         "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
-        "stars": 169632,
+        "stars": 169643,
         "license": "GPL-3.0",
         "created": "2023-11-21T18:24:03Z",
         "owner": "clash-verge-rev",
@@ -925,12 +925,12 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 11
       },
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 167947,
+        "stars": 168076,
         "license": "Apache-2.0",
         "created": "2026-04-03T15:49:07Z",
         "owner": "Graphify-Labs",
@@ -938,12 +938,12 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 129
       },
       {
         "name": "farion1231/cc-switch",
         "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-        "stars": 165670,
+        "stars": 165683,
         "license": "MIT",
         "created": "2025-08-04T14:16:16Z",
         "owner": "farion1231",
@@ -951,14 +951,14 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 13
       }
     ],
     "emerging": [
       {
         "name": "BaaRai/ARTEX",
         "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
-        "stars": 61649,
+        "stars": 61826,
         "license": "AGPL-3.0",
         "created": "2026-10-08T21:14:39Z",
         "owner": "BaaRai",
@@ -966,12 +966,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 15
+        "starDelta": 177
       },
       {
         "name": "walidboulanouar/freefall",
         "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-        "stars": 48662,
+        "stars": 48742,
         "license": "MIT",
         "created": "2026-12-15T00:03:35Z",
         "owner": "walidboulanouar",
@@ -979,12 +979,12 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 4
+        "starDelta": 80
       },
       {
         "name": "wrong-nebula/sculta",
         "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-        "stars": 43560,
+        "stars": 43656,
         "license": "MIT",
         "created": "2026-12-02T18:09:07Z",
         "owner": "wrong-nebula",
@@ -992,12 +992,12 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 7
+        "starDelta": 96
       },
       {
         "name": "tangency-labs/solidcraft",
         "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-        "stars": 23899,
+        "stars": 23923,
         "license": "Apache-2.0",
         "created": "2026-10-07T18:57:48Z",
         "owner": "tangency-labs",
@@ -1005,12 +1005,12 @@
         "rank": 4,
         "previousRank": 4,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 24
       },
       {
         "name": "ersinkoc/phonebox",
         "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
-        "stars": 21676,
+        "stars": 21725,
         "license": "MIT",
         "created": "2026-11-07T16:45:16Z",
         "owner": "ersinkoc",
@@ -1018,12 +1018,12 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": 4
+        "starDelta": 49
       },
       {
         "name": "LewisOrton/tailremote",
         "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-        "stars": 21108,
+        "stars": 21151,
         "license": "AGPL-3.0",
         "created": "2026-12-02T11:33:28Z",
         "owner": "LewisOrton",
@@ -1031,12 +1031,12 @@
         "rank": 6,
         "previousRank": 6,
         "rankDelta": 0,
-        "starDelta": 3
+        "starDelta": 43
       },
       {
         "name": "libracoder/kiri",
         "description": "A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
-        "stars": 19998,
+        "stars": 20010,
         "license": "Apache-2.0",
         "created": "2026-11-02T16:11:30Z",
         "owner": "libracoder",
@@ -1044,12 +1044,12 @@
         "rank": 7,
         "previousRank": 7,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 12
       },
       {
         "name": "erkamyaman/rust-anything",
         "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-        "stars": 19092,
+        "stars": 19111,
         "license": "MIT",
         "created": "2026-11-16T12:10:36Z",
         "owner": "erkamyaman",
@@ -1057,12 +1057,12 @@
         "rank": 8,
         "previousRank": 8,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 19
       },
       {
         "name": "l0ng-ai/openidea",
         "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
-        "stars": 18413,
+        "stars": 18421,
         "license": "Apache-2.0",
         "created": "2026-10-21T12:23:14Z",
         "owner": "l0ng-ai",
@@ -1070,12 +1070,12 @@
         "rank": 9,
         "previousRank": 9,
         "rankDelta": 0,
-        "starDelta": 1
+        "starDelta": 8
       },
       {
         "name": "horizon-rust/horizon",
         "description": "Minecraft 26.4.1 rewritten in Rust.",
-        "stars": 16486,
+        "stars": 16495,
         "license": "LGPL-3.0",
         "created": "2026-10-03T17:08:48Z",
         "owner": "horizon-rust",
@@ -1083,14 +1083,14 @@
         "rank": 10,
         "previousRank": 10,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 9
       }
     ],
     "watch": [
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 229591,
+        "stars": 229830,
         "license": "MIT",
         "created": "2026-03-17T03:28:57Z",
         "owner": "stablyai",
@@ -1098,12 +1098,12 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 16
+        "starDelta": 239
       },
       {
         "name": "openai/codex",
         "description": "Coding agent that runs in your terminal",
-        "stars": 140975,
+        "stars": 140992,
         "license": "Apache-2.0",
         "created": "2025-04-13T05:37:54Z",
         "owner": "openai",
@@ -1111,12 +1111,12 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": 2
+        "starDelta": 17
       },
       {
         "name": "t8y2/dbx",
         "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-        "stars": 35661,
+        "stars": 35667,
         "license": "Apache-2.0",
         "created": "2026-04-29T03:00:36Z",
         "owner": "t8y2",
@@ -1124,15 +1124,28 @@
         "rank": 3,
         "previousRank": 3,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 6
       }
     ]
   },
   "rising": [
     {
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 229830,
+      "license": "MIT",
+      "created": "2026-03-17T03:28:57Z",
+      "owner": "stablyai",
+      "ownerType": "Organization",
+      "rank": 5,
+      "previousRank": 5,
+      "rankDelta": 0,
+      "starDelta": 239
+    },
+    {
       "name": "morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 519197,
+      "stars": 519418,
       "license": "MIT",
       "created": "2026-04-14T00:51:32Z",
       "owner": "morluto",
@@ -1140,25 +1153,25 @@
       "rank": 1,
       "previousRank": 1,
       "rankDelta": 0,
-      "starDelta": 16
+      "starDelta": 221
     },
     {
-      "name": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 229591,
-      "license": "MIT",
-      "created": "2026-03-17T03:28:57Z",
-      "owner": "stablyai",
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 228297,
+      "license": "AGPL-3.0",
+      "created": "2024-04-15T21:02:29Z",
+      "owner": "firecrawl",
       "ownerType": "Organization",
-      "rank": 5,
-      "previousRank": 5,
+      "rank": 6,
+      "previousRank": 6,
       "rankDelta": 0,
-      "starDelta": 16
+      "starDelta": 216
     },
     {
       "name": "BaaRai/ARTEX",
       "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
-      "stars": 61649,
+      "stars": 61826,
       "license": "AGPL-3.0",
       "created": "2026-10-08T21:14:39Z",
       "owner": "BaaRai",
@@ -1166,77 +1179,12 @@
       "rank": 60,
       "previousRank": 60,
       "rankDelta": 0,
-      "starDelta": 15
-    },
-    {
-      "name": "affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 333023,
-      "license": "MIT",
-      "created": "2026-01-18T00:51:51Z",
-      "owner": "affaan-m",
-      "ownerType": "User",
-      "rank": 2,
-      "previousRank": 2,
-      "rankDelta": 0,
-      "starDelta": 13
-    },
-    {
-      "name": "heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 118071,
-      "license": "Apache-2.0",
-      "created": "2026-03-10T01:51:06Z",
-      "owner": "heygen-com",
-      "ownerType": "Organization",
-      "rank": 23,
-      "previousRank": 23,
-      "rankDelta": 0,
-      "starDelta": 8
-    },
-    {
-      "name": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 132106,
-      "license": "MIT",
-      "created": "2026-02-24T02:10:24Z",
-      "owner": "Panniantong",
-      "ownerType": "User",
-      "rank": 18,
-      "previousRank": 18,
-      "rankDelta": 0,
-      "starDelta": 7
-    },
-    {
-      "name": "cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "stars": 98735,
-      "license": "MIT",
-      "created": "2026-02-13T12:38:31Z",
-      "owner": "cheaper-inference",
-      "ownerType": "Organization",
-      "rank": 29,
-      "previousRank": 29,
-      "rankDelta": 0,
-      "starDelta": 7
-    },
-    {
-      "name": "career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 92200,
-      "license": "MIT",
-      "created": "2026-04-04T18:21:18Z",
-      "owner": "career-ops-hq",
-      "ownerType": "Organization",
-      "rank": 34,
-      "previousRank": 34,
-      "rankDelta": 0,
-      "starDelta": 7
+      "starDelta": 177
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 223697,
+      "stars": 223840,
       "license": "MIT",
       "created": "2026-06-12T00:52:37Z",
       "owner": "DietrichGebert",
@@ -1244,125 +1192,12 @@
       "rank": 7,
       "previousRank": 7,
       "rankDelta": 0,
-      "starDelta": 6
-    },
-    {
-      "name": "Leonxlnx/taste-skill",
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "stars": 136207,
-      "license": "MIT",
-      "created": "2026-02-19T21:44:05Z",
-      "owner": "Leonxlnx",
-      "ownerType": "User",
-      "rank": 17,
-      "previousRank": 17,
-      "rankDelta": 0,
-      "starDelta": 6
-    }
-  ],
-  "accelerating": [
-    {
-      "name": "BaaRai/ARTEX",
-      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
-      "stars": 61649,
-      "license": "AGPL-3.0",
-      "created": "2026-10-08T21:14:39Z",
-      "owner": "BaaRai",
-      "ownerType": "User",
-      "rank": 60,
-      "previousRank": 60,
-      "rankDelta": 0,
-      "starDelta": 15,
-      "growthPercent": 0.024337216471428107
-    },
-    {
-      "name": "KnifeLemon/Filee",
-      "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
-      "stars": 41703,
-      "license": "MIT",
-      "created": "2026-09-29T20:05:15Z",
-      "owner": "KnifeLemon",
-      "ownerType": "User",
-      "rank": 80,
-      "previousRank": 80,
-      "rankDelta": 0,
-      "starDelta": 4,
-      "growthPercent": 0.009592556176407108
-    },
-    {
-      "name": "yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "stars": 54209,
-      "license": "MIT",
-      "created": "2026-09-23T16:22:35Z",
-      "owner": "yetone",
-      "ownerType": "User",
-      "rank": 67,
-      "previousRank": 67,
-      "rankDelta": 0,
-      "starDelta": 5,
-      "growthPercent": 0.009224411482547414
-    },
-    {
-      "name": "walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 48662,
-      "license": "MIT",
-      "created": "2026-12-15T00:03:35Z",
-      "owner": "walidboulanouar",
-      "ownerType": "User",
-      "rank": 71,
-      "previousRank": 71,
-      "rankDelta": 0,
-      "starDelta": 4,
-      "growthPercent": 0.00822064203214271
-    },
-    {
-      "name": "career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 92200,
-      "license": "MIT",
-      "created": "2026-04-04T18:21:18Z",
-      "owner": "career-ops-hq",
-      "ownerType": "Organization",
-      "rank": 34,
-      "previousRank": 34,
-      "rankDelta": 0,
-      "starDelta": 7,
-      "growthPercent": 0.007592767346761685
-    },
-    {
-      "name": "cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "stars": 98735,
-      "license": "MIT",
-      "created": "2026-02-13T12:38:31Z",
-      "owner": "cheaper-inference",
-      "ownerType": "Organization",
-      "rank": 29,
-      "previousRank": 29,
-      "rankDelta": 0,
-      "starDelta": 7,
-      "growthPercent": 0.007090187180941577
-    },
-    {
-      "name": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 229591,
-      "license": "MIT",
-      "created": "2026-03-17T03:28:57Z",
-      "owner": "stablyai",
-      "ownerType": "Organization",
-      "rank": 5,
-      "previousRank": 5,
-      "rankDelta": 0,
-      "starDelta": 16,
-      "growthPercent": 0.006969399978220625
+      "starDelta": 143
     },
     {
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 118071,
+      "stars": 118206,
       "license": "Apache-2.0",
       "created": "2026-03-10T01:51:06Z",
       "owner": "heygen-com",
@@ -1370,27 +1205,51 @@
       "rank": 23,
       "previousRank": 23,
       "rankDelta": 0,
-      "starDelta": 8,
-      "growthPercent": 0.00677604329891668
+      "starDelta": 135
     },
     {
-      "name": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 132106,
-      "license": "MIT",
-      "created": "2026-02-24T02:10:24Z",
-      "owner": "Panniantong",
-      "ownerType": "User",
-      "rank": 18,
-      "previousRank": 18,
+      "name": "Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 168076,
+      "license": "Apache-2.0",
+      "created": "2026-04-03T15:49:07Z",
+      "owner": "Graphify-Labs",
+      "ownerType": "Organization",
+      "rank": 9,
+      "previousRank": 9,
       "rankDelta": 0,
-      "starDelta": 7,
-      "growthPercent": 0.0052990560110220365
+      "starDelta": 129
+    },
+    {
+      "name": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 333129,
+      "license": "MIT",
+      "created": "2026-01-18T00:51:51Z",
+      "owner": "affaan-m",
+      "ownerType": "User",
+      "rank": 2,
+      "previousRank": 2,
+      "rankDelta": 0,
+      "starDelta": 106
+    },
+    {
+      "name": "cheaper-inference/OmniRoute",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "stars": 98829,
+      "license": "MIT",
+      "created": "2026-02-13T12:38:31Z",
+      "owner": "cheaper-inference",
+      "ownerType": "Organization",
+      "rank": 29,
+      "previousRank": 29,
+      "rankDelta": 0,
+      "starDelta": 94
     },
     {
       "name": "tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
-      "stars": 116689,
+      "stars": 116779,
       "license": "Apache-2.0",
       "created": "2026-04-15T05:27:37Z",
       "owner": "tt-a1i",
@@ -1398,54 +1257,169 @@
       "rank": 24,
       "previousRank": 24,
       "rankDelta": 0,
-      "starDelta": 6,
-      "growthPercent": 0.005142137243643033
+      "starDelta": 90
+    }
+  ],
+  "accelerating": [
+    {
+      "name": "BaaRai/ARTEX",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+      "stars": 61826,
+      "license": "AGPL-3.0",
+      "created": "2026-10-08T21:14:39Z",
+      "owner": "BaaRai",
+      "ownerType": "User",
+      "rank": 60,
+      "previousRank": 60,
+      "rankDelta": 0,
+      "starDelta": 177,
+      "growthPercent": 0.28710927995587926
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": 48742,
+      "license": "MIT",
+      "created": "2026-12-15T00:03:35Z",
+      "owner": "walidboulanouar",
+      "ownerType": "User",
+      "rank": 71,
+      "previousRank": 71,
+      "rankDelta": 0,
+      "starDelta": 80,
+      "growthPercent": 0.16439932596276355
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": 118206,
+      "license": "Apache-2.0",
+      "created": "2026-03-10T01:51:06Z",
+      "owner": "heygen-com",
+      "ownerType": "Organization",
+      "rank": 23,
+      "previousRank": 23,
+      "rankDelta": 0,
+      "starDelta": 135,
+      "growthPercent": 0.1143379830779785
+    },
+    {
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 229830,
+      "license": "MIT",
+      "created": "2026-03-17T03:28:57Z",
+      "owner": "stablyai",
+      "ownerType": "Organization",
+      "rank": 5,
+      "previousRank": 5,
+      "rankDelta": 0,
+      "starDelta": 239,
+      "growthPercent": 0.10409815715772831
+    },
+    {
+      "name": "cheaper-inference/OmniRoute",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "stars": 98829,
+      "license": "MIT",
+      "created": "2026-02-13T12:38:31Z",
+      "owner": "cheaper-inference",
+      "ownerType": "Organization",
+      "rank": 29,
+      "previousRank": 29,
+      "rankDelta": 0,
+      "starDelta": 94,
+      "growthPercent": 0.09520433483567124
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 228297,
+      "license": "AGPL-3.0",
+      "created": "2024-04-15T21:02:29Z",
+      "owner": "firecrawl",
+      "ownerType": "Organization",
+      "rank": 6,
+      "previousRank": 6,
+      "rankDelta": 0,
+      "starDelta": 216,
+      "growthPercent": 0.09470319754823944
+    },
+    {
+      "name": "KnifeLemon/Filee",
+      "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
+      "stars": 41737,
+      "license": "MIT",
+      "created": "2026-09-29T20:05:15Z",
+      "owner": "KnifeLemon",
+      "ownerType": "User",
+      "rank": 80,
+      "previousRank": 80,
+      "rankDelta": 0,
+      "starDelta": 34,
+      "growthPercent": 0.08152890679327626
+    },
+    {
+      "name": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+      "stars": 116779,
+      "license": "Apache-2.0",
+      "created": "2026-04-15T05:27:37Z",
+      "owner": "tt-a1i",
+      "ownerType": "User",
+      "rank": 24,
+      "previousRank": 24,
+      "rankDelta": 0,
+      "starDelta": 90,
+      "growthPercent": 0.07712809262226945
+    },
+    {
+      "name": "Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 168076,
+      "license": "Apache-2.0",
+      "created": "2026-04-03T15:49:07Z",
+      "owner": "Graphify-Labs",
+      "ownerType": "Organization",
+      "rank": 9,
+      "previousRank": 9,
+      "rankDelta": 0,
+      "starDelta": 129,
+      "growthPercent": 0.07680994599486743
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 77562,
+      "license": "MIT",
+      "created": "2025-10-31T14:15:28Z",
+      "owner": "shanraisshan",
+      "ownerType": "User",
+      "rank": 49,
+      "previousRank": 49,
+      "rankDelta": 0,
+      "starDelta": 51,
+      "growthPercent": 0.0657971126678794
     }
   ],
   "falling": [
     {
-      "name": "langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 164077,
-      "license": "Apache-2.0",
-      "created": "2023-04-12T07:40:24Z",
-      "owner": "langgenius",
-      "ownerType": "Organization",
-      "rank": 11,
-      "previousRank": 11,
-      "rankDelta": 0,
-      "starDelta": -1
-    },
-    {
-      "name": "ruvnet/ruflo",
-      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "stars": 85926,
+      "name": "Z4nzu/hackingtool",
+      "description": "ALL IN ONE Hacking Tool For Hackers",
+      "stars": 83028,
       "license": "MIT",
-      "created": "2025-06-02T21:24:20Z",
-      "owner": "ruvnet",
+      "created": "2020-04-11T09:21:31Z",
+      "owner": "Z4nzu",
       "ownerType": "User",
-      "rank": 38,
-      "previousRank": 38,
+      "rank": 41,
+      "previousRank": 41,
       "rankDelta": 0,
-      "starDelta": -1
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "stars": 56239,
-      "license": "MIT",
-      "created": "2026-01-14T17:48:09Z",
-      "owner": "sickn33",
-      "ownerType": "User",
-      "rank": 66,
-      "previousRank": 66,
-      "rankDelta": 0,
-      "starDelta": -1
+      "starDelta": -2
     },
     {
       "name": "appsmithorg/appsmith",
       "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
-      "stars": 41437,
+      "stars": 41435,
       "license": "Apache-2.0",
       "created": "2020-06-30T04:07:36Z",
       "owner": "appsmithorg",
@@ -1453,18 +1427,31 @@
       "rank": 82,
       "previousRank": 82,
       "rankDelta": 0,
+      "starDelta": -2
+    },
+    {
+      "name": "jenkinsci/jenkins",
+      "description": "Jenkins automation server",
+      "stars": 26887,
+      "license": "MIT",
+      "created": "2010-11-22T21:21:23Z",
+      "owner": "jenkinsci",
+      "ownerType": "Organization",
+      "rank": 94,
+      "previousRank": 94,
+      "rankDelta": 0,
       "starDelta": -1
     }
   ],
   "developers": [
     {
       "name": "morluto",
-      "score": 522407,
+      "score": 522630,
       "repos": [
         {
           "name": "morluto/rea",
           "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-          "stars": 519197,
+          "stars": 519419,
           "license": "MIT",
           "created": "2026-04-14T00:51:32Z",
           "owner": "morluto",
@@ -1473,7 +1460,7 @@
         {
           "name": "morluto/awesome-reverse-engineering",
           "description": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.",
-          "stars": 2816,
+          "stars": 2817,
           "license": "CC0-1.0",
           "created": "2026-10-09T14:58:20Z",
           "owner": "morluto",
@@ -1492,12 +1479,12 @@
     },
     {
       "name": "affaan-m",
-      "score": 335316,
+      "score": 335423,
       "repos": [
         {
           "name": "affaan-m/ECC",
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "stars": 333023,
+          "stars": 333129,
           "license": "MIT",
           "created": "2026-01-18T00:51:51Z",
           "owner": "affaan-m",
@@ -1506,7 +1493,7 @@
         {
           "name": "affaan-m/agentshield",
           "description": "AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Available as CLI, GitHub Action, ECC plugin, and GitHub App integration. 🛡️",
-          "stars": 1584,
+          "stars": 1585,
           "license": "MIT",
           "created": "2026-02-11T06:31:44Z",
           "owner": "affaan-m",
@@ -1525,12 +1512,12 @@
     },
     {
       "name": "trimstray",
-      "score": 297127,
+      "score": 297205,
       "repos": [
         {
           "name": "trimstray/the-book-of-secret-knowledge",
           "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-          "stars": 270843,
+          "stars": 270920,
           "license": "MIT",
           "created": "2018-06-23T10:43:14Z",
           "owner": "trimstray",
@@ -1548,7 +1535,7 @@
         {
           "name": "trimstray/test-your-sysadmin-skills",
           "description": "A collection of Linux Sysadmin Test Questions and Answers. Test your knowledge and skills in different fields with these Q/A.",
-          "stars": 11937,
+          "stars": 11938,
           "license": "MIT",
           "created": "2018-08-09T12:58:39Z",
           "owner": "trimstray",
@@ -1558,12 +1545,12 @@
     },
     {
       "name": "DietrichGebert",
-      "score": 223748,
+      "score": 223891,
       "repos": [
         {
           "name": "DietrichGebert/ponytail",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "stars": 223697,
+          "stars": 223840,
           "license": "MIT",
           "created": "2026-06-12T00:52:37Z",
           "owner": "DietrichGebert",
@@ -1582,12 +1569,12 @@
     },
     {
       "name": "garrytan",
-      "score": 182483,
+      "score": 182579,
       "repos": [
         {
           "name": "garrytan/gstack",
           "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-          "stars": 146782,
+          "stars": 146846,
           "license": "MIT",
           "created": "2026-03-11T21:22:45Z",
           "owner": "garrytan",
@@ -1596,7 +1583,7 @@
         {
           "name": "garrytan/gbrain",
           "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
-          "stars": 35164,
+          "stars": 35194,
           "license": "MIT",
           "created": "2026-04-05T14:40:56Z",
           "owner": "garrytan",
@@ -1605,7 +1592,7 @@
         {
           "name": "garrytan/gbrain-evals",
           "description": "",
-          "stars": 537,
+          "stars": 539,
           "license": "MIT",
           "created": "2026-04-22T03:21:03Z",
           "owner": "garrytan",
@@ -1615,12 +1602,12 @@
     },
     {
       "name": "jlevy",
-      "score": 174921,
+      "score": 174925,
       "repos": [
         {
           "name": "jlevy/the-art-of-command-line",
           "description": "Master the command line, in one page",
-          "stars": 163026,
+          "stars": 163030,
           "license": null,
           "created": "2015-05-20T15:11:03Z",
           "owner": "jlevy",
@@ -1648,12 +1635,12 @@
     },
     {
       "name": "Snailclimb",
-      "score": 168247,
+      "score": 168248,
       "repos": [
         {
           "name": "Snailclimb/JavaGuide",
           "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
-          "stars": 160157,
+          "stars": 160159,
           "license": "Apache-2.0",
           "created": "2018-05-07T13:27:00Z",
           "owner": "Snailclimb",
@@ -1662,7 +1649,7 @@
         {
           "name": "Snailclimb/guide-rpc-framework",
           "description": "从零手写 Java RPC 框架，从 Netty 网络通信、ZooKeeper/Nacos 服务发现、异步并发调用到 Spring AI 实战，让大模型也能调用你亲手实现的 RPC 服务。附详细教程。 Build a Java RPC framework from scratch with Netty, ZooKeeper/Nacos and Spring AI. Learn how to expose RPC services as tools for LLMs.",
-          "stars": 4453,
+          "stars": 4452,
           "license": "NOASSERTION",
           "created": "2020-05-10T13:24:42Z",
           "owner": "Snailclimb",
@@ -1681,12 +1668,12 @@
     },
     {
       "name": "farion1231",
-      "score": 167718,
+      "score": 167731,
       "repos": [
         {
           "name": "farion1231/cc-switch",
           "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-          "stars": 165670,
+          "stars": 165683,
           "license": "MIT",
           "created": "2025-08-04T14:16:16Z",
           "owner": "farion1231",
@@ -1714,12 +1701,12 @@
     },
     {
       "name": "Leonxlnx",
-      "score": 161842,
+      "score": 162005,
       "repos": [
         {
           "name": "Leonxlnx/taste-skill",
           "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-          "stars": 136207,
+          "stars": 136273,
           "license": "MIT",
           "created": "2026-02-19T21:44:05Z",
           "owner": "Leonxlnx",
@@ -1728,7 +1715,7 @@
         {
           "name": "Leonxlnx/cinetic",
           "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "stars": 17264,
+          "stars": 17344,
           "license": "MIT",
           "created": "2026-09-28T22:57:22Z",
           "owner": "Leonxlnx",
@@ -1737,7 +1724,7 @@
         {
           "name": "Leonxlnx/earshot",
           "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
-          "stars": 8371,
+          "stars": 8388,
           "license": "MIT",
           "created": "2026-10-15T06:52:46Z",
           "owner": "Leonxlnx",
@@ -1747,12 +1734,12 @@
     },
     {
       "name": "rustdesk",
-      "score": 151041,
+      "score": 151067,
       "repos": [
         {
           "name": "rustdesk/rustdesk",
           "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-          "stars": 139077,
+          "stars": 139102,
           "license": "AGPL-3.0",
           "created": "2020-09-28T15:36:08Z",
           "owner": "rustdesk",
@@ -1770,7 +1757,7 @@
         {
           "name": "rustdesk/doc.rustdesk.com",
           "description": "Document of RustDesk",
-          "stars": 860,
+          "stars": 861,
           "license": "MIT",
           "created": "2021-08-29T14:11:39Z",
           "owner": "rustdesk",
@@ -1783,213 +1770,213 @@
     "agents": [
       {
         "name": "affaan-m/ECC",
-        "stars": 333023
+        "stars": 333129
       },
       {
         "name": "deepseek-ai/deepseek-harness",
-        "stars": 303667
+        "stars": 303740
       },
       {
         "name": "NousResearch/hermes-agent",
-        "stars": 278737
+        "stars": 278793
       },
       {
         "name": "stablyai/orca",
-        "stars": 229591
+        "stars": 229830
       },
       {
         "name": "firecrawl/firecrawl",
-        "stars": 228081
+        "stars": 228297
       },
       {
         "name": "DietrichGebert/ponytail",
-        "stars": 223697
+        "stars": 223840
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
-        "stars": 188872
+        "stars": 188876
       },
       {
         "name": "Graphify-Labs/graphify",
-        "stars": 167947
+        "stars": 168076
       },
       {
         "name": "langchain-ai/langchain",
-        "stars": 151433
+        "stars": 151437
       },
       {
         "name": "garrytan/gstack",
-        "stars": 146782
+        "stars": 146846
       },
       {
         "name": "openai/codex",
-        "stars": 140975
+        "stars": 140992
       },
       {
         "name": "Leonxlnx/taste-skill",
-        "stars": 136207
+        "stars": 136273
       },
       {
         "name": "paperclipai/paperclip",
-        "stars": 126157
+        "stars": 126206
       },
       {
         "name": "thedotmack/claude-mem",
-        "stars": 124864
+        "stars": 124886
       },
       {
         "name": "browser-use/browser-use",
-        "stars": 124826
+        "stars": 124843
       },
       {
         "name": "heygen-com/hyperframes",
-        "stars": 118071
+        "stars": 118206
       },
       {
         "name": "tt-a1i/archify",
-        "stars": 116689
+        "stars": 116779
       },
       {
         "name": "google-gemini/gemini-cli",
-        "stars": 110514
+        "stars": 110520
       },
       {
         "name": "Ebony-Vinyl/dsh-our-free-model",
-        "stars": 104132
+        "stars": 104154
       },
       {
         "name": "cheaper-inference/OmniRoute",
-        "stars": 98735
+        "stars": 98829
       },
       {
         "name": "infiniflow/ragflow",
-        "stars": 97521
+        "stars": 97527
       },
       {
         "name": "unclecode/crawl4ai",
-        "stars": 89684
+        "stars": 89691
       },
       {
         "name": "bytedance/deer-flow",
-        "stars": 88562
+        "stars": 88599
       },
       {
         "name": "ruvnet/ruflo",
-        "stars": 85926
+        "stars": 85948
       },
       {
         "name": "rohitg00/ai-engineering-from-scratch",
-        "stars": 84830
+        "stars": 84838
       },
       {
         "name": "microsoft/ai-agents-for-beginners",
-        "stars": 84633
+        "stars": 84658
       },
       {
         "name": "ComposioHQ/awesome-claude-skills",
-        "stars": 82620
+        "stars": 82632
       },
       {
         "name": "dair-ai/Prompt-Engineering-Guide",
-        "stars": 81129
+        "stars": 81134
       },
       {
         "name": "ai-job-search-dev/ai-job-search",
-        "stars": 77565
+        "stars": 77584
       },
       {
         "name": "shanraisshan/claude-code-best-practice",
-        "stars": 77511
+        "stars": 77562
       },
       {
         "name": "asgeirtj/system_prompts_leaks",
-        "stars": 75800
+        "stars": 75813
       }
     ],
     "devtools": [
       {
         "name": "affaan-m/ECC",
-        "stars": 333023
+        "stars": 333129
       },
       {
         "name": "stablyai/orca",
-        "stars": 229591
+        "stars": 229830
       },
       {
         "name": "DietrichGebert/ponytail",
-        "stars": 223697
+        "stars": 223840
       },
       {
         "name": "Graphify-Labs/graphify",
-        "stars": 167947
+        "stars": 168076
       },
       {
         "name": "openai/codex",
-        "stars": 140975
+        "stars": 140992
       },
       {
         "name": "tt-a1i/archify",
-        "stars": 116689
+        "stars": 116779
       },
       {
         "name": "OpenHands/OpenHands",
-        "stars": 96831
+        "stars": 96837
       },
       {
         "name": "puppeteer/puppeteer",
-        "stars": 96025
+        "stars": 96028
       },
       {
         "name": "rtk-ai/rtk",
-        "stars": 92093
+        "stars": 92143
       },
       {
         "name": "ComposioHQ/awesome-claude-skills",
-        "stars": 82620
+        "stars": 82632
       },
       {
         "name": "hoppscotch/hoppscotch",
-        "stars": 81293
+        "stars": 81296
       },
       {
         "name": "ayghri/i-have-adhd",
-        "stars": 68396
+        "stars": 68404
       },
       {
         "name": "herdrdev/herdr",
-        "stars": 57119
+        "stars": 57135
       },
       {
         "name": "sickn33/agentic-awesome-skills",
-        "stars": 56239
+        "stars": 56253
       },
       {
         "name": "DeusData/codebase-memory-mcp",
-        "stars": 50537
+        "stars": 50542
       },
       {
         "name": "usebruno/bruno",
-        "stars": 49139
+        "stars": 49142
       },
       {
         "name": "GitHubDaily/GitHubDaily",
-        "stars": 48870
+        "stars": 48871
       },
       {
         "name": "files-community/Files",
-        "stars": 47659
+        "stars": 47662
       },
       {
         "name": "streamlit/streamlit",
-        "stars": 47135
+        "stars": 47140
       },
       {
         "name": "sxyazi/yazi",
-        "stars": 44435
+        "stars": 44437
       },
       {
         "name": "wshobson/agents",
-        "stars": 44336
+        "stars": 44339
       },
       {
         "name": "agno-agi/agno",
@@ -1997,7 +1984,7 @@
       },
       {
         "name": "JCodesMore/ai-website-cloner-template",
-        "stars": 41753
+        "stars": 41761
       },
       {
         "name": "CorentinTh/it-tools",
@@ -2005,15 +1992,15 @@
       },
       {
         "name": "appsmithorg/appsmith",
-        "stars": 41437
+        "stars": 41435
       },
       {
         "name": "codewhale-hq/Codewhale",
-        "stars": 41316
+        "stars": 41317
       },
       {
         "name": "koalaman/shellcheck",
-        "stars": 40695
+        "stars": 40697
       },
       {
         "name": "freeCodeCamp/devdocs",
@@ -2021,7 +2008,7 @@
       },
       {
         "name": "lapce/lapce",
-        "stars": 39313
+        "stars": 39314
       },
       {
         "name": "httpie/cli",
@@ -2033,49 +2020,49 @@
       },
       {
         "name": "refinedev/refine",
-        "stars": 36184
+        "stars": 36185
       },
       {
         "name": "t8y2/dbx",
-        "stars": 35661
+        "stars": 35667
       }
     ],
     "devops": [
       {
         "name": "trimstray/the-book-of-secret-knowledge",
-        "stars": 270843
+        "stars": 270920
       },
       {
         "name": "bregman-arie/devops-exercises",
-        "stars": 87286
+        "stars": 87289
       },
       {
         "name": "netdata/netdata",
-        "stars": 82094
+        "stars": 82098
       },
       {
         "name": "binhnguyennus/awesome-scalability",
-        "stars": 76980
+        "stars": 76985
       },
       {
         "name": "nektos/act",
-        "stars": 73087
+        "stars": 73088
       },
       {
         "name": "go-gitea/gitea",
-        "stars": 59980
+        "stars": 59983
       },
       {
         "name": "getsentry/sentry",
-        "stars": 46082
+        "stars": 46085
       },
       {
         "name": "Kong/kong",
-        "stars": 44598
+        "stars": 44600
       },
       {
         "name": "Dokploy/dokploy",
-        "stars": 39364
+        "stars": 39366
       },
       {
         "name": "httpie/cli",
@@ -2087,23 +2074,23 @@
       },
       {
         "name": "floci-io/floci",
-        "stars": 32786
+        "stars": 32787
       },
       {
         "name": "dokku/dokku",
-        "stars": 32291
+        "stars": 32293
       },
       {
         "name": "MichaelCade/90DaysOfDevOps",
-        "stars": 31056
+        "stars": 31057
       },
       {
         "name": "kestra-io/kestra",
-        "stars": 30637
+        "stars": 30639
       },
       {
         "name": "jenkinsci/jenkins",
-        "stars": 26888
+        "stars": 26887
       },
       {
         "name": "yeasy/docker_practice",
@@ -2111,15 +2098,15 @@
       },
       {
         "name": "argoproj/argo-cd",
-        "stars": 24944
+        "stars": 24946
       },
       {
         "name": "getsops/sops",
-        "stars": 24211
+        "stars": 24215
       },
       {
         "name": "pranshuparmar/witr",
-        "stars": 23788
+        "stars": 23790
       },
       {
         "name": "lensapp/lens",
@@ -2127,7 +2114,7 @@
       },
       {
         "name": "milanm/DevOps-Roadmap",
-        "stars": 21170
+        "stars": 21171
       },
       {
         "name": "dariubs/GoBooks",
@@ -2159,65 +2146,65 @@
       },
       {
         "name": "dagger/dagger",
-        "stars": 16893
+        "stars": 16894
       }
     ],
     "linux": [
       {
         "name": "morluto/rea",
-        "stars": 519197
+        "stars": 519418
       },
       {
         "name": "trimstray/the-book-of-secret-knowledge",
-        "stars": 270843
+        "stars": 270920
       },
       {
         "name": "clash-verge-rev/clash-verge-rev",
-        "stars": 169632
+        "stars": 169643
       },
       {
         "name": "jlevy/the-art-of-command-line",
-        "stars": 163026
+        "stars": 163030
       },
       {
         "name": "rustdesk/rustdesk",
-        "stars": 139077
+        "stars": 139102
       },
       {
         "name": "sherlock-project/sherlock",
-        "stars": 124938
+        "stars": 124963
       },
       {
         "name": "nodejs/node",
-        "stars": 122888
+        "stars": 122897
       },
       {
         "name": "bregman-arie/devops-exercises",
-        "stars": 87286
+        "stars": 87289
       },
       {
         "name": "Z4nzu/hackingtool",
-        "stars": 83030
+        "stars": 83028
       },
       {
         "name": "ventoy/Ventoy",
-        "stars": 82797
+        "stars": 82805
       },
       {
         "name": "netdata/netdata",
-        "stars": 82094
+        "stars": 82098
       },
       {
         "name": "termux/termux-app",
-        "stars": 68403
+        "stars": 68416
       },
       {
         "name": "alacritty/alacritty",
-        "stars": 66798
+        "stars": 66801
       },
       {
         "name": "warpdotdev/warp",
-        "stars": 66481
+        "stars": 66482
       },
       {
         "name": "marktext/marktext",
@@ -2225,7 +2212,7 @@
       },
       {
         "name": "tw93/Pake",
-        "stars": 64934
+        "stars": 64937
       },
       {
         "name": "tldr-pages/tldr",
@@ -2233,23 +2220,23 @@
       },
       {
         "name": "BaaRai/ARTEX",
-        "stars": 61649
+        "stars": 61826
       },
       {
         "name": "agalwood/Motrix",
-        "stars": 60354
+        "stars": 60357
       },
       {
         "name": "FiloSottile/mkcert",
-        "stars": 60107
+        "stars": 60114
       },
       {
         "name": "PowerShell/PowerShell",
-        "stars": 56777
+        "stars": 56780
       },
       {
         "name": "WerWolv/ImHex",
-        "stars": 56527
+        "stars": 56530
       },
       {
         "name": "lencx/ChatGPT",
@@ -2257,37 +2244,37 @@
       },
       {
         "name": "yetone/magpie",
-        "stars": 54209
+        "stars": 54228
       },
       {
         "name": "team-spotube/spotube",
-        "stars": 51695
+        "stars": 51696
       },
       {
         "name": "GitHubDaily/GitHubDaily",
-        "stars": 48870
+        "stars": 48871
       },
       {
         "name": "walidboulanouar/freefall",
-        "stars": 48662
+        "stars": 48742
       },
       {
         "name": "GyulyVGC/sniffnet",
-        "stars": 44549
+        "stars": 44552
       },
       {
         "name": "sxyazi/yazi",
-        "stars": 44435
+        "stars": 44437
       },
       {
         "name": "KnifeLemon/Filee",
-        "stars": 41703
+        "stars": 41737
       }
     ],
     "data": [
       {
         "name": "t8y2/dbx",
-        "stars": 35661
+        "stars": 35667
       },
       {
         "name": "variety/variety",
@@ -2413,349 +2400,349 @@
     "mcp": [
       {
         "name": "morluto/rea",
-        "stars": 519197
+        "stars": 519418
       },
       {
         "name": "affaan-m/ECC",
-        "stars": 333023
+        "stars": 333129
       },
       {
         "name": "n8n-io/n8n",
-        "stars": 216221
+        "stars": 216238
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
-        "stars": 188872
+        "stars": 188876
       },
       {
         "name": "Graphify-Labs/graphify",
-        "stars": 167947
+        "stars": 168076
       },
       {
         "name": "farion1231/cc-switch",
-        "stars": 165670
+        "stars": 165683
       },
       {
         "name": "langgenius/dify",
-        "stars": 164077
+        "stars": 164088
       },
       {
         "name": "open-webui/open-webui",
-        "stars": 162666
+        "stars": 162682
       },
       {
         "name": "Snailclimb/JavaGuide",
-        "stars": 160157
+        "stars": 160159
       },
       {
         "name": "Panniantong/Agent-Reach",
-        "stars": 132106
+        "stars": 132186
       },
       {
         "name": "paperclipai/paperclip",
-        "stars": 126157
+        "stars": 126206
       },
       {
         "name": "browser-use/browser-use",
-        "stars": 124826
+        "stars": 124843
       },
       {
         "name": "heygen-com/hyperframes",
-        "stars": 118071
+        "stars": 118206
       },
       {
         "name": "D4Vinci/Scrapling",
-        "stars": 111284
+        "stars": 111304
       },
       {
         "name": "ruvnet/RuView",
-        "stars": 111042
+        "stars": 111059
       },
       {
         "name": "punkpeye/awesome-mcp-servers",
-        "stars": 99810
+        "stars": 99816
       },
       {
         "name": "cheaper-inference/OmniRoute",
-        "stars": 98735
+        "stars": 98829
       },
       {
         "name": "koala73/worldmonitor",
-        "stars": 96734
+        "stars": 96752
       },
       {
         "name": "career-ops-hq/career-ops",
-        "stars": 92200
+        "stars": 92251
       },
       {
         "name": "unclecode/crawl4ai",
-        "stars": 89684
+        "stars": 89691
       },
       {
         "name": "lobehub/lobehub",
-        "stars": 87045
+        "stars": 87046
       },
       {
         "name": "ruvnet/ruflo",
-        "stars": 85926
+        "stars": 85948
       },
       {
         "name": "rohitg00/ai-engineering-from-scratch",
-        "stars": 84830
+        "stars": 84838
       },
       {
         "name": "headroomlabs-ai/headroom",
-        "stars": 82908
+        "stars": 82921
       },
       {
         "name": "ComposioHQ/awesome-claude-skills",
-        "stars": 82620
+        "stars": 82632
       },
       {
         "name": "netdata/netdata",
-        "stars": 82094
+        "stars": 82098
       },
       {
         "name": "ZhuLinsen/daily_stock_analysis",
-        "stars": 79289
+        "stars": 79293
       },
       {
         "name": "upstash/context7",
-        "stars": 67243
+        "stars": 67252
       },
       {
         "name": "sansan0/TrendRadar",
-        "stars": 65297
+        "stars": 65313
       },
       {
         "name": "ChromeDevTools/chrome-devtools-mcp",
-        "stars": 65109
+        "stars": 65119
       },
       {
         "name": "t8y2/dbx",
-        "stars": 35661
+        "stars": 35667
       }
     ],
     "all": [
       {
         "name": "morluto/rea",
-        "stars": 519197
+        "stars": 519418
       },
       {
         "name": "affaan-m/ECC",
-        "stars": 333023
+        "stars": 333129
       },
       {
         "name": "deepseek-ai/deepseek-harness",
-        "stars": 303667
+        "stars": 303740
       },
       {
         "name": "trimstray/the-book-of-secret-knowledge",
-        "stars": 270843
+        "stars": 270920
       },
       {
         "name": "stablyai/orca",
-        "stars": 229591
+        "stars": 229830
       },
       {
         "name": "firecrawl/firecrawl",
-        "stars": 228081
+        "stars": 228297
       },
       {
         "name": "DietrichGebert/ponytail",
-        "stars": 223697
+        "stars": 223840
       },
       {
         "name": "clash-verge-rev/clash-verge-rev",
-        "stars": 169632
+        "stars": 169643
       },
       {
         "name": "Graphify-Labs/graphify",
-        "stars": 167947
+        "stars": 168076
       },
       {
         "name": "farion1231/cc-switch",
-        "stars": 165670
+        "stars": 165683
       },
       {
         "name": "langgenius/dify",
-        "stars": 164077
+        "stars": 164088
       },
       {
         "name": "Snailclimb/JavaGuide",
-        "stars": 160157
+        "stars": 160159
       },
       {
         "name": "langchain-ai/langchain",
-        "stars": 151433
+        "stars": 151437
       },
       {
         "name": "garrytan/gstack",
-        "stars": 146782
+        "stars": 146846
       },
       {
         "name": "openai/codex",
-        "stars": 140975
+        "stars": 140992
       },
       {
         "name": "rustdesk/rustdesk",
-        "stars": 139077
+        "stars": 139102
       },
       {
         "name": "Leonxlnx/taste-skill",
-        "stars": 136207
+        "stars": 136273
       },
       {
         "name": "Panniantong/Agent-Reach",
-        "stars": 132106
+        "stars": 132186
       },
       {
         "name": "paperclipai/paperclip",
-        "stars": 126157
+        "stars": 126206
       },
       {
         "name": "sherlock-project/sherlock",
-        "stars": 124938
+        "stars": 124963
       },
       {
         "name": "thedotmack/claude-mem",
-        "stars": 124864
+        "stars": 124886
       },
       {
         "name": "browser-use/browser-use",
-        "stars": 124826
+        "stars": 124843
       },
       {
         "name": "heygen-com/hyperframes",
-        "stars": 118071
+        "stars": 118206
       },
       {
         "name": "tt-a1i/archify",
-        "stars": 116689
+        "stars": 116779
       },
       {
         "name": "D4Vinci/Scrapling",
-        "stars": 111284
+        "stars": 111304
       },
       {
         "name": "ruvnet/RuView",
-        "stars": 111042
+        "stars": 111059
       },
       {
         "name": "google-gemini/gemini-cli",
-        "stars": 110514
+        "stars": 110520
       },
       {
         "name": "punkpeye/awesome-mcp-servers",
-        "stars": 99810
+        "stars": 99816
       },
       {
         "name": "cheaper-inference/OmniRoute",
-        "stars": 98735
+        "stars": 98829
       },
       {
         "name": "infiniflow/ragflow",
-        "stars": 97521
+        "stars": 97527
       },
       {
         "name": "OpenHands/OpenHands",
-        "stars": 96831
+        "stars": 96837
       },
       {
         "name": "koala73/worldmonitor",
-        "stars": 96734
+        "stars": 96752
       },
       {
         "name": "puppeteer/puppeteer",
-        "stars": 96025
+        "stars": 96028
       },
       {
         "name": "career-ops-hq/career-ops",
-        "stars": 92200
+        "stars": 92251
       },
       {
         "name": "rtk-ai/rtk",
-        "stars": 92093
+        "stars": 92143
       },
       {
         "name": "unclecode/crawl4ai",
-        "stars": 89684
+        "stars": 89691
       },
       {
         "name": "bytedance/deer-flow",
-        "stars": 88562
+        "stars": 88599
       },
       {
         "name": "ruvnet/ruflo",
-        "stars": 85926
+        "stars": 85948
       },
       {
         "name": "rohitg00/ai-engineering-from-scratch",
-        "stars": 84830
+        "stars": 84838
       },
       {
         "name": "microsoft/ai-agents-for-beginners",
-        "stars": 84633
+        "stars": 84658
       },
       {
         "name": "Z4nzu/hackingtool",
-        "stars": 83030
+        "stars": 83028
       },
       {
         "name": "headroomlabs-ai/headroom",
-        "stars": 82908
+        "stars": 82921
       },
       {
         "name": "ventoy/Ventoy",
-        "stars": 82797
+        "stars": 82805
       },
       {
         "name": "netdata/netdata",
-        "stars": 82094
+        "stars": 82098
       },
       {
         "name": "hoppscotch/hoppscotch",
-        "stars": 81293
+        "stars": 81296
       },
       {
         "name": "dair-ai/Prompt-Engineering-Guide",
-        "stars": 81129
+        "stars": 81134
       },
       {
         "name": "ZhuLinsen/daily_stock_analysis",
-        "stars": 79289
+        "stars": 79293
       },
       {
         "name": "ai-job-search-dev/ai-job-search",
-        "stars": 77565
+        "stars": 77584
       },
       {
         "name": "shanraisshan/claude-code-best-practice",
-        "stars": 77511
+        "stars": 77562
       },
       {
         "name": "binhnguyennus/awesome-scalability",
-        "stars": 76980
+        "stars": 76985
       },
       {
         "name": "nektos/act",
-        "stars": 73087
+        "stars": 73088
       },
       {
         "name": "ayghri/i-have-adhd",
-        "stars": 68396
+        "stars": 68404
       },
       {
         "name": "upstash/context7",
-        "stars": 67243
+        "stars": 67252
       },
       {
         "name": "alacritty/alacritty",
-        "stars": 66798
+        "stars": 66801
       },
       {
         "name": "warpdotdev/warp",
-        "stars": 66481
+        "stars": 66482
       },
       {
         "name": "marktext/marktext",
@@ -2763,87 +2750,87 @@
       },
       {
         "name": "sansan0/TrendRadar",
-        "stars": 65297
+        "stars": 65313
       },
       {
         "name": "ChromeDevTools/chrome-devtools-mcp",
-        "stars": 65109
+        "stars": 65119
       },
       {
         "name": "tw93/Pake",
-        "stars": 64934
+        "stars": 64937
       },
       {
         "name": "BaaRai/ARTEX",
-        "stars": 61649
+        "stars": 61826
       },
       {
         "name": "FiloSottile/mkcert",
-        "stars": 60107
+        "stars": 60114
       },
       {
         "name": "go-gitea/gitea",
-        "stars": 59980
+        "stars": 59983
       },
       {
         "name": "herdrdev/herdr",
-        "stars": 57119
+        "stars": 57135
       },
       {
         "name": "PowerShell/PowerShell",
-        "stars": 56777
+        "stars": 56780
       },
       {
         "name": "WerWolv/ImHex",
-        "stars": 56527
+        "stars": 56530
       },
       {
         "name": "sickn33/agentic-awesome-skills",
-        "stars": 56239
+        "stars": 56253
       },
       {
         "name": "yetone/magpie",
-        "stars": 54209
+        "stars": 54228
       },
       {
         "name": "team-spotube/spotube",
-        "stars": 51695
+        "stars": 51696
       },
       {
         "name": "DeusData/codebase-memory-mcp",
-        "stars": 50537
+        "stars": 50542
       },
       {
         "name": "usebruno/bruno",
-        "stars": 49139
+        "stars": 49142
       },
       {
         "name": "walidboulanouar/freefall",
-        "stars": 48662
+        "stars": 48742
       },
       {
         "name": "files-community/Files",
-        "stars": 47659
+        "stars": 47662
       },
       {
         "name": "streamlit/streamlit",
-        "stars": 47135
+        "stars": 47140
       },
       {
         "name": "Kong/kong",
-        "stars": 44598
+        "stars": 44600
       },
       {
         "name": "GyulyVGC/sniffnet",
-        "stars": 44549
+        "stars": 44552
       },
       {
         "name": "sxyazi/yazi",
-        "stars": 44435
+        "stars": 44437
       },
       {
         "name": "wshobson/agents",
-        "stars": 44336
+        "stars": 44339
       },
       {
         "name": "agno-agi/agno",
@@ -2851,11 +2838,11 @@
       },
       {
         "name": "JCodesMore/ai-website-cloner-template",
-        "stars": 41753
+        "stars": 41761
       },
       {
         "name": "KnifeLemon/Filee",
-        "stars": 41703
+        "stars": 41737
       },
       {
         "name": "CorentinTh/it-tools",
@@ -2863,15 +2850,15 @@
       },
       {
         "name": "appsmithorg/appsmith",
-        "stars": 41437
+        "stars": 41435
       },
       {
         "name": "codewhale-hq/Codewhale",
-        "stars": 41316
+        "stars": 41317
       },
       {
         "name": "koalaman/shellcheck",
-        "stars": 40695
+        "stars": 40697
       },
       {
         "name": "freeCodeCamp/devdocs",
@@ -2879,7 +2866,7 @@
       },
       {
         "name": "lapce/lapce",
-        "stars": 39313
+        "stars": 39314
       },
       {
         "name": "httpie/cli",
@@ -2891,39 +2878,39 @@
       },
       {
         "name": "refinedev/refine",
-        "stars": 36184
+        "stars": 36185
       },
       {
         "name": "t8y2/dbx",
-        "stars": 35661
+        "stars": 35667
       },
       {
         "name": "floci-io/floci",
-        "stars": 32786
+        "stars": 32787
       },
       {
         "name": "dokku/dokku",
-        "stars": 32291
+        "stars": 32293
       },
       {
         "name": "kestra-io/kestra",
-        "stars": 30637
+        "stars": 30639
       },
       {
         "name": "jenkinsci/jenkins",
-        "stars": 26888
+        "stars": 26887
       },
       {
         "name": "argoproj/argo-cd",
-        "stars": 24944
+        "stars": 24946
       },
       {
         "name": "getsops/sops",
-        "stars": 24211
+        "stars": 24215
       },
       {
         "name": "pranshuparmar/witr",
-        "stars": 23788
+        "stars": 23790
       },
       {
         "name": "lensapp/lens",
@@ -2931,7 +2918,7 @@
       },
       {
         "name": "milanm/DevOps-Roadmap",
-        "stars": 21170
+        "stars": 21171
       },
       {
         "name": "Tracer-Cloud/opensre",
@@ -2951,7 +2938,7 @@
       },
       {
         "name": "dagger/dagger",
-        "stars": 16893
+        "stars": 16894
       },
       {
         "name": "variety/variety",
@@ -3053,127 +3040,127 @@
     "emerging": [
       {
         "name": "BaaRai/ARTEX",
-        "stars": 61649
+        "stars": 61826
       },
       {
         "name": "walidboulanouar/freefall",
-        "stars": 48662
+        "stars": 48742
       },
       {
         "name": "wrong-nebula/sculta",
-        "stars": 43560
+        "stars": 43656
       },
       {
         "name": "tangency-labs/solidcraft",
-        "stars": 23899
+        "stars": 23923
       },
       {
         "name": "ersinkoc/phonebox",
-        "stars": 21676
+        "stars": 21725
       },
       {
         "name": "LewisOrton/tailremote",
-        "stars": 21108
+        "stars": 21151
       },
       {
         "name": "libracoder/kiri",
-        "stars": 19998
+        "stars": 20010
       },
       {
         "name": "erkamyaman/rust-anything",
-        "stars": 19092
+        "stars": 19111
       },
       {
         "name": "l0ng-ai/openidea",
-        "stars": 18413
+        "stars": 18421
       },
       {
         "name": "horizon-rust/horizon",
-        "stars": 16486
+        "stars": 16495
       },
       {
         "name": "microsoft/FreeHand",
-        "stars": 15609
+        "stars": 15623
       },
       {
         "name": "gary23w/f-ck_data_brokers",
-        "stars": 14957
+        "stars": 15010
       },
       {
         "name": "PopostAI/popost",
-        "stars": 14291
+        "stars": 14338
       },
       {
-        "name": "thtbee/nectarlink",
-        "stars": 11674
+        "name": "offhive/nectarlink",
+        "stars": 11701
       },
       {
         "name": "mdiri-ai/SoduWork",
-        "stars": 10367
-      },
-      {
-        "name": "HKUDS/Game-Anything",
-        "stars": 10273
+        "stars": 10369
       },
       {
         "name": "saadkamal/opensky",
-        "stars": 10270
+        "stars": 10303
+      },
+      {
+        "name": "HKUDS/Game-Anything",
+        "stars": 10292
       },
       {
         "name": "shinyobjectz/raea",
-        "stars": 10193
+        "stars": 10277
       },
       {
         "name": "microsoft/TokenEconomizer",
-        "stars": 9829
+        "stars": 9832
       },
       {
         "name": "valentderah/totk-pc-recomp",
-        "stars": 9622
+        "stars": 9628
       },
       {
         "name": "qybaihe/bla",
-        "stars": 9500
-      },
-      {
-        "name": "vercel-labs/ui",
-        "stars": 9391
+        "stars": 9505
       },
       {
         "name": "physicsdolphin/nv-uefi-unlocker",
-        "stars": 9112
+        "stars": 9468
+      },
+      {
+        "name": "vercel-labs/ui",
+        "stars": 9393
       },
       {
         "name": "EL4CTEO/blender-skills",
-        "stars": 8832
-      },
-      {
-        "name": "EL4CTEO/fast-anything",
-        "stars": 8805
-      },
-      {
-        "name": "haydenschmitty/floorplan",
-        "stars": 8803
+        "stars": 8858
       },
       {
         "name": "FortoGraphy/prism-download-manager",
-        "stars": 8764
+        "stars": 8831
+      },
+      {
+        "name": "EL4CTEO/fast-anything",
+        "stars": 8827
+      },
+      {
+        "name": "haydenschmitty/floorplan",
+        "stars": 8810
       },
       {
         "name": "InukaAsith/TwinDesk",
-        "stars": 8757
+        "stars": 8766
       },
       {
         "name": "future-agi/omega",
-        "stars": 8587
+        "stars": 8625
       },
       {
         "name": "Leonxlnx/earshot",
-        "stars": 8371
+        "stars": 8388
       },
       {
         "name": "nexu-io/opengame",
-        "stars": 8326
+        "stars": 8337
       },
       {
         "name": "KKKKhazix/agent-autoloop",
@@ -3181,15 +3168,15 @@
       },
       {
         "name": "simplexai-labs/linger",
-        "stars": 7638
+        "stars": 7652
       },
       {
         "name": "lymvista/DeskDive",
-        "stars": 7567
+        "stars": 7595
       },
       {
         "name": "grapedjuice/aeri",
-        "stars": 7314
+        "stars": 7340
       },
       {
         "name": "ARahim3/DigUp",
@@ -3197,107 +3184,107 @@
       },
       {
         "name": "onehumanbeing/esp32-iphone-agent",
-        "stars": 6714
+        "stars": 6734
       },
       {
         "name": "INK-Q/agy-fast",
-        "stars": 6683
+        "stars": 6694
       },
       {
         "name": "clipy-recorder/clipy",
-        "stars": 6668
-      },
-      {
-        "name": "expo/exact",
-        "stars": 6613
+        "stars": 6670
       },
       {
         "name": "zheznanohana/nekodrop",
-        "stars": 6588
+        "stars": 6628
+      },
+      {
+        "name": "expo/exact",
+        "stars": 6618
       },
       {
         "name": "RMvdesi/obsidian-prism",
-        "stars": 6484
+        "stars": 6486
       },
       {
         "name": "context-dot-dev/blood-browser",
-        "stars": 6240
+        "stars": 6349
       },
       {
         "name": "pierridotite/mobile-agent-testers",
-        "stars": 6002
+        "stars": 6007
       },
       {
         "name": "FrigadeHQ/yogurt",
-        "stars": 5722
+        "stars": 5738
       },
       {
         "name": "Bndrwe/bob",
-        "stars": 5626
+        "stars": 5683
       },
       {
         "name": "net-merge/net-merge",
-        "stars": 5454
-      },
-      {
-        "name": "mrnote-ai/MRNote",
-        "stars": 5066
-      },
-      {
-        "name": "wquguru/cicada",
-        "stars": 5033
+        "stars": 5480
       },
       {
         "name": "DeadInternetStudios/wet-pixels",
-        "stars": 4985
+        "stars": 5215
+      },
+      {
+        "name": "mrnote-ai/MRNote",
+        "stars": 5078
+      },
+      {
+        "name": "wquguru/cicada",
+        "stars": 5036
       },
       {
         "name": "NVlabs/nanolize",
-        "stars": 4830
+        "stars": 4852
       },
       {
         "name": "helloHub1212/dsh-windows-mcp",
-        "stars": 4545
+        "stars": 4548
+      },
+      {
+        "name": "xevrion/hatchzip",
+        "stars": 4530
       },
       {
         "name": "XinaTian/MROffice",
         "stars": 4529
       },
       {
-        "name": "xevrion/hatchzip",
-        "stars": 4518
-      },
-      {
         "name": "reacher-z/Awesome-REA",
-        "stars": 4360
+        "stars": 4363
       },
       {
         "name": "KettuAI/Kettu",
-        "stars": 4156
+        "stars": 4165
       },
       {
         "name": "imxieyi/Kernarium",
-        "stars": 4128
+        "stars": 4134
       },
       {
         "name": "qianyiai/KuroCat",
-        "stars": 3956
+        "stars": 3959
       },
       {
         "name": "anshpay/simbox",
-        "stars": 3875
+        "stars": 3876
       },
       {
         "name": "stencil-hq/tern",
-        "stars": 3687
+        "stars": 3696
       },
       {
         "name": "DozenTwelve/Papermorph",
-        "stars": 3580
+        "stars": 3581
       },
       {
         "name": "Minglink/dsh-jailbreak-workflow",
-        "stars": 3569
+        "stars": 3571
       },
       {
         "name": "t4t5/owly",
@@ -3305,59 +3292,59 @@
       },
       {
         "name": "indexable-inc/blaze",
-        "stars": 3522
-      },
-      {
-        "name": "N1nEmAn/sapper-v2",
-        "stars": 3275
-      },
-      {
-        "name": "nihui/h3-ncnn-vulkan",
-        "stars": 3262
+        "stars": 3525
       },
       {
         "name": "flohoeller/affectui",
-        "stars": 3260
+        "stars": 3279
+      },
+      {
+        "name": "N1nEmAn/sapper-v2",
+        "stars": 3277
+      },
+      {
+        "name": "nihui/h3-ncnn-vulkan",
+        "stars": 3271
       },
       {
         "name": "erkamyaman/sleepytoken",
-        "stars": 3052
+        "stars": 3066
       },
       {
         "name": "nexu-io/opentv",
-        "stars": 3011
+        "stars": 3012
       },
       {
         "name": "andrew-babo/muse4ai",
-        "stars": 2989
+        "stars": 2990
       },
       {
         "name": "JosssphZhou/poki",
-        "stars": 2985
+        "stars": 2987
       },
       {
         "name": "komako-workshop/stringers",
-        "stars": 2743
+        "stars": 2753
       },
       {
         "name": "daedlock/hyperbox",
-        "stars": 2728
+        "stars": 2740
       },
       {
         "name": "hanzohanzhe/Grandet",
-        "stars": 2258
+        "stars": 2262
       },
       {
         "name": "rustyardorg/rustyard",
-        "stars": 2228
+        "stars": 2247
       },
       {
         "name": "warpdotdev/open-factory-spec",
-        "stars": 2129
+        "stars": 2151
       },
       {
         "name": "sherwinvishesh/clara",
-        "stars": 1807
+        "stars": 1808
       },
       {
         "name": "serveroshq/panel",
@@ -3365,11 +3352,11 @@
       },
       {
         "name": "githubnext/projections",
-        "stars": 1464
+        "stars": 1465
       },
       {
         "name": "chen9965/shift",
-        "stars": 1420
+        "stars": 1422
       },
       {
         "name": "alexeyw/lot-map",
@@ -3388,6 +3375,10 @@
         "stars": 1238
       },
       {
+        "name": "farrashaykar/not-just-x",
+        "stars": 1203
+      },
+      {
         "name": "NB-Corp/gpt-with-taste",
         "stars": 1199
       },
@@ -3396,12 +3387,8 @@
         "stars": 1196
       },
       {
-        "name": "farrashaykar/not-just-x",
-        "stars": 1195
-      },
-      {
         "name": "clipy-recorder/codex-screen-recorder",
-        "stars": 1175
+        "stars": 1174
       },
       {
         "name": "Paradigm-Study/claude-share",
@@ -3409,11 +3396,11 @@
       },
       {
         "name": "2hjaito/davish",
-        "stars": 1129
+        "stars": 1134
       },
       {
         "name": "kitlangton/scrawl",
-        "stars": 1092
+        "stars": 1093
       },
       {
         "name": "sherwinvishesh/Intelligent-Model-Router",
@@ -3425,27 +3412,27 @@
       },
       {
         "name": "bubugx/lumo",
-        "stars": 1035
+        "stars": 1041
       },
       {
         "name": "LeoBernazzoli/co-op",
-        "stars": 1013
+        "stars": 1014
       },
       {
         "name": "brunnojob/cifuse",
-        "stars": 510
+        "stars": 511
       },
       {
         "name": "adramelech/MyXterm",
-        "stars": 482
+        "stars": 484
       },
       {
         "name": "boracomet/gocker",
-        "stars": 384
+        "stars": 386
       },
       {
         "name": "brunnojob/stackatlas",
-        "stars": 255
+        "stars": 256
       },
       {
         "name": "badrrefaat13/autodesk-sketchbook-pro",
@@ -3667,15 +3654,15 @@
     "watch": [
       {
         "name": "stablyai/orca",
-        "stars": 229591
+        "stars": 229830
       },
       {
         "name": "openai/codex",
-        "stars": 140975
+        "stars": 140992
       },
       {
         "name": "t8y2/dbx",
-        "stars": 35661
+        "stars": 35667
       }
     ]
   }
