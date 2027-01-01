@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T16:57:09.297Z",
-  "previous_at": null,
+  "generated_at": "2027-01-01T16:58:03.208Z",
+  "previous_at": "2027-01-01T16:57:09.297Z",
   "categories": [
     {
       "id": "agents",
@@ -33,15 +33,15 @@
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 332993,
+        "stars": 332994,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
         "ownerType": "User",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 1
       },
       {
         "name": "deepseek-ai/deepseek-harness",
@@ -52,9 +52,9 @@
         "owner": "deepseek-ai",
         "ownerType": "Organization",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "NousResearch/hermes-agent",
@@ -65,9 +65,9 @@
         "owner": "NousResearch",
         "ownerType": "Organization",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "stablyai/orca",
@@ -78,22 +78,22 @@
         "owner": "stablyai",
         "ownerType": "Organization",
         "rank": 4,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 4,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 228029,
+        "stars": 228031,
         "license": "AGPL-3.0",
         "created": "2024-04-15T21:02:29Z",
         "owner": "firecrawl",
         "ownerType": "Organization",
         "rank": 5,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 5,
+        "rankDelta": 0,
+        "starDelta": 2
       },
       {
         "name": "DietrichGebert/ponytail",
@@ -104,9 +104,9 @@
         "owner": "DietrichGebert",
         "ownerType": "User",
         "rank": 6,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 6,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
@@ -117,9 +117,9 @@
         "owner": "Significant-Gravitas",
         "ownerType": "Organization",
         "rank": 7,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 7,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Graphify-Labs/graphify",
@@ -130,9 +130,9 @@
         "owner": "Graphify-Labs",
         "ownerType": "Organization",
         "rank": 8,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 8,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "langchain-ai/langchain",
@@ -143,9 +143,9 @@
         "owner": "langchain-ai",
         "ownerType": "Organization",
         "rank": 9,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 9,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "garrytan/gstack",
@@ -156,24 +156,24 @@
         "owner": "garrytan",
         "ownerType": "User",
         "rank": 10,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 10,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ],
     "devtools": [
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 332993,
+        "stars": 332994,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
         "ownerType": "User",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 1
       },
       {
         "name": "stablyai/orca",
@@ -184,9 +184,9 @@
         "owner": "stablyai",
         "ownerType": "Organization",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "DietrichGebert/ponytail",
@@ -197,9 +197,9 @@
         "owner": "DietrichGebert",
         "ownerType": "User",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Graphify-Labs/graphify",
@@ -210,22 +210,22 @@
         "owner": "Graphify-Labs",
         "ownerType": "Organization",
         "rank": 4,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 4,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "openai/codex",
         "description": "Coding agent that runs in your terminal",
-        "stars": 140963,
+        "stars": 140964,
         "license": "Apache-2.0",
         "created": "2025-04-13T05:37:54Z",
         "owner": "openai",
         "ownerType": "Organization",
         "rank": 5,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 5,
+        "rankDelta": 0,
+        "starDelta": 1
       },
       {
         "name": "tt-a1i/archify",
@@ -236,9 +236,9 @@
         "owner": "tt-a1i",
         "ownerType": "User",
         "rank": 6,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 6,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "OpenHands/OpenHands",
@@ -249,9 +249,9 @@
         "owner": "OpenHands",
         "ownerType": "Organization",
         "rank": 7,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 7,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "puppeteer/puppeteer",
@@ -262,9 +262,9 @@
         "owner": "puppeteer",
         "ownerType": "Organization",
         "rank": 8,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 8,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "rtk-ai/rtk",
@@ -275,9 +275,9 @@
         "owner": "rtk-ai",
         "ownerType": "Organization",
         "rank": 9,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 9,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "ComposioHQ/awesome-claude-skills",
@@ -288,9 +288,9 @@
         "owner": "ComposioHQ",
         "ownerType": "Organization",
         "rank": 10,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 10,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ],
     "devops": [
@@ -303,9 +303,9 @@
         "owner": "trimstray",
         "ownerType": "User",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "bregman-arie/devops-exercises",
@@ -316,9 +316,9 @@
         "owner": "bregman-arie",
         "ownerType": "User",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "netdata/netdata",
@@ -329,9 +329,9 @@
         "owner": "netdata",
         "ownerType": "Organization",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "binhnguyennus/awesome-scalability",
@@ -342,9 +342,9 @@
         "owner": "binhnguyennus",
         "ownerType": "User",
         "rank": 4,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 4,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "nektos/act",
@@ -355,9 +355,9 @@
         "owner": "nektos",
         "ownerType": "Organization",
         "rank": 5,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 5,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "go-gitea/gitea",
@@ -368,9 +368,9 @@
         "owner": "go-gitea",
         "ownerType": "Organization",
         "rank": 6,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 6,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "getsentry/sentry",
@@ -381,9 +381,9 @@
         "owner": "getsentry",
         "ownerType": "Organization",
         "rank": 7,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 7,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Kong/kong",
@@ -394,9 +394,9 @@
         "owner": "Kong",
         "ownerType": "Organization",
         "rank": 8,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 8,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Dokploy/dokploy",
@@ -407,9 +407,9 @@
         "owner": "Dokploy",
         "ownerType": "Organization",
         "rank": 9,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 9,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "httpie/cli",
@@ -420,24 +420,24 @@
         "owner": "httpie",
         "ownerType": "Organization",
         "rank": 10,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 10,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ],
     "linux": [
       {
         "name": "morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "stars": 519121,
+        "stars": 519122,
         "license": "MIT",
         "created": "2026-04-14T00:51:32Z",
         "owner": "morluto",
         "ownerType": "User",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 1
       },
       {
         "name": "trimstray/the-book-of-secret-knowledge",
@@ -448,9 +448,9 @@
         "owner": "trimstray",
         "ownerType": "User",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "clash-verge-rev/clash-verge-rev",
@@ -461,9 +461,9 @@
         "owner": "clash-verge-rev",
         "ownerType": "Organization",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "jlevy/the-art-of-command-line",
@@ -474,9 +474,9 @@
         "owner": "jlevy",
         "ownerType": "User",
         "rank": 4,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 4,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "rustdesk/rustdesk",
@@ -487,9 +487,9 @@
         "owner": "rustdesk",
         "ownerType": "User",
         "rank": 5,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 5,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "sherlock-project/sherlock",
@@ -500,9 +500,9 @@
         "owner": "sherlock-project",
         "ownerType": "Organization",
         "rank": 6,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 6,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "nodejs/node",
@@ -513,9 +513,9 @@
         "owner": "nodejs",
         "ownerType": "Organization",
         "rank": 7,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 7,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "bregman-arie/devops-exercises",
@@ -526,9 +526,9 @@
         "owner": "bregman-arie",
         "ownerType": "User",
         "rank": 8,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 8,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Z4nzu/hackingtool",
@@ -539,9 +539,9 @@
         "owner": "Z4nzu",
         "ownerType": "User",
         "rank": 9,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 9,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "ventoy/Ventoy",
@@ -552,9 +552,9 @@
         "owner": "ventoy",
         "ownerType": "User",
         "rank": 10,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 10,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ],
     "data": [
@@ -567,9 +567,9 @@
         "owner": "t8y2",
         "ownerType": "User",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "variety/variety",
@@ -580,9 +580,9 @@
         "owner": "variety",
         "ownerType": "Organization",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "rust-db/refinery",
@@ -593,9 +593,9 @@
         "owner": "rust-db",
         "ownerType": "Organization",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "percona/percona-toolkit",
@@ -606,9 +606,9 @@
         "owner": "percona",
         "ownerType": "Organization",
         "rank": 4,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 4,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "dorylab/dory",
@@ -619,9 +619,9 @@
         "owner": "dorylab",
         "ownerType": "Organization",
         "rank": 5,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 5,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "didin1453fatih/dbdesigner.id",
@@ -632,9 +632,9 @@
         "owner": "didin1453fatih",
         "ownerType": "User",
         "rank": 6,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 6,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "badrrefaat13/autodesk-sketchbook-pro",
@@ -645,9 +645,9 @@
         "owner": "badrrefaat13",
         "ownerType": "User",
         "rank": 7,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 7,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "call518/MCP-PostgreSQL-Ops",
@@ -658,9 +658,9 @@
         "owner": "call518",
         "ownerType": "User",
         "rank": 8,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 8,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "hannesrudolph/sqlite-explorer-fastmcp-mcp-server",
@@ -671,9 +671,9 @@
         "owner": "hannesrudolph",
         "ownerType": "User",
         "rank": 9,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 9,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "fj1981/dqex",
@@ -684,37 +684,37 @@
         "owner": "fj1981",
         "ownerType": "User",
         "rank": 10,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 10,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ],
     "mcp": [
       {
         "name": "morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "stars": 519121,
+        "stars": 519122,
         "license": "MIT",
         "created": "2026-04-14T00:51:32Z",
         "owner": "morluto",
         "ownerType": "User",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 1
       },
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 332993,
+        "stars": 332995,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
         "ownerType": "User",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 2
       },
       {
         "name": "n8n-io/n8n",
@@ -725,9 +725,9 @@
         "owner": "n8n-io",
         "ownerType": "Organization",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
@@ -738,9 +738,9 @@
         "owner": "Significant-Gravitas",
         "ownerType": "Organization",
         "rank": 4,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 4,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Graphify-Labs/graphify",
@@ -751,9 +751,9 @@
         "owner": "Graphify-Labs",
         "ownerType": "Organization",
         "rank": 5,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 5,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "farion1231/cc-switch",
@@ -764,9 +764,9 @@
         "owner": "farion1231",
         "ownerType": "User",
         "rank": 6,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 6,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "langgenius/dify",
@@ -777,9 +777,9 @@
         "owner": "langgenius",
         "ownerType": "Organization",
         "rank": 7,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 7,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "open-webui/open-webui",
@@ -790,9 +790,9 @@
         "owner": "open-webui",
         "ownerType": "Organization",
         "rank": 8,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 8,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Snailclimb/JavaGuide",
@@ -803,9 +803,9 @@
         "owner": "Snailclimb",
         "ownerType": "User",
         "rank": 9,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 9,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Panniantong/Agent-Reach",
@@ -816,37 +816,37 @@
         "owner": "Panniantong",
         "ownerType": "User",
         "rank": 10,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 10,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ],
     "all": [
       {
         "name": "morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "stars": 519121,
+        "stars": 519122,
         "license": "MIT",
         "created": "2026-04-14T00:51:32Z",
         "owner": "morluto",
         "ownerType": "User",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 1
       },
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 332993,
+        "stars": 332995,
         "license": "MIT",
         "created": "2026-01-18T00:51:51Z",
         "owner": "affaan-m",
         "ownerType": "User",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 2
       },
       {
         "name": "deepseek-ai/deepseek-harness",
@@ -857,9 +857,9 @@
         "owner": "deepseek-ai",
         "ownerType": "Organization",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "NousResearch/hermes-agent",
@@ -870,9 +870,9 @@
         "owner": "NousResearch",
         "ownerType": "Organization",
         "rank": 4,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 4,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "trimstray/the-book-of-secret-knowledge",
@@ -883,9 +883,9 @@
         "owner": "trimstray",
         "ownerType": "User",
         "rank": 5,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 5,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "stablyai/orca",
@@ -896,22 +896,22 @@
         "owner": "stablyai",
         "ownerType": "Organization",
         "rank": 6,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 6,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 228029,
+        "stars": 228031,
         "license": "AGPL-3.0",
         "created": "2024-04-15T21:02:29Z",
         "owner": "firecrawl",
         "ownerType": "Organization",
         "rank": 7,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 7,
+        "rankDelta": 0,
+        "starDelta": 2
       },
       {
         "name": "DietrichGebert/ponytail",
@@ -922,9 +922,9 @@
         "owner": "DietrichGebert",
         "ownerType": "User",
         "rank": 8,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 8,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "n8n-io/n8n",
@@ -935,9 +935,9 @@
         "owner": "n8n-io",
         "ownerType": "Organization",
         "rank": 9,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 9,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
@@ -948,9 +948,9 @@
         "owner": "Significant-Gravitas",
         "ownerType": "Organization",
         "rank": 10,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 10,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ],
     "emerging": [
@@ -963,9 +963,9 @@
         "owner": "BaaRai",
         "ownerType": "User",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "walidboulanouar/freefall",
@@ -976,9 +976,9 @@
         "owner": "walidboulanouar",
         "ownerType": "User",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "wrong-nebula/sculta",
@@ -989,9 +989,9 @@
         "owner": "wrong-nebula",
         "ownerType": "User",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "tangency-labs/solidcraft",
@@ -1002,9 +1002,9 @@
         "owner": "tangency-labs",
         "ownerType": "Organization",
         "rank": 4,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 4,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "ersinkoc/phonebox",
@@ -1015,9 +1015,9 @@
         "owner": "ersinkoc",
         "ownerType": "User",
         "rank": 5,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 5,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "LewisOrton/tailremote",
@@ -1028,9 +1028,9 @@
         "owner": "LewisOrton",
         "ownerType": "User",
         "rank": 6,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 6,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "libracoder/kiri",
@@ -1041,9 +1041,9 @@
         "owner": "libracoder",
         "ownerType": "User",
         "rank": 7,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 7,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "erkamyaman/rust-anything",
@@ -1054,9 +1054,9 @@
         "owner": "erkamyaman",
         "ownerType": "User",
         "rank": 8,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 8,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "l0ng-ai/openidea",
@@ -1067,9 +1067,9 @@
         "owner": "l0ng-ai",
         "ownerType": "User",
         "rank": 9,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 9,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "horizon-rust/horizon",
@@ -1080,9 +1080,9 @@
         "owner": "horizon-rust",
         "ownerType": "Organization",
         "rank": 10,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 10,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ],
     "watch": [
@@ -1095,22 +1095,22 @@
         "owner": "stablyai",
         "ownerType": "Organization",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "openai/codex",
         "description": "Coding agent that runs in your terminal",
-        "stars": 140963,
+        "stars": 140964,
         "license": "Apache-2.0",
         "created": "2025-04-13T05:37:54Z",
         "owner": "openai",
         "ownerType": "Organization",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 1
       },
       {
         "name": "t8y2/dbx",
@@ -1121,24 +1121,202 @@
         "owner": "t8y2",
         "ownerType": "User",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ]
   },
-  "rising": [],
-  "accelerating": [],
-  "falling": [],
+  "rising": [
+    {
+      "name": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 332995,
+      "license": "MIT",
+      "created": "2026-01-18T00:51:51Z",
+      "owner": "affaan-m",
+      "ownerType": "User",
+      "rank": 2,
+      "previousRank": 2,
+      "rankDelta": 0,
+      "starDelta": 2
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 228031,
+      "license": "AGPL-3.0",
+      "created": "2024-04-15T21:02:29Z",
+      "owner": "firecrawl",
+      "ownerType": "Organization",
+      "rank": 7,
+      "previousRank": 7,
+      "rankDelta": 0,
+      "starDelta": 2
+    },
+    {
+      "name": "yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "stars": 54200,
+      "license": "MIT",
+      "created": "2026-09-23T16:22:35Z",
+      "owner": "yetone",
+      "ownerType": "User",
+      "rank": 82,
+      "previousRank": 82,
+      "rankDelta": 0,
+      "starDelta": 2
+    },
+    {
+      "name": "morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 519122,
+      "license": "MIT",
+      "created": "2026-04-14T00:51:32Z",
+      "owner": "morluto",
+      "ownerType": "User",
+      "rank": 1,
+      "previousRank": 1,
+      "rankDelta": 0,
+      "starDelta": 1
+    },
+    {
+      "name": "openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "stars": 140964,
+      "license": "Apache-2.0",
+      "created": "2025-04-13T05:37:54Z",
+      "owner": "openai",
+      "ownerType": "Organization",
+      "rank": 20,
+      "previousRank": 20,
+      "rankDelta": 0,
+      "starDelta": 1
+    },
+    {
+      "name": "sansan0/TrendRadar",
+      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
+      "stars": 65292,
+      "license": "GPL-3.0",
+      "created": "2025-04-28T11:42:16Z",
+      "owner": "sansan0",
+      "ownerType": "User",
+      "rank": 69,
+      "previousRank": 69,
+      "rankDelta": 0,
+      "starDelta": 1
+    }
+  ],
+  "accelerating": [
+    {
+      "name": "yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "stars": 54200,
+      "license": "MIT",
+      "created": "2026-09-23T16:22:35Z",
+      "owner": "yetone",
+      "ownerType": "User",
+      "rank": 82,
+      "previousRank": 82,
+      "rankDelta": 0,
+      "starDelta": 2,
+      "growthPercent": 0.0036901730691169415
+    },
+    {
+      "name": "sansan0/TrendRadar",
+      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
+      "stars": 65292,
+      "license": "GPL-3.0",
+      "created": "2025-04-28T11:42:16Z",
+      "owner": "sansan0",
+      "ownerType": "User",
+      "rank": 69,
+      "previousRank": 69,
+      "rankDelta": 0,
+      "starDelta": 1,
+      "growthPercent": 0.0015316046622045917
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 228031,
+      "license": "AGPL-3.0",
+      "created": "2024-04-15T21:02:29Z",
+      "owner": "firecrawl",
+      "ownerType": "Organization",
+      "rank": 7,
+      "previousRank": 7,
+      "rankDelta": 0,
+      "starDelta": 2,
+      "growthPercent": 0.0008770814238539835
+    },
+    {
+      "name": "openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "stars": 140964,
+      "license": "Apache-2.0",
+      "created": "2025-04-13T05:37:54Z",
+      "owner": "openai",
+      "ownerType": "Organization",
+      "rank": 20,
+      "previousRank": 20,
+      "rankDelta": 0,
+      "starDelta": 1,
+      "growthPercent": 0.0007094060143441896
+    },
+    {
+      "name": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 332995,
+      "license": "MIT",
+      "created": "2026-01-18T00:51:51Z",
+      "owner": "affaan-m",
+      "ownerType": "User",
+      "rank": 2,
+      "previousRank": 2,
+      "rankDelta": 0,
+      "starDelta": 2,
+      "growthPercent": 0.0006006132261038521
+    },
+    {
+      "name": "morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 519122,
+      "license": "MIT",
+      "created": "2026-04-14T00:51:32Z",
+      "owner": "morluto",
+      "ownerType": "User",
+      "rank": 1,
+      "previousRank": 1,
+      "rankDelta": 0,
+      "starDelta": 1,
+      "growthPercent": 0.000192633316702657
+    }
+  ],
+  "falling": [
+    {
+      "name": "browser-use/browser-use",
+      "description": "Stealth browser infrastructure for AI agents.",
+      "stars": 124822,
+      "license": "MIT",
+      "created": "2024-10-31T16:00:56Z",
+      "owner": "browser-use",
+      "ownerType": "Organization",
+      "rank": 27,
+      "previousRank": 27,
+      "rankDelta": 0,
+      "starDelta": -1
+    }
+  ],
   "developers": [
     {
       "name": "morluto",
-      "score": 522329,
+      "score": 522331,
       "repos": [
         {
           "name": "morluto/rea",
           "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-          "stars": 519121,
+          "stars": 519122,
           "license": "MIT",
           "created": "2026-04-14T00:51:32Z",
           "owner": "morluto",
@@ -1156,7 +1334,7 @@
         {
           "name": "morluto/jacobian",
           "description": "Composable mathematics tools for agents",
-          "stars": 393,
+          "stars": 394,
           "license": "MIT",
           "created": "2026-07-23T09:08:45Z",
           "owner": "morluto",
@@ -1166,12 +1344,12 @@
     },
     {
       "name": "affaan-m",
-      "score": 335285,
+      "score": 335287,
       "repos": [
         {
           "name": "affaan-m/ECC",
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "stars": 332993,
+          "stars": 332995,
           "license": "MIT",
           "created": "2026-01-18T00:51:51Z",
           "owner": "affaan-m",
@@ -1457,7 +1635,7 @@
     "agents": [
       {
         "name": "affaan-m/ECC",
-        "stars": 332993
+        "stars": 332994
       },
       {
         "name": "deepseek-ai/deepseek-harness",
@@ -1473,7 +1651,7 @@
       },
       {
         "name": "firecrawl/firecrawl",
-        "stars": 228029
+        "stars": 228031
       },
       {
         "name": "DietrichGebert/ponytail",
@@ -1497,7 +1675,7 @@
       },
       {
         "name": "openai/codex",
-        "stars": 140963
+        "stars": 140964
       },
       {
         "name": "Leonxlnx/taste-skill",
@@ -1513,7 +1691,7 @@
       },
       {
         "name": "browser-use/browser-use",
-        "stars": 124823
+        "stars": 124822
       },
       {
         "name": "heygen-com/hyperframes",
@@ -1583,7 +1761,7 @@
     "devtools": [
       {
         "name": "affaan-m/ECC",
-        "stars": 332993
+        "stars": 332994
       },
       {
         "name": "stablyai/orca",
@@ -1599,7 +1777,7 @@
       },
       {
         "name": "openai/codex",
-        "stars": 140963
+        "stars": 140964
       },
       {
         "name": "tt-a1i/archify",
@@ -1839,7 +2017,7 @@
     "linux": [
       {
         "name": "morluto/rea",
-        "stars": 519121
+        "stars": 519122
       },
       {
         "name": "trimstray/the-book-of-secret-knowledge",
@@ -1931,7 +2109,7 @@
       },
       {
         "name": "yetone/magpie",
-        "stars": 54198
+        "stars": 54200
       },
       {
         "name": "team-spotube/spotube",
@@ -2087,11 +2265,11 @@
     "mcp": [
       {
         "name": "morluto/rea",
-        "stars": 519121
+        "stars": 519122
       },
       {
         "name": "affaan-m/ECC",
-        "stars": 332993
+        "stars": 332995
       },
       {
         "name": "n8n-io/n8n",
@@ -2131,7 +2309,7 @@
       },
       {
         "name": "browser-use/browser-use",
-        "stars": 124823
+        "stars": 124822
       },
       {
         "name": "heygen-com/hyperframes",
@@ -2199,7 +2377,7 @@
       },
       {
         "name": "sansan0/TrendRadar",
-        "stars": 65291
+        "stars": 65292
       },
       {
         "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -2213,11 +2391,11 @@
     "all": [
       {
         "name": "morluto/rea",
-        "stars": 519121
+        "stars": 519122
       },
       {
         "name": "affaan-m/ECC",
-        "stars": 332993
+        "stars": 332995
       },
       {
         "name": "deepseek-ai/deepseek-harness",
@@ -2237,7 +2415,7 @@
       },
       {
         "name": "firecrawl/firecrawl",
-        "stars": 228029
+        "stars": 228031
       },
       {
         "name": "DietrichGebert/ponytail",
@@ -2289,7 +2467,7 @@
       },
       {
         "name": "openai/codex",
-        "stars": 140963
+        "stars": 140964
       },
       {
         "name": "rustdesk/rustdesk",
@@ -2317,7 +2495,7 @@
       },
       {
         "name": "browser-use/browser-use",
-        "stars": 124823
+        "stars": 124822
       },
       {
         "name": "nodejs/node",
@@ -2485,7 +2663,7 @@
       },
       {
         "name": "sansan0/TrendRadar",
-        "stars": 65291
+        "stars": 65292
       },
       {
         "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -2537,7 +2715,7 @@
       },
       {
         "name": "yetone/magpie",
-        "stars": 54198
+        "stars": 54200
       },
       {
         "name": "team-spotube/spotube",
@@ -2891,7 +3069,7 @@
       },
       {
         "name": "gary23w/f-ck_data_brokers",
-        "stars": 14942
+        "stars": 14943
       },
       {
         "name": "PopostAI/popost",
@@ -2979,7 +3157,7 @@
       },
       {
         "name": "lymvista/DeskDive",
-        "stars": 7561
+        "stars": 7562
       },
       {
         "name": "grapedjuice/aeri",
@@ -3043,7 +3221,7 @@
       },
       {
         "name": "DeadInternetStudios/wet-pixels",
-        "stars": 4995
+        "stars": 5000
       },
       {
         "name": "NVlabs/nanolize",
@@ -3067,7 +3245,7 @@
       },
       {
         "name": "KettuAI/Kettu",
-        "stars": 4146
+        "stars": 4145
       },
       {
         "name": "imxieyi/Kernarium",
@@ -3465,7 +3643,7 @@
       },
       {
         "name": "openai/codex",
-        "stars": 140963
+        "stars": 140964
       },
       {
         "name": "t8y2/dbx",
