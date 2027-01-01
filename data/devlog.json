@@ -1,28 +1,28 @@
 {
   "source": "github-commits",
-  "generated_at": "2027-01-01T17:54:10.162Z",
+  "generated_at": "2027-01-01T18:11:38.694Z",
   "total": 12,
   "items": [
+    {
+      "repo": "maniat1k.github.io",
+      "repoType": "principal",
+      "message": "Merge pull request #2 from maniat1k/fix/radar-banner-remove-redundant-brand",
+      "date": "2027-01-01T18:11:03Z",
+      "url": "https://github.com/maniat1k/maniat1k.github.io/commit/f5da6b5b7948d5bb8f15d2cb7ee24e859cbe4103"
+    },
+    {
+      "repo": "maniat1k.github.io",
+      "repoType": "principal",
+      "message": "fix: remove redundant Maniat1k label from Radar banner",
+      "date": "2027-01-01T18:10:52Z",
+      "url": "https://github.com/maniat1k/maniat1k.github.io/commit/b42f84a4a1142a31f3453ae9e69c76a0678f7a0c"
+    },
     {
       "repo": "maniat1k.github.io",
       "repoType": "principal",
       "message": "feat: Open Source Radar como portada de Maniat1k",
       "date": "2027-01-01T17:53:54Z",
       "url": "https://github.com/maniat1k/maniat1k.github.io/commit/e189d3c36a145d7e54c19ef66c6e1b1c8edfabb8"
-    },
-    {
-      "repo": "maniat1k.github.io",
-      "repoType": "principal",
-      "message": "feat: make verified open source radar the home page and preserve portfolio",
-      "date": "2027-01-01T17:52:37Z",
-      "url": "https://github.com/maniat1k/maniat1k.github.io/commit/9fe34de2cd07564554e85a281177dfea44159f59"
-    },
-    {
-      "repo": "maniat1k.github.io",
-      "repoType": "principal",
-      "message": "feat: add Open Source Radar rankings and movement tracking",
-      "date": "2027-01-01T16:53:46Z",
-      "url": "https://github.com/maniat1k/maniat1k.github.io/commit/2d1a8dac430a5c0e9e76545eaee270541fd38477"
     },
     {
       "repo": "maniat1k",
