@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - main
+      - test/open-source-radar-validation
     paths-ignore:
       - "data/*.json"
       - "data/*.data.js"
