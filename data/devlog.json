@@ -1,8 +1,15 @@
 {
   "source": "github-commits",
-  "generated_at": "2027-01-01T14:31:19.295Z",
+  "generated_at": "2027-01-01T16:57:07.884Z",
   "total": 12,
   "items": [
+    {
+      "repo": "maniat1k",
+      "repoType": "principal",
+      "message": "docs: align profile with 2027 technical positioning",
+      "date": "2027-01-01T16:42:17Z",
+      "url": "https://github.com/maniat1k/maniat1k/commit/15d48e30fc63e5801637ec6ee65b76cb76099c02"
+    },
     {
       "repo": "maniat1k",
       "repoType": "principal",
@@ -79,13 +86,6 @@
       "message": "docs: declara prototipo y define meta de GUI utilizable",
       "date": "2026-10-07T18:15:35Z",
       "url": "https://github.com/maniat1k/SlimWin-/commit/9567c24399f64471036783ef50c56a4ba7d630a5"
-    },
-    {
-      "repo": "Clean_windows",
-      "repoType": "principal",
-      "message": "Refactor Clean-Windows TUI and maintenance tasks",
-      "date": "2026-07-13T20:04:40Z",
-      "url": "https://github.com/maniat1k/Clean_windows/commit/b6519ef06da0456a4e90fcf8b49d9b8d3665c2aa"
     }
   ]
 }
