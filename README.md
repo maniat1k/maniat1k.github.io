@@ -85,3 +85,10 @@ El workflow `.github/workflows/feeds.yml` ejecuta:
 5. `npm run feeds:build`
 
 Y versiona los JSON generados en `data/` para que GitHub Pages sirva contenido estatico y confiable.
+
+## Open Source Radar
+
+- Página: `radar.html`; datos generados: `data/radar.json` (no editar manualmente).
+- `npm run refresh:radar` consulta GitHub y conserva el archivo anterior si una fuente falla; `npm run test:radar` valida la lógica sin red.
+- Usa el workflow actual cada seis horas. La primera captura no calcula movimientos; las siguientes comparan con la captura anterior disponible.
+- Las categorías, la lista personal Orca/Codex/DBX y la metodología están en `scripts/refresh-radar.mjs`. Los rankings son muestras, no listados exhaustivos.

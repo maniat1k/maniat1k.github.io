@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Source Radar | maniat1k</title>
+  <meta name="description" content="Rankings de GitHub: proyectos open source, herramientas, movimientos y desarrolladores destacados.">
+  <meta name="theme-color" content="#F0756C">
+  <link rel="canonical" href="https://maniat1k.github.io/radar.html">
+  <meta property="og:title" content="Open Source Radar | maniat1k">
+  <meta property="og:description" content="Descubrí proyectos open source y cómo evolucionan sus estrellas.">
+  <meta property="og:url" content="https://maniat1k.github.io/radar.html">
+  <meta property="og:image" content="https://maniat1k.github.io/images/banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/radar.css">
+  <script src="js/radar.js" defer></script>
+</head>
+<body class="radar-page">
+  <header class="radar-header">
+    <div class="radar-shell radar-nav">
+      <a href="index.html" aria-label="Inicio de maniat1k"><img src="images/logo.png" alt="Maniat1k" width="126"></a>
+      <nav aria-label="Navegación"><a href="index.html#about">Sobre mí</a><a href="https://x.com/maniat1kUy">X</a><a href="https://github.com/maniat1k">GitHub</a></nav>
+    </div>
+  </header>
+  <main class="radar-shell">
+    <div class="radar-hero">
+      <p class="radar-kicker">MANIAT1K / OPEN SOURCE RADAR</p>
+      <h1>Qué se está moviendo<br>en GitHub<span>.</span></h1>
+      <p>Proyectos, herramientas y creadores que vale la pena conocer.</p>
+      <p id="radar-date" role="status" class="radar-muted">Cargando datos del Radar…</p>
+    </div>
+    <section aria-labelledby="ranking-heading">
+      <div class="radar-section-head"><h2 id="ranking-heading">Top 10</h2><label for="radar-filter">Categoría <select id="radar-filter"><option value="all">General</option><option value="agents">IA agéntica</option><option value="devtools">Developer Tools</option><option value="devops">DevOps y automatización</option><option value="linux">Linux</option><option value="data">Bases de datos</option><option value="mcp">MCP</option></select></label></div>
+      <p class="radar-muted">Ordenado por estrellas acumuladas en la muestra. No es un ranking de todo GitHub.</p>
+      <ol id="radar-top" class="radar-list"></ol>
+    </section>
+    <div class="radar-columns">
+      <section aria-labelledby="up-heading"><h2 id="up-heading">En ascenso</h2><p class="radar-muted">Mayor aumento de estrellas desde la captura anterior.</p><ol id="radar-rising" class="radar-list"></ol></section>
+      <section aria-labelledby="down-heading"><h2 id="down-heading">En descenso</h2><p class="radar-muted">Pérdida de estrellas desde la captura anterior.</p><ol id="radar-falling" class="radar-list"></ol></section>
+    </div>
+    <section aria-labelledby="acceleration-heading"><h2 id="acceleration-heading">Aceleración</h2><p class="radar-muted">Mayor crecimiento porcentual de estrellas, con al menos 100 estrellas en la captura anterior.</p><ol id="radar-accelerating" class="radar-list"></ol></section>
+    <section aria-labelledby="fresh-heading"><h2 id="fresh-heading">Nuevas promesas</h2><p class="radar-muted">Repositorios creados en los últimos 90 días, por estrellas acumuladas.</p><ol id="radar-emerging" class="radar-list"></ol></section>
+    <section aria-labelledby="watch-heading"><h2 id="watch-heading">En mi radar</h2><p class="radar-muted">Selección de herramientas que sigo y utilizo, aunque queden fuera del Top 10 general.</p><ol id="radar-watch" class="radar-list"></ol></section>
+    <section aria-labelledby="developers-heading"><h2 id="developers-heading">Creadores destacados</h2><p class="radar-muted">Suma de estrellas de hasta tres proyectos propios destacados de cada cuenta personal seleccionada. No mide contribuciones individuales ni calidad del código.</p><ol id="radar-developers" class="radar-list"></ol></section>
+    <details class="radar-method"><summary>Cómo se calculan los rankings</summary><p>Fuente: GitHub REST API. Se consultan hasta 30 repositorios no archivados y no forks por categoría y período. Se agregan Orca, Codex y DBX a sus categorías; pueden quedar fuera del Top 10. Las subidas y bajadas comparan posiciones o estrellas entre dos capturas de la misma muestra; un repositorio sin observación anterior figura sin comparación. Creadores: hasta diez cuentas personales de los proyectos destacados, hasta 100 repositorios propios recientes por cuenta; se suman las estrellas de sus tres más populares dentro de esa muestra (mínimo dos). Un repositorio público no equivale necesariamente a código abierto: verificá su licencia. Los datos no representan todo GitHub.</p></details>
+  </main>
+  <footer class="radar-shell radar-footer"><a href="index.html">Maniat1k</a><a href="https://x.com/maniat1kUy">Seguí el Radar en X</a><a href="https://ko-fi.com/maniat1kuy">Apoyar en Ko-fi</a></footer>
+</body>
+</html>

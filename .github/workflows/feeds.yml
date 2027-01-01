@@ -44,6 +44,15 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run refresh:github
 
+      - name: Validate Open Source Radar
+        run: npm run test:radar
+
+      - name: Build Open Source Radar
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run refresh:radar
+
       - name: Build LinkedIn fallback
         run: npm run refresh:linkedin
 
