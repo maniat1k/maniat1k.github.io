@@ -1,74 +1,32 @@
 <!doctype html>
 <html lang="es">
-
 <head>
-  <title>maniat1k</title>
-  <!-- Required meta tags -->
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <meta name="description" content="Portal personal de Marcelo Lemos (maniat1k), profesional orientado a DevOps, automatizacion, Linux, PostgreSQL, analisis de datos y herramientas tecnologicas practicas." />
-  <meta name="theme-color" content="#F0756C" />
-  <link rel="canonical" href="https://maniat1k.github.io/" />
-  <meta property="og:type" content="profile" />
-  <meta property="og:site_name" content="maniat1k" />
-  <meta property="og:title" content="maniat1k | Marcelo Lemos" />
-  <meta property="og:description" content="Portal personal de Marcelo Lemos (maniat1k), profesional orientado a DevOps, automatizacion, Linux, PostgreSQL, analisis de datos y herramientas tecnologicas practicas." />
-  <meta property="og:url" content="https://maniat1k.github.io/" />
-  <meta property="og:image" content="https://maniat1k.github.io/images/banner.png" />
-  <meta property="og:image:alt" content="Banner del portal maniat1k de Marcelo Lemos" />
-  <meta property="og:locale" content="es_UY" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="maniat1k | Marcelo Lemos" />
-  <meta name="twitter:description" content="Portal personal de Marcelo Lemos (maniat1k), profesional orientado a DevOps, automatizacion, Linux, PostgreSQL, analisis de datos y herramientas tecnologicas practicas." />
-  <meta name="twitter:image" content="https://maniat1k.github.io/images/banner.png" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Source Radar | maniat1k</title>
+  <meta name="description" content="Los diez proyectos más destacados del Radar de GitHub.">
+  
+  <meta name="theme-color" content="#F0756C">
+  <link rel="canonical" href="https://maniat1k.github.io/">
+  <meta property="og:title" content="Open Source Radar | maniat1k">
+  <meta property="og:description" content="Top 10 de proyectos del Radar de GitHub.">
+  <meta property="og:url" content="https://maniat1k.github.io/">
+  <meta property="og:image" content="https://maniat1k.github.io/images/banner.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
-  <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
-
-  <!-- fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet">
-
-  <!-- Bootstrap CSS v5.2.1 -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
-
-  <!--style sheet-->
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
   <link rel="stylesheet" href="css/style.css">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "url": "https://maniat1k.github.io/",
-    "name": "maniat1k | Marcelo Lemos",
-    "mainEntity": {
-      "@type": "Person",
-      "name": "Marcelo Lemos",
-      "alternateName": "maniat1k",
-      "url": "https://maniat1k.github.io/",
-      "jobTitle": "Especialista en Sistemas, DevOps y automatizacion",
-      "description": "Profesional orientado a DevOps, automatizacion, Linux, PostgreSQL, analisis de datos y herramientas tecnologicas practicas.",
-      "sameAs": [
-        "https://x.com/maniat1kUy",
-        "https://github.com/maniat1k",
-        "https://www.youtube.com/@maniat1kUy",
-        "https://www.instagram.com/maniat1k",
-        "https://www.linkedin.com/in/marcelolemosuy/",
-        "https://ko-fi.com/maniat1kuy"
-      ]
-    }
-  }
+  <link rel="stylesheet" href="css/radar.css">
+  <script>
+    // Conserva los enlaces históricos del portfolio.
+    const legacyAnchors = new Set(["about", "aboutHeadline", "aboutSummary", "accordion-flush", "blogControls", "blogNavItem", "blogSort", "blogTagCloud", "collapseFive", "collapseFour", "collapseOne", "collapseThree", "collapseTwo", "contactButton", "currentYear", "experienceTimeline", "filters", "focus-areas", "footer", "github", "githubProjectControls", "instagram", "kofi", "laptop", "linkedin", "linkedinButton", "menu", "monitor", "notes", "portfolio", "portfolioGrid", "portfolioMeta", "projectFilter", "projectSort", "skillsList", "statsStrip", "twitter", "youtube", "projects"]);
+    const anchor = location.hash.slice(1);
+    if (legacyAnchors.has(anchor)) location.replace("about.html" + location.search + "#" + (anchor === "projects" ? "portfolio" : anchor));
   </script>
-
+  <script src="js/radar.js" defer></script>
 </head>
-
-<body>
-  <!--svg iconos-->
+<body class="radar-page">
   <svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden;">
     <symbol id="twitter" viewBox="0 0 24 24">
       <path fill="currentColor"
@@ -107,11 +65,11 @@
 		<!-- Marco más redondeado y un pelín más grueso -->
 		<rect x="2.8" y="2.8" width="18.4" height="18.4" rx="4"
 				fill="none" stroke="currentColor" stroke-width="2"/>
-		
+
 		<!-- i (punto + palo) más equilibrada -->
 		<circle cx="8.2" cy="8.2" r="1.1" fill="currentColor"/>
 		<rect x="7.4" y="10.2" width="1.6" height="6.4" rx="0.5" fill="currentColor"/>
-		
+
 		<!-- n con hombro más marcado -->
 		<path d="M11.2 16.6v-4.0c0-1.3.9-2.1 2.1-2.1c1.1 0 1.9.6 2.1 1.5v-1.3h1.8v6.0h-1.8v-3.3
 				c0-.9-.6-1.5-1.4-1.5c-.8 0-1.2.6-1.2 1.5v3.3h-1.6z"
@@ -140,7 +98,7 @@
   </svg>
 
   <header id="top" class="position-sticky top-0 start-0" style="z-index:10;">
-    <nav class="navbar bg-white fixed-top">
+    <nav class="navbar bg-white fixed-top radar-navbar">
       <div class="container-fluid">
         <div class="d-flex align-items-center g-4">
           <a class="navbar-brand d-flex" href="index.html">
@@ -190,18 +148,21 @@
           <div class="offcanvas-header">
             <h2 id="offcanvasNavbarLabel" class="visually-hidden">Menu de navegacion</h2>
             <button type="button" class="btn-close btn-close-white ms-3" data-bs-dismiss="offcanvas"
-              aria-label="Close"></button>
+              aria-label="Cerrar"></button>
           </div>
           <div class="offcanvas-body">
             <ul class="navbar-nav flex-grow-1 p-4">
               <li class="nav-item">
-                <a class="nav-link active text-uppercase ls-4 text-white" aria-current="page" href="#top">Inicio</a>
+                <a class="nav-link active text-uppercase ls-4 text-white" aria-current="page" href="index.html">Inicio</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link text-uppercase ls-4 text-white" aria-current="page" href="#portfolio">Contenido</a>
+                <a class="nav-link text-uppercase ls-4 text-white" aria-current="page" href="about.html#portfolio">Contenido</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link text-uppercase ls-4 text-white" aria-current="page" href="#about">Sobre mi</a>
+                <a class="nav-link text-uppercase ls-4 text-white" href="#ranking" aria-current="page">Open Source Radar</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase ls-4 text-white" href="about.html">Sobre mí</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link text-uppercase ls-4 text-white" aria-current="page" href="ahorro.html">Ahorro</a>
@@ -216,10 +177,10 @@
                 <a class="nav-link text-uppercase ls-4 text-white" aria-current="page" href="clean-windows.html">Clean Windows</a>
               </li>
               <li id="blogNavItem" class="nav-item d-none">
-                <a class="nav-link text-uppercase ls-4 text-white" aria-current="page" href="blog.html">Blog!</a>
+                <a class="nav-link text-uppercase ls-4 text-white" aria-current="page" href="blog.html">Blog</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link text-uppercase ls-4 text-white" aria-current="page" href="#footer">Contacto</a>
+                <a class="nav-link text-uppercase ls-4 text-white" aria-current="page" href="about.html#footer">Contacto</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link text-uppercase ls-4 text-white" aria-current="page" href="https://github.com/maniat1k" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -234,413 +195,37 @@
     </nav>
   </header>
 
-  <main>
-  <section>
-    <div class="container">
-      <div class="banner rounded-4 p-5"
-        style="background-image: url(images/banner.png); background-size: cover ; background-repeat: no-repeat; background-position: center;">
-        <div class="text-content text-white py-5 my-5">
-          <p class="fs-4">
-            Tech Creator · DevOps · Data & Automation
-          </p>
-		  <h1 class="display-1">
-			<span class="brand-name">maniat1k</span><br>
-			<span class="real-name">Marcelo Lemos</span>
-		  </h1>
 
-        </div>
-        <div class="stats-strip text-uppercase bg-black rounded-4 p-3 mt-5" id="statsStrip">
-          <article class="stats-item">
-            <h2 class="stats-value text-light mb-0" data-stat-key="years_experience">+15</h2>
-            <p class="stats-label text-light-emphasis m-0">Años de experiencia</p>
-          </article>
-          <article class="stats-item">
-            <h2 class="stats-value text-light mb-0" data-stat-key="automations_count">+40</h2>
-            <p class="stats-label text-light-emphasis m-0">Automatizaciones y Scripts</p>
-          </article>
-          <article class="stats-item">
-            <h2 class="stats-value text-light mb-0" data-stat-key="analysis_testing_hours">+9K</h2>
-            <p class="stats-label text-light-emphasis m-0">Horas de análisis y Testing</p>
-          </article>
-          <article class="stats-item">
-            <h2 class="stats-value text-light mb-0" data-stat-key="github_projects_count">+10</h2>
-            <p class="stats-label text-light-emphasis m-0">Proyectos Personales en GitHub</p>
-          </article>
-        </div>
-      </div>
+<main class="container radar-main" id="ranking">
+  <section class="banner rounded-4 radar-banner" aria-labelledby="radar-title">
+    <div class="radar-banner-content">
+      <p class="radar-banner-kicker mb-2">Maniat1k</p>
+      <h1 id="radar-title">Open Source<br>Radar</h1>
+      <p class="mb-0">Descubrí lo que se mueve en GitHub.</p>
     </div>
   </section>
-
-  <section id="about" class="py-5 mb-4">
-    <div class="container">
-      <div class="text-center">
-        <h2 class="display-3">Sobre mi / Experiencia</h2>
-      </div>
-
-      <div class="row g-4 mt-2">
-        <div class="col-12">
-          <article class="about-bio-card p-4 border rounded-4 h-100 bg-yellow">
-            <div class="about-tech-strip" aria-hidden="true">
-              <span class="about-terminal-dot"></span>
-              <span class="about-terminal-dot"></span>
-              <span class="about-terminal-dot"></span>
-              <span class="about-terminal-line">~/perfil $ whoami</span>
-              <span class="about-terminal-badge">DevOps · Linux · Datos</span>
-            </div>
-            <div class="about-card-content">
-              <div class="about-copy">
-                <h3 class="h4" id="aboutHeadline">Especialista en Sistemas, DevOps y automatización</h3>
-                <div id="aboutSummary" class="about-profile-text postf mb-0">
-                  <p>Profesional en sistemas con más de una década de experiencia trabajando sobre plataformas críticas vinculadas a la gestión pública. Mi perfil combina análisis funcional, administración de sistemas y una fuerte orientación DevOps, actuando como nexo entre las necesidades de los usuarios, los equipos de desarrollo y la operación diaria de los entornos productivos.</p>
-                  <p>A lo largo de los años he construido una visión integral de la tecnología, participando tanto en la evolución de sistemas empresariales basados en Odoo como en la automatización de procesos, la calidad de los datos, el monitoreo, la documentación técnica y la gestión de ambientes complejos. Mi trabajo se centra en un objetivo muy concreto: transformar procesos frágiles y dependientes de las personas en sistemas confiables, repetibles y sostenibles en el tiempo.</p>
-                  <p>Me siento cómodo trabajando en la intersección entre Linux, bases de datos, infraestructura y desarrollo, utilizando herramientas como PostgreSQL, Bash, Python y distintas prácticas DevOps para simplificar la operación y mejorar la continuidad de las plataformas que soportan el día a día de miles de usuarios.</p>
-                  <p>Fuera del ámbito laboral, mantengo una filosofía de aprendizaje continuo y conocimiento abierto, participando en comunidades tecnológicas y desarrollando proyectos personales orientados a la automatización, la observabilidad y la construcción de soluciones simples para problemas reales.</p>
-                </div>
-              </div>
-              <a id="linkedinButton" class="btn btn-primary text-uppercase text-decoration-none d-inline-flex align-items-center gap-2" href="https://www.linkedin.com/in/marcelolemosuy/" target="_blank" rel="noopener noreferrer">
-                <svg class="linkedin stroke-2" width="18" height="18" aria-hidden="true" focusable="false">
-                  <use xlink:href="#linkedin"></use>
-                </svg>
-                <span>LinkedIn</span>
-              </a>
-            </div>
-            <div class="about-skills-wrap">
-              <h4 class="about-skills-title">Skills / Focus</h4>
-              <div id="skillsList" class="about-skills-list d-flex flex-wrap gap-2"></div>
-            </div>
-          </article>
-        </div>
-      </div>
-      <div id="experienceTimeline" class="d-none" aria-hidden="true"></div>
+  <section class="py-4 py-lg-5" aria-labelledby="ranking-title">
+    <div class="section-header mb-4">
+      <h2 class="fw-bold display-5 mb-2" id="ranking-title">Top 10</h2>
+      <p class="postf mb-1">Solo proyectos con licencias de código abierto reconocidas: permiten usar, estudiar, modificar y compartir el software, también con fines comerciales. Los repositorios sin licencia identificada o con licencias restrictivas quedan fuera.</p>
+      <p id="radar-date" class="radar-muted mb-0" role="status">Cargando datos del Radar…</p>
     </div>
+    <ol id="radar-top" class="radar-list"></ol>
+    <p class="radar-muted mt-3 mb-0">Fuente: GitHub · Orden por estrellas dentro de la muestra del Radar. Actualización cada 6 horas; movimientos respecto a la captura anterior con el mismo criterio de licencias.</p>
   </section>
-
-  <section id="focus-areas" class="py-4">
-    <div class="container">
-      <div class="text-center mb-4">
-        <h2 class="display-5">Áreas de foco</h2>
-      </div>
-
-      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-3">
-        <div class="col">
-          <article class="focus-area-card project-card h-100 p-4">
-            <div class="focus-area-icon mb-3">
-              <svg class="text-primary monitor" width="32" height="32" aria-hidden="true" focusable="false">
-                <use xlink:href="#monitor"></use>
-              </svg>
-            </div>
-            <h3 class="h5 mb-2">Automatización & Scripting</h3>
-            <p class="postf small mb-3">Procesos, reportes y tareas repetibles con foco en eficiencia operativa.</p>
-            <div class="focus-keywords d-flex flex-wrap gap-2 mb-3">
-              <span class="site-chip">Bash</span>
-              <span class="site-chip">Python</span>
-              <span class="site-chip">SQL</span>
-              <span class="site-chip">PowerShell</span>
-            </div>
-            <div class="focus-cert-list">
-              <p class="focus-cert-label mb-2">Certificación relacionada</p>
-              <p class="focus-cert-item mb-0">Google: Get Started with Python</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="col">
-          <article class="focus-area-card project-card h-100 p-4">
-            <div class="focus-area-icon mb-3">
-              <svg class="text-primary notes" width="32" height="32" aria-hidden="true" focusable="false">
-                <use xlink:href="#notes"></use>
-              </svg>
-            </div>
-            <h3 class="h5 mb-2">Análisis & Datos</h3>
-            <p class="postf small mb-3">Limpieza, validación, visualización y análisis para mejorar decisiones.</p>
-            <div class="focus-keywords d-flex flex-wrap gap-2 mb-3">
-              <span class="site-chip">Python</span>
-              <span class="site-chip">SQL</span>
-              <span class="site-chip">Tableau</span>
-              <span class="site-chip">Jupyter</span>
-              <span class="site-chip">PostgreSQL</span>
-            </div>
-            <div class="focus-cert-list">
-              <p class="focus-cert-label mb-2">Certificaciones relacionadas</p>
-              <p class="focus-cert-item mb-1">Google: Go Beyond the Numbers</p>
-              <p class="focus-cert-item mb-1">Become a Data Analyst</p>
-              <p class="focus-cert-item mb-0">The Nuts and Bolts of Machine Learning</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="col">
-          <article class="focus-area-card project-card h-100 p-4">
-            <div class="focus-area-icon mb-3">
-              <svg class="text-primary laptop" width="32" height="32" aria-hidden="true" focusable="false">
-                <use xlink:href="#laptop"></use>
-              </svg>
-            </div>
-            <h3 class="h5 mb-2">DevOps & Observabilidad</h3>
-            <p class="postf small mb-3">Monitoreo, trazabilidad, operación estable y diagnóstico de plataformas.</p>
-            <div class="focus-keywords d-flex flex-wrap gap-2 mb-3">
-              <span class="site-chip">Linux</span>
-              <span class="site-chip">Docker</span>
-              <span class="site-chip">Git</span>
-              <span class="site-chip">Zabbix</span>
-              <span class="site-chip">Graylog</span>
-            </div>
-            <div class="focus-cert-list">
-              <p class="focus-cert-label mb-2">Evidencia práctica</p>
-              <p class="focus-cert-item mb-0">Operación, estabilidad y mejora continua en entornos críticos.</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="col">
-          <article class="focus-area-card project-card h-100 p-4">
-            <div class="focus-area-icon mb-3">
-              <svg class="text-primary notes" width="32" height="32" aria-hidden="true" focusable="false">
-                <use xlink:href="#notes"></use>
-              </svg>
-            </div>
-            <h3 class="h5 mb-2">Documentación & Diseño Técnico</h3>
-            <p class="postf small mb-3">Requisitos, documentación funcional y diseño visual aplicado a soluciones técnicas.</p>
-            <div class="focus-keywords d-flex flex-wrap gap-2 mb-3">
-              <span class="site-chip">Requisitos</span>
-              <span class="site-chip">Documentación</span>
-              <span class="site-chip">Diseño técnico</span>
-              <span class="site-chip">Procesos</span>
-            </div>
-            <div class="focus-cert-list">
-              <p class="focus-cert-label mb-2">Certificación relacionada</p>
-              <p class="focus-cert-item mb-0">Requisitos de Software: un enfoque práctico</p>
-            </div>
-          </article>
-        </div>
-      </div>
+</main>
+<footer id="footer" class="bg-black text-white py-5">
+  <div class="container-sm text-center">
+    <p class="mb-2 fw-semibold">Maniat1k · Creator Tech</p>
+    <div class="d-flex justify-content-center align-items-center gap-3 flex-wrap">
+      <a class="text-decoration-none text-white" href="https://github.com/maniat1k">GitHub</a>
+      <span class="text-white-50">·</span>
+      <a class="text-decoration-none text-white" href="https://x.com/maniat1kUy">X</a>
+      <span class="text-white-50">·</span>
+      <a class="text-decoration-none text-white" href="https://ko-fi.com/maniat1kuy">Apoyar en Ko-fi</a>
     </div>
-  </section>
-
-  <section id="portfolio" class="portfolio py-5">
-    <div class="container">
-      <div class="justify-content-center">
-
-        <div class="row justify-content-center">
-
-          <div class="col-lg-7">
-            <div class="section-header text-center">
-              <h2 class="fw-bold display-5 txt-fx slide-up mb-3">Laboratorio Digital</h2>
-              <p class="postf mb-0">Ideas, código, artículos y experimentos publicados en distintos canales.</p>
-            </div><!--section-header-->
-          </div>
-
-          <div id="filters" class="button-group d-flex flex-wrap gap-3 justify-content-center py-5">
-            <a href="#" class="btn btn-primary text-decoration-none text-uppercase is-checked" data-source="all" data-filter="*">Todos</a>
-            <a href="#" class="btn btn-primary text-decoration-none text-uppercase" data-source="instagram" data-filter=".instagram">Instagram</a>
-            <a href="#" class="btn btn-primary text-decoration-none text-uppercase" data-source="youtube" data-filter=".youtube">Youtube</a>
-            <a href="#" class="btn btn-primary text-decoration-none text-uppercase" data-source="blog" data-filter=".blog">Blog</a>
-            <a href="#" class="btn btn-primary text-decoration-none text-uppercase" data-source="github-projects" data-filter=".github-projects">GitHub Proyectos</a>
-            <a href="#" class="btn btn-primary text-decoration-none text-uppercase" data-source="github-log" data-filter=".github-log">GitHub Log</a>
-          </div>
-
-          <div id="githubProjectControls" class="row g-3 justify-content-center pb-4 projects-controls d-none">
-            <div class="col-md-4">
-              <label for="projectFilter" class="form-label fw-semibold">Filtrar por tag/lenguaje</label>
-              <select id="projectFilter" class="form-select">
-                <option value="all">Todos</option>
-              </select>
-            </div>
-            <div class="col-md-4">
-              <label for="projectSort" class="form-label fw-semibold">Ordenar</label>
-              <select id="projectSort" class="form-select">
-                <option value="updated">Más recientes</option>
-              </select>
-            </div>
-          </div>
-
-          <div id="blogControls" class="blog-controls d-none pb-4">
-            <div class="row g-3 justify-content-center align-items-end">
-              <div class="col-md-4">
-                <label for="blogSort" class="form-label fw-semibold">Ordenar posts</label>
-                <select id="blogSort" class="form-select">
-                  <option value="desc">Más recientes</option>
-                  <option value="asc">Más antiguos</option>
-                </select>
-              </div>
-              <div class="col-12">
-                <p class="blog-tags-label mb-2">Tags</p>
-                <div id="blogTagCloud" class="blog-tag-cloud d-flex flex-wrap gap-2 justify-content-center"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div id="portfolioGrid" class="grid p-0 clearfix row row-cols-2 row-cols-lg-3 row-cols-xl-4"></div>
-        <p id="portfolioMeta" class="postg mt-2 mb-0 small text-center"></p>
-        <div class="kofi-inline-cta mx-auto mt-4">
-          <p class="mb-2">¿Te resultó útil? Podés apoyar el desarrollo de nuevas herramientas y contenido técnico en Ko-fi.</p>
-          <a class="btn btn-primary btn-sm text-uppercase text-decoration-none d-inline-flex align-items-center gap-2" data-kofi-link href="https://ko-fi.com/maniat1kuy" target="_blank" rel="noopener noreferrer">
-            <svg width="18" height="18" aria-hidden="true" focusable="false">
-              <use xlink:href="#kofi"></use>
-            </svg>
-            <span>Apoyar en Ko-fi</span>
-          </a>
-        </div>
-
-        <!--
-        <div class="text-center p-3">
-          <a href="index.html" class="btn btn-outline-dark btn-lg mt-3 text-uppercase text-decoration-none">
-            View All Works
-          </a>
-        </div>
-        -->
-
-      </div>
-  </section>
-
- <!-- <section class="py-5">
-    <div class="container">
-      <div class="rounded-4 p-5 hero-tech-bg">
-        <div class="row g-4 align-items-stretch">
-          <div class="col-lg-7 order-2 order-lg-1">
-            <div class="h-100 bg-black text-white p-4 rounded-4 hero-code-card">
-              <h3 class="hero-title mb-2">Validador de Sintaxis PostgreSQL (Alfa)</h3>
-              <p class="hero-subtitle mb-4">Mini prueba de validación de sintaxis SQL con PostgreSQL — ahora disponible como herramienta independiente.</p>
-              <p class="hero-terminal-label mb-2">Usá la herramienta en <a href="postgres-analyzer.html" class="text-decoration-underline text-white">Analizador PostgreSQL</a></p>
-            </div>
-          </div>
-
-          <div class="col-lg-5 order-1 order-lg-2">
-            <div class="h-100 rounded-4 overflow-hidden hero-portrait-wrap">
-              <img src="images/section-banner.png" class="img-fluid w-100 h-100 hero-portrait" alt="Retrato en blanco y negro de Marcelo Lemos">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section> -->
-
-  <section>
-    <div class="container">
-      <div class="text-center pt-5">
-        <h2 class="display-3">
-          Preguntas Frecuentes
-        </h2>
-      </div>
-      <div class="row mt-5">
-        <div class="col-lg-6">
-          <img src="images/illustration-6.png?v=693a3a8" class="img-fluid" alt="Ilustracion para la seccion de preguntas frecuentes">
-        </div>
-        <div class="col-lg-6">
-          <div class="accordion accordion-flush" id="accordion-flush">
-            <div class="accordion-item border mb-3 rounded-3">
-              <h5 class="accordion-header">
-                <button class="accordion-button collapsed" style="font-weight:bold;" type="button"
-                  data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true"
-                  aria-controls="collapseOne">
-                  ¿Ese script que se ve en portada refleja tu trabajo real?
-                </button>
-              </h5>
-              <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordion-flush">
-                <div class="accordion-body">
-                <p>Sí. Uso scripting como herramienta diaria para resolver tareas operativas, reducir errores manuales y dejar procesos repetibles. En GitHub publico utilidades reales de automatización, ajuste de sistemas y experimentación técnica que después aplico en entornos de trabajo.</p>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item border mb-3 rounded-3">
-            <h5 class="accordion-header">
-              <button class="accordion-button collapsed" style="font-weight:bold;" type="button"
-                data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
-                aria-controls="collapseTwo">
-                ¿Qué procesos te gusta automatizar primero?
-              </button>
-            </h5>
-            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordion-flush">
-              <div class="accordion-body">
-                <p>Priorizo lo que impacta en calidad y tiempos: validaciones funcionales, controles de datos, tareas de soporte, despliegues repetitivos y monitoreo operativo. El objetivo es simple: menos fricción, más trazabilidad y decisiones técnicas mejor fundamentadas.</p>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item border mb-3 rounded-3">
-            <h5 class="accordion-header">
-              <button class="accordion-button collapsed" style="font-weight:bold;" type="button"
-                data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
-                aria-controls="collapseThree">
-                ¿Este sitio también está gestionado con prácticas técnicas?
-              </button>
-            </h5>
-            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordion-flush">
-              <div class="accordion-body">
-                <p>Sí. Está versionado en Git, se alimenta con datos generados por scripts y usa workflows para mantener contenido y publicaciones actualizado. Es un ejemplo de la misma lógica que aplico en proyectos: estructura, automatización y mantenimiento sostenible.</p>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item border mb-3 rounded-3">
-            <h5 class="accordion-header">
-              <button class="accordion-button collapsed" style="font-weight:bold;" type="button"
-                data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false"
-                aria-controls="collapseFour">
-                ¿Trabajás con equipos y áreas funcionales además de lo técnico?
-              </button>
-            </h5>
-            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordion-flush">
-              <div class="accordion-body">
-                <p>Sí. Parte central de mi rol es traducir necesidades del negocio a soluciones implementables, coordinar prioridades y sostener gobernanza técnica. Combino análisis funcional, operación y liderazgo para que los cambios lleguen a producción con control y continuidad.</p>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item border mb-3 rounded-3">
-            <h5 class="accordion-header">
-              <button class="accordion-button collapsed" style="font-weight:bold;" type="button"
-                data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false"
-                aria-controls="collapseFive">
-                ¿Qué representa “Maniat1k” como marca técnica?
-              </button>
-            </h5>
-            <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordion-flush">
-              <div class="accordion-body">
-                <p>Representa una forma de trabajo: criterio técnico, mejora continua y foco en soluciones que se puedan mantener. Es la síntesis entre ingeniería práctica, identidad visual propia y una manera ordenada de construir, documentar y automatizar.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  </main>
-  <footer id="footer" class="bg-black text-white py-5">
-    <div class="container-sm text-center">
-      <p class="mb-2 fw-semibold">Maniat1k · Creator Tech</p>
-      <p class="postg mb-3">© <span id="currentYear"></span></p>
-      <div class="d-flex justify-content-center align-items-center gap-3 flex-wrap">
-        <a class="text-decoration-none text-white" href="https://github.com/maniat1k" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <span class="text-white-50">·</span>
-        <a class="text-decoration-none text-white" href="https://x.com/maniat1kUy" target="_blank" rel="noopener noreferrer">X</a>
-        <span class="text-white-50">·</span>
-        <a class="text-decoration-none text-white" href="https://www.instagram.com/maniat1k/" target="_blank" rel="noopener noreferrer">Instagram</a>
-      </div>
-      <div class="mt-4">
-        <a id="contactButton" class="btn btn-outline-light text-uppercase text-decoration-none" href="#" rel="nofollow">Contactar</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Bootstrap JavaScript Libraries -->
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-
-  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-    crossorigin="anonymous"></script>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
-    integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
-    crossorigin="anonymous"></script>
-
-  <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
-  <script src="data/all.data.js"></script>
-  <script src="data/projects.data.js"></script>
-  <script src="data/linkedin.data.js"></script>
-  <script src="js/script.js"></script>
-  <script src="js/blog.js"></script>
-  <script src="js/feed-loader.js"></script>
-  <script src="js/kofi.js"></script>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-
 </html>
