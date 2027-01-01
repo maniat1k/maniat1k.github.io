@@ -88,7 +88,7 @@ Y versiona los JSON generados en `data/` para que GitHub Pages sirva contenido e
 
 ## Open Source Radar
 
-- Página: `radar.html`; datos generados: `data/radar.json` (no editar manualmente).
+- Portada: `index.html`; portfolio original: `about.html`; `radar.html` redirige a la portada. Datos generados: `data/radar.json` (no editar manualmente).
 - `npm run refresh:radar` consulta GitHub y conserva el archivo anterior si una fuente falla; `npm run test:radar` valida la lógica sin red.
-- Usa el workflow actual cada seis horas. La primera captura no calcula movimientos; las siguientes comparan con la captura anterior disponible.
+- Usa el workflow actual cada seis horas. El Top 10 general filtra por una lista conservadora de licencias aprobadas por OSI, antes de ordenar y limitar a diez. La primera captura con ese criterio no calcula movimientos; las siguientes comparan capturas con la misma política. Las descripciones en español se mantienen en `data/radar-descriptions.manual.json`; para nuevas entradas se muestra un texto de consulta al repositorio hasta que haya traducción.
 - Las categorías, la lista personal Orca/Codex/DBX y la metodología están en `scripts/refresh-radar.mjs`. Los rankings son muestras, no listados exhaustivos.

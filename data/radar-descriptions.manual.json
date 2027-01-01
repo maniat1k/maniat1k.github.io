@@ -1,0 +1,17 @@
+{
+  "morluto/rea": "Herramienta de ingeniería inversa para analizar el comportamiento de aplicaciones y archivos binarios.",
+  "affaan-m/ecc": "Sistema de optimización del rendimiento de agentes de programación, con habilidades, memoria, seguridad y flujos de investigación.",
+  "deepseek-ai/deepseek-harness": "Entorno para agentes de DeepSeek basado en una arquitectura extensible mediante complementos.",
+  "nousresearch/hermes-agent": "Agente de IA diseñado para evolucionar junto con quien lo utiliza.",
+  "trimstray/the-book-of-secret-knowledge": "Recopilación de manuales, guías rápidas, recursos de terminal y herramientas web para profesionales técnicos.",
+  "stablyai/orca": "IDE para orquestar varios agentes de programación en paralelo con tus propias suscripciones, desde escritorio, móvil o entornos remotos.",
+  "firecrawl/firecrawl": "Infraestructura que permite a los agentes acceder a contenido de la web y trabajar con fuentes de conocimiento.",
+  "dietrichgebert/ponytail": "Herramienta orientada a que los asistentes de programación prioricen soluciones simples y eviten escribir código innecesario.",
+  "n8n-io/n8n": "Plataforma de automatización de flujos de trabajo con IA, editor visual, código personalizado y más de 400 integraciones.",
+  "significant-gravitas/autogpt": "Plataforma de agentes especializados para investigación, contenido, ventas y operaciones, con opción de alojamiento propio.",
+  "openai/codex": "Agente de programación que se ejecuta desde la terminal.",
+  "t8y2/dbx": "Cliente multiplataforma para administrar bases de datos, con IA integrada, servidor MCP, interfaz gráfica y CLI.",
+  "clash-verge-rev/clash-verge-rev": "Cliente gráfico multiplataforma para gestionar conexiones proxy, basado en Tauri.",
+  "graphify-labs/graphify": "Convierte código, documentación y otros archivos de un proyecto en un grafo de conocimiento consultable por agentes de IA.",
+  "farion1231/cc-switch": "Asistente de escritorio multiplataforma para gestionar herramientas de IA como Claude Code, Codex y OpenCode."
+}

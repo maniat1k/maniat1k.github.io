@@ -1,36 +1,90 @@
-.radar-page { background:#121212; color:#f5f5f5; font-family:"Work Sans",sans-serif; }
-.radar-page a { color:inherit; text-decoration:none; }
-.radar-page a:hover { color:#F0756C; }
-.radar-page a:focus-visible,.radar-page select:focus-visible,.radar-page summary:focus-visible { outline:2px solid #F0756C;outline-offset:4px; }
-.radar-shell {max-width:1160px;margin:0 auto;padding:0 24px;}
-.radar-header {border-bottom:1px solid #363636;}
-.radar-nav,.radar-footer {display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:20px;padding-bottom:20px;}
-.radar-nav img {max-width:126px;height:auto;}
-.radar-nav nav {display:flex;gap:20px;flex-wrap:wrap;}
-.radar-hero {padding:58px 0 32px;}
-.radar-kicker {font-size:.82rem;letter-spacing:.12em;font-weight:700;color:#F0756C;}
-.radar-hero h1 {font-size:clamp(2.5rem,7vw,5rem);font-weight:800;line-height:1.04;letter-spacing:-.05em;color:#fff;margin:10px 0 20px;}
-.radar-hero h1 span {color:#F0756C;}
-.radar-hero p:not(.radar-kicker) {max-width:680px;}
-.radar-page h2 {font-size:clamp(1.4rem,3vw,2rem);font-weight:700;color:#fff;letter-spacing:-.025em;}
-.radar-page section {margin:0 0 42px;}
-.radar-muted {font-size:.9rem;color:#bcbcbc;}
-.radar-section-head {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
-.radar-section-head label {font-size:.9rem;}
-.radar-section-head select {background:#222;color:#fff;border:1px solid #666;border-radius:6px;padding:8px;max-width:100%;font:inherit;}
-.radar-list {padding:0;list-style:none;margin:14px 0;background:#1b1b1b;border:1px solid #353535;border-radius:12px;overflow:hidden;}
-.radar-list li {display:grid;grid-template-columns:2.1rem minmax(0,1fr) minmax(85px,auto);gap:12px;padding:15px 16px;align-items:start;border-bottom:1px solid #343434;}
-.radar-list li:last-child {border:0;}
-.radar-list .radar-empty {display:block;color:#bcbcbc;}
-.radar-number {color:#F0756C;font-weight:700;font-variant-numeric:tabular-nums;}
-.radar-name {font-weight:700;overflow-wrap:anywhere;display:block;}
-.radar-description {color:#c5c5c5;font-size:.88rem;margin:4px 0;overflow-wrap:anywhere;}
-.radar-meta {color:#bcbcbc;font-size:.78rem;}
-.radar-metric {text-align:right;font-weight:700;font-variant-numeric:tabular-nums;}
-.radar-change {display:block;font-size:.78rem;font-weight:500;white-space:normal;}
-.radar-up {color:#92e6b4;}.radar-down {color:#ff9f9b;}
-.radar-columns {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;}
-.radar-method {border-top:1px solid #353535;padding:20px 0;color:#ccc;font-size:.9rem;}
-.radar-method summary {font-weight:600;cursor:pointer;}
-.radar-footer {border-top:1px solid #353535;color:#ccc;font-size:.9rem;}
-@media(max-width:700px){.radar-shell{padding-left:16px;padding-right:16px}.radar-columns{grid-template-columns:1fr;gap:0}.radar-hero{padding-top:36px}.radar-list li{padding:12px 10px;gap:8px;grid-template-columns:1.5rem minmax(0,1fr) minmax(72px,auto)}.radar-nav nav{gap:12px}}
+.radar-page {
+  color: var(--bs-black, #111111);
+  background: #fff;
+  font-family: var(--body-font, "Work Sans", sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+.radar-page a:focus-visible,.radar-page button:focus-visible {
+  outline: 3px solid #00032E;
+  outline-offset: 3px;
+}
+.radar-navbar { border-bottom: 1px solid #eee; }
+.radar-main { padding-top: 78px; min-height: 70vh; }
+.radar-banner {
+  background-color: #fdcb58;
+  background-image: url(../images/banner.png);
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: auto 100%;
+  min-height: 230px;
+  display: flex;
+  align-items: center;
+  padding: 28px 36px;
+}
+.radar-banner-content { width: 54%; color: #00032E; }
+.radar-banner h1 {
+  font-family: var(--body-font, "Work Sans", sans-serif);
+  font-size: clamp(2.35rem, 6vw, 4.8rem);
+  font-weight: 800;
+  letter-spacing: -.055em;
+  line-height: .94;
+  margin: 0 0 14px;
+}
+.radar-banner-kicker { font-size: .95rem; font-weight: 700; }
+.radar-banner-content > p:last-child {font-size: 1rem; line-height: 1.35;}
+.radar-muted {color: #606060;font-size:.875rem;}
+.radar-list {padding:0; margin:0; list-style:none; display:grid; gap:12px;}
+.radar-list li {
+  display:grid;
+  grid-template-columns: 3rem minmax(0,1fr) auto;
+  align-items:start;
+  gap:16px;
+  padding:18px;
+  border:1px solid #e7e4e4;
+  border-radius:1rem;
+  background:#fff;
+}
+.radar-list li:first-child { background: #fff9e9; border-color: #f1d78d; }
+.radar-number {
+  border-radius:.7rem;
+  min-width: 2.9rem;
+  min-height: 2.9rem;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--bs-yellow,#EFEAEA);
+  color:#00032E;
+  font-size:1.35rem;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+}
+.radar-list li:first-child .radar-number {background:#fdcb58;}
+.radar-name {display:block;color:#00032E; font-size:1.1rem;font-weight:700;line-height:1.25;overflow-wrap:anywhere;text-decoration:none;}
+.radar-name:hover {color:#ad433c;text-decoration:underline;}
+.radar-description {font-size:1rem;line-height:1.45;color:#343434;margin:7px 0 8px;overflow-wrap:anywhere;}
+.radar-meta {font-size:.82rem;color:#646464;}
+.radar-metric {text-align:right;color:#00032E;white-space:nowrap;font-size:1.05rem;font-weight:700;font-variant-numeric:tabular-nums;}
+.radar-change {display:block;font-size:.82rem;line-height:1.35;font-weight:600;white-space:normal;margin-top:3px;}
+.radar-up {color:#24623e;}
+.radar-down {color:#a23431;}
+.radar-list .radar-empty {display:block;color:#646464;}
+@media (max-width:767.98px) {
+  .radar-navbar .icon {display:none;}
+  .radar-main {padding-top:72px;}
+  .radar-banner {min-height:160px;padding:20px 16px;background-size:auto 100%;background-position:right -12px center;}
+  .radar-banner-content {width:59%;}
+  .radar-banner h1 {font-size:clamp(1.8rem,7vw,3.05rem);}
+  .radar-banner-kicker {font-size:.8rem;}
+  .radar-banner-content > p:last-child {font-size:.875rem;}
+  .radar-list li {grid-template-columns:2.2rem minmax(0,1fr) auto;gap:10px;padding:14px 11px;}
+  .radar-number {min-width:2.2rem;min-height:2.2rem;font-size:1.05rem;}
+  .radar-name {font-size:1rem;}
+  .radar-description {font-size:.95rem;}
+  .radar-metric {font-size:.95rem;}
+}
+@media (max-width:430px) {
+  .radar-list li {grid-template-columns:2.2rem minmax(0,1fr);gap:8px 12px;}
+  .radar-metric {grid-column:2;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;text-align:left;}
+  .radar-change {margin-top:0;}
+  .radar-banner {background-size:auto 92%;background-position:right -5px bottom;}
+}

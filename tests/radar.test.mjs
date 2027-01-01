@@ -69,3 +69,27 @@ test('API error or incomplete search aborts instead of publishing partial data',
   await assert.rejects(refresh({fetcher:async()=>({ok:false,status:403}),now}),/403/);
   await assert.rejects(refresh({fetcher:async()=>({ok:true,json:async()=>({items:[],incomplete_results:true})}),now}),/incompleta/);
 });
+
+test('general ranking filters licenses BEFORE taking ten, preserves the full category sample', () => {
+  const invalid = [
+    repo('x/unlicensed', 10000, {license:null}),
+    repo('x/unknown', 9000, {license:{spdx_id:'NOASSERTION'}}),
+    repo('x/sourceavailable', 8000, {license:{spdx_id:'BUSL-1.1'}}),
+    repo('x/noncommercial', 7000, {license:{spdx_id:'CC-BY-NC-4.0'}})
+  ];
+  const licenses=['MIT','Apache-2.0','GPL-3.0','AGPL-3.0-only','BSD-3-Clause','MPL-2.0','ISC','MIT','MIT','MIT','MIT'];
+  const eligible=licenses.map((spdx_id,i)=>repo('x/ok'+i,1000-i,{license:{spdx_id}}));
+  const params={popular:{agents:[...invalid,...eligible]},emerging:{},watch:[],owners:[],now};
+  const initial=buildRadar({...params,previous:{generated_at:now,snapshot:{all:[{name:'x/ok0',stars:10}]}}});
+  assert.equal(initial.rankings.all.length,10);
+  assert.equal(initial.snapshot.all.length,11);
+  assert.equal(initial.snapshot.agents.length,15);
+  assert.ok(initial.rankings.all.every(r=>r.name.startsWith('x/ok')));
+  assert.equal(initial.rankings.all[0].name,'x/ok0');
+  assert.equal(initial.rankings.all[0].rankDelta,null);
+  assert.equal(initial.previous_at,null);
+  const next=buildRadar({...params,previous:initial,now:'2027-01-01T18:00:00Z',popular:{agents:[...invalid,...eligible,repo('x/new',2000)]}});
+  assert.equal(next.rankings.all[0].name,'x/new');
+  assert.equal(next.rankings.all[1].rankDelta,-1);
+  assert.equal(next.previous_at,now);
+});
