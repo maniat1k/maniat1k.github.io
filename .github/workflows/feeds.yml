@@ -1,93 +1,32 @@
 name: Refresh Site Data
-
 on:
-  workflow_dispatch:
   push:
-    branches:
-      - main
-    paths-ignore:
-      - "data/*.json"
-      - "data/*.data.js"
-      - "assets/images/kofi/**"
-  schedule:
-    - cron: "0 */6 * * *"
-
+    branches: [test/radar-uruguay-validation]
+    paths-ignore: ["data/radar-uruguay.json"]
 permissions:
   contents: write
-
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: "20"
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Validate Ko-fi importer
-        run: npm run test:kofi
-
-      - name: Validate PostgreSQL analyzer
-        run: npm run test:postgres
-
-      - name: Validate financial calculator
-        run: npm run test:finance
-
-      - name: Build GitHub data
+      - name: Validate Uruguay
+        run: node --test tests/radar.test.mjs tests/radar-uruguay.test.mjs
+      - name: Generate actual Uruguay radar
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm run refresh:github
-
-      - name: Validate Open Source Radar
-        id: radar_validation
-        continue-on-error: true
-        run: npm run test:radar
-
-      - name: Build Open Source Radar
-        if: steps.radar_validation.outcome == 'success'
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm run refresh:radar
-
-      - name: Build LinkedIn fallback
-        run: npm run refresh:linkedin
-
-      - name: Build stats JSON
-        run: npm run stats:build
-
-      - name: Build blog JSON
-        run: npm run blog:build
-
-      - name: Build Ko-fi posts
-        env:
-          KOFI_USER: maniat1kuy
-        run: npm run kofi:build
-
-      - name: Build feed JSON
-        env:
-          YOUTUBE_HANDLE: maniat1kUy
-          YOUTUBE_CHANNEL_ID: ${{ secrets.YOUTUBE_CHANNEL_ID }}
-          INSTAGRAM_RSS_URL: ${{ secrets.INSTAGRAM_RSS_URL }}
-        run: npm run feeds:build
-
-      - name: Commit updated data
+        run: node scripts/refresh-radar-uruguay.mjs
+      - name: Verify real Top 10
+        run: |
+          node --input-type=module -e "import fs from 'node:fs'; import assert from 'node:assert/strict'; import {OPEN_LICENSES} from './scripts/refresh-radar.mjs'; const d=JSON.parse(fs.readFileSync('data/radar-uruguay.json')); assert.equal(d.rankings.all.length,10); assert.ok(d.rankings.all.every(r=>OPEN_LICENSES.has(r.license))); assert.ok(d.sample.accounts.some(a=>a.login==='maniat1k')); console.log(d.rankings.all.map(r=>[r.name,r.stars,r.license]));"
+      - name: Commit test data only
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/*.json data/*.data.js data/*.manual.json
-          if [ -d assets/images/kofi ]; then
-            git add assets/images/kofi/
-          fi
-          if git diff --cached --quiet; then
-            echo "No data changes to commit."
-            exit 0
-          fi
-          git commit -m "chore: refresh site data"
+          git add data/radar-uruguay.json
+          git diff --cached --quiet || git commit -m "test: real Uruguay radar capture"
           git push
