@@ -2,8 +2,8 @@
   "version": 1,
   "license_policy": "osi-recognized-v1",
   "country_policy": "uy-profile-location-v1",
-  "generated_at": "2027-01-02T00:00:00.532Z",
-  "previous_at": null,
+  "generated_at": "2027-01-02T00:10:38.061Z",
+  "previous_at": "2027-01-02T00:00:00.532Z",
   "sample": {
     "accounts": [
       {
@@ -386,9 +386,9 @@
         "owner": "diegomura",
         "ownerType": "User",
         "rank": 1,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 1,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "omab/python-social-auth",
@@ -399,9 +399,9 @@
         "owner": "omab",
         "ownerType": "User",
         "rank": 2,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 2,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "omab/django-social-auth",
@@ -412,9 +412,9 @@
         "owner": "omab",
         "ownerType": "User",
         "rank": 3,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 3,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "itaybre/CameraController",
@@ -425,9 +425,9 @@
         "owner": "itaybre",
         "ownerType": "User",
         "rank": 4,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 4,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "pote/gpm",
@@ -438,9 +438,9 @@
         "owner": "pote",
         "ownerType": "User",
         "rank": 5,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 5,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "thisisqubika/fakeit",
@@ -451,9 +451,9 @@
         "owner": "thisisqubika",
         "ownerType": "Organization",
         "rank": 6,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 6,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "filipealva/PickerView",
@@ -464,9 +464,9 @@
         "owner": "filipealva",
         "ownerType": "User",
         "rank": 7,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 7,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "thisisqubika/react-native-template",
@@ -477,9 +477,9 @@
         "owner": "thisisqubika",
         "ownerType": "Organization",
         "rank": 8,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 8,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "yetanotherco/aligned_layer",
@@ -490,9 +490,9 @@
         "owner": "yetanotherco",
         "ownerType": "Organization",
         "rank": 9,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 9,
+        "rankDelta": 0,
+        "starDelta": 0
       },
       {
         "name": "pote/gvp",
@@ -503,9 +503,9 @@
         "owner": "pote",
         "ownerType": "User",
         "rank": 10,
-        "previousRank": null,
-        "rankDelta": null,
-        "starDelta": null
+        "previousRank": 10,
+        "rankDelta": 0,
+        "starDelta": 0
       }
     ]
   },

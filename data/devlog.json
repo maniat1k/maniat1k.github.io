@@ -1,28 +1,28 @@
 {
   "source": "github-commits",
-  "generated_at": "2027-01-01T23:15:54.852Z",
+  "generated_at": "2027-01-02T00:10:21.278Z",
   "total": 12,
   "items": [
     {
       "repo": "maniat1k.github.io",
       "repoType": "principal",
-      "message": "Merge pull request #2 from maniat1k/fix/radar-banner-remove-redundant-brand",
-      "date": "2027-01-01T18:11:03Z",
-      "url": "https://github.com/maniat1k/maniat1k.github.io/commit/f5da6b5b7948d5bb8f15d2cb7ee24e859cbe4103"
+      "message": "feat: Open Source Radar Uruguay como solapa inicial",
+      "date": "2027-01-02T00:09:54Z",
+      "url": "https://github.com/maniat1k/maniat1k.github.io/commit/4ee7f5b8931bbafe07d2fcc2a8ff4709ffbf12bb"
     },
     {
       "repo": "maniat1k.github.io",
       "repoType": "principal",
-      "message": "fix: remove redundant Maniat1k label from Radar banner",
-      "date": "2027-01-01T18:10:52Z",
-      "url": "https://github.com/maniat1k/maniat1k.github.io/commit/b42f84a4a1142a31f3453ae9e69c76a0678f7a0c"
+      "message": "fix: default to Uruguay first, keep Global accessible",
+      "date": "2027-01-02T00:07:13Z",
+      "url": "https://github.com/maniat1k/maniat1k.github.io/commit/2ea1e4990d4ac2c56d73eeaf15388ad0f139830f"
     },
     {
       "repo": "maniat1k.github.io",
       "repoType": "principal",
-      "message": "feat: Open Source Radar como portada de Maniat1k",
-      "date": "2027-01-01T17:53:54Z",
-      "url": "https://github.com/maniat1k/maniat1k.github.io/commit/e189d3c36a145d7e54c19ef66c6e1b1c8edfabb8"
+      "message": "feat: add Uruguay open source radar tab with independent real data",
+      "date": "2027-01-02T00:01:32Z",
+      "url": "https://github.com/maniat1k/maniat1k.github.io/commit/b3b14068efae577403d7a1d216e158d06f25030e"
     },
     {
       "repo": "maniat1k",
