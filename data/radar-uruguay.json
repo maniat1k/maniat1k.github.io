@@ -2,8 +2,8 @@
   "version": 1,
   "license_policy": "osi-recognized-v1",
   "country_policy": "uy-profile-location-v1",
-  "generated_at": "2027-01-02T04:54:54.149Z",
-  "previous_at": "2027-01-02T00:10:38.061Z",
+  "generated_at": "2027-01-02T13:02:14.585Z",
+  "previous_at": "2027-01-02T04:54:54.149Z",
   "sample": {
     "accounts": [
       {
@@ -380,7 +380,7 @@
       {
         "name": "diegomura/react-pdf",
         "description": "📄  Create PDF files using React",
-        "stars": 16882,
+        "stars": 16883,
         "license": "MIT",
         "created": "2016-10-18T21:33:58Z",
         "owner": "diegomura",
@@ -388,7 +388,7 @@
         "rank": 1,
         "previousRank": 1,
         "rankDelta": 0,
-        "starDelta": 0
+        "starDelta": 1
       },
       {
         "name": "omab/python-social-auth",
@@ -401,7 +401,7 @@
         "rank": 2,
         "previousRank": 2,
         "rankDelta": 0,
-        "starDelta": -1
+        "starDelta": 0
       },
       {
         "name": "omab/django-social-auth",
@@ -440,7 +440,7 @@
         "rank": 5,
         "previousRank": 5,
         "rankDelta": 0,
-        "starDelta": -1
+        "starDelta": 0
       },
       {
         "name": "thisisqubika/fakeit",
@@ -513,7 +513,7 @@
     "all": [
       {
         "name": "diegomura/react-pdf",
-        "stars": 16882
+        "stars": 16883
       },
       {
         "name": "omab/python-social-auth",
@@ -561,7 +561,7 @@
       },
       {
         "name": "ppazos/cabolabs-ehrserver",
-        "stars": 208
+        "stars": 209
       },
       {
         "name": "mauricioszabo/atom-chlorine",
