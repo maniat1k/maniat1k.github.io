@@ -15,9 +15,11 @@
     "test:kofi": "node tests/kofi-importer.test.mjs",
     "test:postgres": "node tests/postgres-syntax-validator.test.mjs",
     "test:finance": "node tests/financial-calculator.test.mjs",
-    "refresh:data": "npm run refresh:github && npm run refresh:linkedin && npm run stats:build && npm run blog:build && npm run kofi:build && npm run feeds:build && npm run refresh:radar",
+    "refresh:data": "npm run refresh:github && npm run refresh:linkedin && npm run stats:build && npm run blog:build && npm run kofi:build && npm run feeds:build && npm run refresh:radar && npm run refresh:radar:uruguay",
     "preview": "node scripts/preview.mjs",
-    "dev": "node scripts/preview.mjs"
+    "dev": "node scripts/preview.mjs",
+    "refresh:radar:uruguay": "node scripts/refresh-radar-uruguay.mjs",
+    "test:radar:uruguay": "node --test tests/radar-uruguay.test.mjs"
   },
   "devDependencies": {
     "playwright": "^1.53.0"

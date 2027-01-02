@@ -13,5 +13,15 @@
   "t8y2/dbx": "Cliente multiplataforma para administrar bases de datos, con IA integrada, servidor MCP, interfaz gráfica y CLI.",
   "clash-verge-rev/clash-verge-rev": "Cliente gráfico multiplataforma para gestionar conexiones proxy, basado en Tauri.",
   "graphify-labs/graphify": "Convierte código, documentación y otros archivos de un proyecto en un grafo de conocimiento consultable por agentes de IA.",
-  "farion1231/cc-switch": "Asistente de escritorio multiplataforma para gestionar herramientas de IA como Claude Code, Codex y OpenCode."
+  "farion1231/cc-switch": "Asistente de escritorio multiplataforma para gestionar herramientas de IA como Claude Code, Codex y OpenCode.",
+  "diegomura/react-pdf": "Biblioteca para crear documentos PDF mediante componentes de React.",
+  "omab/python-social-auth": "Herramientas para integrar autenticación mediante redes sociales en aplicaciones Python.",
+  "omab/django-social-auth": "Integración de autenticación mediante redes sociales para aplicaciones Django.",
+  "itaybre/cameracontroller": "Aplicación para controlar cámaras USB.",
+  "pote/gpm": "Gestor ligero de dependencias para proyectos Go.",
+  "thisisqubika/fakeit": "Biblioteca Kotlin para generar datos ficticios.",
+  "filipealva/pickerview": "Alternativa personalizable a UIPickerView para aplicaciones Swift.",
+  "thisisqubika/react-native-template": "Plantilla inicial para crear aplicaciones con React Native.",
+  "yetanotherco/aligned_layer": "Infraestructura de Ethereum para billeteras, rollups, interoperabilidad y servicios de conocimiento cero (ZK).",
+  "pote/gvp": "Herramienta para gestionar versiones de Go."
 }

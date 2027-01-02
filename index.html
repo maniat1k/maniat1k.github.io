@@ -204,13 +204,18 @@
     </div>
   </section>
   <section class="py-4 py-lg-5" aria-labelledby="ranking-title">
+    <div class="radar-scopes mb-4" role="group" aria-label="Ámbito del ranking">
+      <button type="button" class="radar-scope active" id="radar-uruguay" aria-pressed="true" aria-controls="radar-top">🇺🇾 Uruguay</button>
+      <button type="button" class="radar-scope" id="radar-global" aria-pressed="false" aria-controls="radar-top">Global</button>
+    </div>
     <div class="section-header mb-4">
-      <h2 class="fw-bold display-5 mb-2" id="ranking-title">Top 10</h2>
+      <h2 class="fw-bold display-5 mb-2" id="ranking-title">Top 10 Uruguay</h2>
+      <p id="radar-country-info" class="postf mb-1">Proyectos de código abierto de cuentas vinculadas a Uruguay.</p>
       <p class="postf mb-1">Solo proyectos con licencias de código abierto reconocidas: permiten usar, estudiar, modificar y compartir el software, también con fines comerciales. Los repositorios sin licencia identificada o con licencias restrictivas quedan fuera.</p>
       <p id="radar-date" class="radar-muted mb-0" role="status">Cargando datos del Radar…</p>
     </div>
     <ol id="radar-top" class="radar-list"></ol>
-    <p class="radar-muted mt-3 mb-0">Fuente: GitHub · Orden por estrellas dentro de la muestra del Radar. Actualización cada 6 horas; movimientos respecto a la captura anterior con el mismo criterio de licencias.</p>
+    <p id="radar-method" class="radar-muted mt-3 mb-0">Fuente: GitHub · Orden por estrellas dentro de la muestra del Radar. Actualización cada 6 horas; movimientos respecto a la captura anterior con el mismo criterio de licencias.</p>
   </section>
 </main>
 <footer id="footer" class="bg-black text-white py-5">

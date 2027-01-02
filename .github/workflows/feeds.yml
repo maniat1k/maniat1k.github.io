@@ -56,6 +56,18 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run refresh:radar
 
+      - name: Validate Uruguay Radar
+        id: radar_uruguay_validation
+        continue-on-error: true
+        run: npm run test:radar:uruguay
+
+      - name: Build Uruguay Radar
+        if: steps.radar_uruguay_validation.outcome == 'success'
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run refresh:radar:uruguay
+
       - name: Build LinkedIn fallback
         run: npm run refresh:linkedin
 
