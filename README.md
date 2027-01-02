@@ -96,7 +96,7 @@ Y versiona los JSON generados en `data/` para que GitHub Pages sirva contenido e
 
 ### Open Source Radar Uruguay
 
-- Solapa de la portada (`?radar=uruguay`); fuente generada independiente: `data/radar-uruguay.json`. El Global conserva su archivo y lógica.
+- Uruguay es la solapa inicial de la portada (`?radar=uruguay` también funciona); Global en `?radar=global`; fuente generada independiente: `data/radar-uruguay.json`. El Global conserva su archivo y lógica.
 - Descubrimiento acotado: hasta 25 usuarios y 15 organizaciones por consulta de ubicación Uruguay/Montevideo, ordenados por seguidores; se valida el campo público `location` (Uruguay explícito, Montevideo exacto o Montevideo/UY). Se incluye `maniat1k` por confirmación directa del responsable con idéntico criterio de ranking. No implica nacionalidad ni censo exhaustivo.
 - Se consultan hasta 300 repositorios públicos recientes por cuenta, excluyendo forks, archivados y licencias que no cumplen la misma política que el Global; se ordenan por estrellas. Se guardan muestra, recortes, fecha y comparación independiente.
 - `npm run test:radar:uruguay` y `npm run refresh:radar:uruguay`. Reutiliza el workflow de seis horas; si falla, conserva el último JSON válido sin interrumpir el Global ni los demás feeds.

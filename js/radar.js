@@ -81,7 +81,7 @@
     get('radar-top').replaceChildren();
     if (changeURL) {
       const url=new URL(window.location.href);
-      if (scope==='uruguay') url.searchParams.set('radar','uruguay');
+      if (scope==='global') url.searchParams.set('radar','global');
       else url.searchParams.delete('radar');
       window.history.replaceState(null,'',url.href);
     }
@@ -95,5 +95,5 @@
     }
   }
   for (const scope of Object.keys(formats)) get('radar-'+scope).addEventListener('click',()=>select(scope,true));
-  select(new URLSearchParams(window.location.search).get('radar')==='uruguay'?'uruguay':'global');
+  select(new URLSearchParams(window.location.search).get('radar')==='global'?'global':'uruguay');
 })();
