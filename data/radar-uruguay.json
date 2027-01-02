@@ -1,0 +1,3048 @@
+{
+  "version": 1,
+  "license_policy": "osi-recognized-v1",
+  "country_policy": "uy-profile-location-v1",
+  "generated_at": "2027-01-02T00:00:00.532Z",
+  "previous_at": null,
+  "sample": {
+    "accounts": [
+      {
+        "login": "maniat1k",
+        "evidence": "confirmed-by-owner",
+        "repositories_checked": 10,
+        "capped": false
+      },
+      {
+        "login": "diegomura",
+        "evidence": "public-profile-location",
+        "repositories_checked": 33,
+        "capped": false
+      },
+      {
+        "login": "spastorino",
+        "evidence": "public-profile-location",
+        "repositories_checked": 113,
+        "capped": false
+      },
+      {
+        "login": "fedegonc",
+        "evidence": "public-profile-location",
+        "repositories_checked": 96,
+        "capped": false
+      },
+      {
+        "login": "damiansire",
+        "evidence": "public-profile-location",
+        "repositories_checked": 22,
+        "capped": false
+      },
+      {
+        "login": "Maypoo",
+        "evidence": "public-profile-location",
+        "repositories_checked": 6,
+        "capped": false
+      },
+      {
+        "login": "omab",
+        "evidence": "public-profile-location",
+        "repositories_checked": 58,
+        "capped": false
+      },
+      {
+        "login": "dangra",
+        "evidence": "public-profile-location",
+        "repositories_checked": 88,
+        "capped": false
+      },
+      {
+        "login": "daedalus",
+        "evidence": "public-profile-location",
+        "repositories_checked": 300,
+        "capped": true
+      },
+      {
+        "login": "tchnorider",
+        "evidence": "public-profile-location",
+        "repositories_checked": 29,
+        "capped": false
+      },
+      {
+        "login": "georginapuig",
+        "evidence": "public-profile-location",
+        "repositories_checked": 46,
+        "capped": false
+      },
+      {
+        "login": "gerfagerfa",
+        "evidence": "public-profile-location",
+        "repositories_checked": 22,
+        "capped": false
+      },
+      {
+        "login": "djabif",
+        "evidence": "public-profile-location",
+        "repositories_checked": 56,
+        "capped": false
+      },
+      {
+        "login": "titoBouzout",
+        "evidence": "public-profile-location",
+        "repositories_checked": 106,
+        "capped": false
+      },
+      {
+        "login": "hchocobar",
+        "evidence": "public-profile-location",
+        "repositories_checked": 49,
+        "capped": false
+      },
+      {
+        "login": "francocorreasosa",
+        "evidence": "public-profile-location",
+        "repositories_checked": 19,
+        "capped": false
+      },
+      {
+        "login": "mtnbarreto",
+        "evidence": "public-profile-location",
+        "repositories_checked": 11,
+        "capped": false
+      },
+      {
+        "login": "MauroEldritch",
+        "evidence": "public-profile-location",
+        "repositories_checked": 29,
+        "capped": false
+      },
+      {
+        "login": "yoandypv",
+        "evidence": "public-profile-location",
+        "repositories_checked": 67,
+        "capped": false
+      },
+      {
+        "login": "mauricioszabo",
+        "evidence": "public-profile-location",
+        "repositories_checked": 156,
+        "capped": false
+      },
+      {
+        "login": "luciofm",
+        "evidence": "public-profile-location",
+        "repositories_checked": 109,
+        "capped": false
+      },
+      {
+        "login": "davidmonterocrespo24",
+        "evidence": "public-profile-location",
+        "repositories_checked": 246,
+        "capped": false
+      },
+      {
+        "login": "i5o",
+        "evidence": "public-profile-location",
+        "repositories_checked": 136,
+        "capped": false
+      },
+      {
+        "login": "ppazos",
+        "evidence": "public-profile-location",
+        "repositories_checked": 104,
+        "capped": false
+      },
+      {
+        "login": "pote",
+        "evidence": "public-profile-location",
+        "repositories_checked": 106,
+        "capped": false
+      },
+      {
+        "login": "gonzalomelov",
+        "evidence": "public-profile-location",
+        "repositories_checked": 99,
+        "capped": false
+      },
+      {
+        "login": "filipealva",
+        "evidence": "public-profile-location",
+        "repositories_checked": 19,
+        "capped": false
+      },
+      {
+        "login": "jpmonettas",
+        "evidence": "public-profile-location",
+        "repositories_checked": 125,
+        "capped": false
+      },
+      {
+        "login": "santimattius",
+        "evidence": "public-profile-location",
+        "repositories_checked": 132,
+        "capped": false
+      },
+      {
+        "login": "cancerberoSgx",
+        "evidence": "public-profile-location",
+        "repositories_checked": 230,
+        "capped": false
+      },
+      {
+        "login": "itaybre",
+        "evidence": "public-profile-location",
+        "repositories_checked": 57,
+        "capped": false
+      },
+      {
+        "login": "tpiaggio",
+        "evidence": "public-profile-location",
+        "repositories_checked": 33,
+        "capped": false
+      },
+      {
+        "login": "blorenzo10",
+        "evidence": "public-profile-location",
+        "repositories_checked": 15,
+        "capped": false
+      },
+      {
+        "login": "d4tagirl",
+        "evidence": "public-profile-location",
+        "repositories_checked": 32,
+        "capped": false
+      },
+      {
+        "login": "MNoya",
+        "evidence": "public-profile-location",
+        "repositories_checked": 27,
+        "capped": false
+      },
+      {
+        "login": "agu-z",
+        "evidence": "public-profile-location",
+        "repositories_checked": 30,
+        "capped": false
+      },
+      {
+        "login": "dcadenas",
+        "evidence": "public-profile-location",
+        "repositories_checked": 104,
+        "capped": false
+      },
+      {
+        "login": "fdiaz",
+        "evidence": "public-profile-location",
+        "repositories_checked": 53,
+        "capped": false
+      },
+      {
+        "login": "natydasilva",
+        "evidence": "public-profile-location",
+        "repositories_checked": 57,
+        "capped": false
+      },
+      {
+        "login": "yetanotherco",
+        "evidence": "public-profile-location",
+        "repositories_checked": 36,
+        "capped": false
+      },
+      {
+        "login": "ucudal",
+        "evidence": "public-profile-location",
+        "repositories_checked": 300,
+        "capped": true
+      },
+      {
+        "login": "thisisqubika",
+        "evidence": "public-profile-location",
+        "repositories_checked": 52,
+        "capped": false
+      },
+      {
+        "login": "genexuslabs",
+        "evidence": "public-profile-location",
+        "repositories_checked": 0,
+        "capped": false
+      },
+      {
+        "login": "textileio",
+        "evidence": "public-profile-location",
+        "repositories_checked": 184,
+        "capped": false
+      },
+      {
+        "login": "ionicthemes",
+        "evidence": "public-profile-location",
+        "repositories_checked": 36,
+        "capped": false
+      },
+      {
+        "login": "UruBots",
+        "evidence": "public-profile-location",
+        "repositories_checked": 129,
+        "capped": false
+      },
+      {
+        "login": "somnio-software",
+        "evidence": "public-profile-location",
+        "repositories_checked": 16,
+        "capped": false
+      },
+      {
+        "login": "tarmac",
+        "evidence": "public-profile-location",
+        "repositories_checked": 16,
+        "capped": false
+      },
+      {
+        "login": "qualabs",
+        "evidence": "public-profile-location",
+        "repositories_checked": 66,
+        "capped": false
+      },
+      {
+        "login": "trafilea",
+        "evidence": "public-profile-location",
+        "repositories_checked": 12,
+        "capped": false
+      },
+      {
+        "login": "IngSoft-AR",
+        "evidence": "public-profile-location",
+        "repositories_checked": 12,
+        "capped": false
+      },
+      {
+        "login": "pln-fing-udelar",
+        "evidence": "public-profile-location",
+        "repositories_checked": 46,
+        "capped": false
+      },
+      {
+        "login": "OWASP-Uruguay",
+        "evidence": "public-profile-location",
+        "repositories_checked": 8,
+        "capped": false
+      },
+      {
+        "login": "streaver",
+        "evidence": "public-profile-location",
+        "repositories_checked": 15,
+        "capped": false
+      },
+      {
+        "login": "Light-it-labs",
+        "evidence": "public-profile-location",
+        "repositories_checked": 6,
+        "capped": false
+      },
+      {
+        "login": "wyeworks",
+        "evidence": "public-profile-location",
+        "repositories_checked": 54,
+        "capped": false
+      },
+      {
+        "login": "datauy",
+        "evidence": "public-profile-location",
+        "repositories_checked": 79,
+        "capped": false
+      },
+      {
+        "login": "eagerworks",
+        "evidence": "public-profile-location",
+        "repositories_checked": 49,
+        "capped": false
+      },
+      {
+        "login": "Anima-Tec",
+        "evidence": "public-profile-location",
+        "repositories_checked": 5,
+        "capped": false
+      },
+      {
+        "login": "OnLab-by-Santander",
+        "evidence": "public-profile-location",
+        "repositories_checked": 1,
+        "capped": false
+      },
+      {
+        "login": "ladiaria",
+        "evidence": "public-profile-location",
+        "repositories_checked": 18,
+        "capped": false
+      }
+    ],
+    "candidates": 633
+  },
+  "rankings": {
+    "all": [
+      {
+        "name": "diegomura/react-pdf",
+        "description": "📄  Create PDF files using React",
+        "stars": 16882,
+        "license": "MIT",
+        "created": "2016-10-18T21:33:58Z",
+        "owner": "diegomura",
+        "ownerType": "User",
+        "rank": 1,
+        "previousRank": null,
+        "rankDelta": null,
+        "starDelta": null
+      },
+      {
+        "name": "omab/python-social-auth",
+        "description": "Social auth made simple",
+        "stars": 2797,
+        "license": "BSD-3-Clause",
+        "created": "2012-12-12T16:08:42Z",
+        "owner": "omab",
+        "ownerType": "User",
+        "rank": 2,
+        "previousRank": null,
+        "rankDelta": null,
+        "starDelta": null
+      },
+      {
+        "name": "omab/django-social-auth",
+        "description": "Django social authentication made simple",
+        "stars": 2646,
+        "license": "BSD-3-Clause",
+        "created": "2010-11-07T21:07:55Z",
+        "owner": "omab",
+        "ownerType": "User",
+        "rank": 3,
+        "previousRank": null,
+        "rankDelta": null,
+        "starDelta": null
+      },
+      {
+        "name": "itaybre/CameraController",
+        "description": "📷 Control USB Cameras from an app",
+        "stars": 1779,
+        "license": "GPL-3.0",
+        "created": "2020-07-14T02:49:34Z",
+        "owner": "itaybre",
+        "ownerType": "User",
+        "rank": 4,
+        "previousRank": null,
+        "rankDelta": null,
+        "starDelta": null
+      },
+      {
+        "name": "pote/gpm",
+        "description": "Barebones dependency manager for Go.",
+        "stars": 1173,
+        "license": "MIT",
+        "created": "2013-09-05T02:24:02Z",
+        "owner": "pote",
+        "ownerType": "User",
+        "rank": 5,
+        "previousRank": null,
+        "rankDelta": null,
+        "starDelta": null
+      },
+      {
+        "name": "thisisqubika/fakeit",
+        "description": "The Kotlin fake data generator library!",
+        "stars": 536,
+        "license": "MIT",
+        "created": "2017-01-20T17:06:44Z",
+        "owner": "thisisqubika",
+        "ownerType": "Organization",
+        "rank": 6,
+        "previousRank": null,
+        "rankDelta": null,
+        "starDelta": null
+      },
+      {
+        "name": "filipealva/PickerView",
+        "description": "🔸 A customizable alternative to UIPickerView in Swift.",
+        "stars": 524,
+        "license": "MIT",
+        "created": "2015-10-05T14:15:08Z",
+        "owner": "filipealva",
+        "ownerType": "User",
+        "rank": 7,
+        "previousRank": null,
+        "rankDelta": null,
+        "starDelta": null
+      },
+      {
+        "name": "thisisqubika/react-native-template",
+        "description": "A starter project for a React Native app",
+        "stars": 365,
+        "license": "MIT",
+        "created": "2018-04-20T17:59:28Z",
+        "owner": "thisisqubika",
+        "ownerType": "Organization",
+        "rank": 8,
+        "previousRank": null,
+        "rankDelta": null,
+        "starDelta": null
+      },
+      {
+        "name": "yetanotherco/aligned_layer",
+        "description": "Aligned builds the tools that turn Ethereum into the world’s financial backend. One-click solution for wallets, rollups, interoperability and ZK services",
+        "stars": 314,
+        "license": "MIT",
+        "created": "2024-04-16T12:43:46Z",
+        "owner": "yetanotherco",
+        "ownerType": "Organization",
+        "rank": 9,
+        "previousRank": null,
+        "rankDelta": null,
+        "starDelta": null
+      },
+      {
+        "name": "pote/gvp",
+        "description": "Go Versioning Packager",
+        "stars": 266,
+        "license": "MIT",
+        "created": "2014-02-01T19:11:09Z",
+        "owner": "pote",
+        "ownerType": "User",
+        "rank": 10,
+        "previousRank": null,
+        "rankDelta": null,
+        "starDelta": null
+      }
+    ]
+  },
+  "snapshot": {
+    "all": [
+      {
+        "name": "diegomura/react-pdf",
+        "stars": 16882
+      },
+      {
+        "name": "omab/python-social-auth",
+        "stars": 2797
+      },
+      {
+        "name": "omab/django-social-auth",
+        "stars": 2646
+      },
+      {
+        "name": "itaybre/CameraController",
+        "stars": 1779
+      },
+      {
+        "name": "pote/gpm",
+        "stars": 1173
+      },
+      {
+        "name": "thisisqubika/fakeit",
+        "stars": 536
+      },
+      {
+        "name": "filipealva/PickerView",
+        "stars": 524
+      },
+      {
+        "name": "thisisqubika/react-native-template",
+        "stars": 365
+      },
+      {
+        "name": "yetanotherco/aligned_layer",
+        "stars": 314
+      },
+      {
+        "name": "pote/gvp",
+        "stars": 266
+      },
+      {
+        "name": "spastorino/dynosaur",
+        "stars": 258
+      },
+      {
+        "name": "ionicthemes/build-a-complete-mobile-app-with-ionic-framework",
+        "stars": 218
+      },
+      {
+        "name": "ppazos/cabolabs-ehrserver",
+        "stars": 208
+      },
+      {
+        "name": "mauricioszabo/atom-chlorine",
+        "stars": 179
+      },
+      {
+        "name": "damiansire/web-worker-patterns",
+        "stars": 174
+      },
+      {
+        "name": "santimattius/structured-coroutines",
+        "stars": 171
+      },
+      {
+        "name": "pln-fing-udelar/fast-krippendorff",
+        "stars": 164
+      },
+      {
+        "name": "santimattius/kmp-resilient",
+        "stars": 156
+      },
+      {
+        "name": "dcadenas/rubydeps",
+        "stars": 146
+      },
+      {
+        "name": "ionicthemes/ionic-pwa",
+        "stars": 131
+      },
+      {
+        "name": "pote/disc",
+        "stars": 128
+      },
+      {
+        "name": "ionicthemes/ionic4-starter-app-tutorial",
+        "stars": 125
+      },
+      {
+        "name": "jpmonettas/clindex",
+        "stars": 124
+      },
+      {
+        "name": "cancerberoSgx/magica",
+        "stars": 107
+      },
+      {
+        "name": "wyeworks/boom",
+        "stars": 105
+      },
+      {
+        "name": "dcadenas/pagerank",
+        "stars": 102
+      },
+      {
+        "name": "daedalus/BreakingECDSAwithLLL",
+        "stars": 97
+      },
+      {
+        "name": "streaver/vue-preferences",
+        "stars": 94
+      },
+      {
+        "name": "cancerberoSgx/typescript-plugins-of-mine",
+        "stars": 92
+      },
+      {
+        "name": "damiansire/angular-signals-adventure",
+        "stars": 92
+      },
+      {
+        "name": "damiansire/genai-fullstack-blueprint",
+        "stars": 92
+      },
+      {
+        "name": "ionicthemes/building-a-complete-mobile-app-with-ionic-framework",
+        "stars": 90
+      },
+      {
+        "name": "ionicthemes/facebook-login-with-ionic-framework",
+        "stars": 83
+      },
+      {
+        "name": "wyeworks/elixir_console",
+        "stars": 80
+      },
+      {
+        "name": "jpmonettas/inspectable",
+        "stars": 71
+      },
+      {
+        "name": "qualabs/video-headline",
+        "stars": 68
+      },
+      {
+        "name": "mtnbarreto/flask-base-api",
+        "stars": 63
+      },
+      {
+        "name": "pote/planet.rb",
+        "stars": 63
+      },
+      {
+        "name": "eagerworks/next_gen_images",
+        "stars": 61
+      },
+      {
+        "name": "pote/hashifiable",
+        "stars": 60
+      },
+      {
+        "name": "pln-fing-udelar/pghumor",
+        "stars": 57
+      },
+      {
+        "name": "mauricioszabo/spock",
+        "stars": 51
+      },
+      {
+        "name": "itaybre/WiFi-List",
+        "stars": 49
+      },
+      {
+        "name": "cancerberoSgx/mirada",
+        "stars": 48
+      },
+      {
+        "name": "damiansire/community-handler",
+        "stars": 47
+      },
+      {
+        "name": "daedalus/fuzzer",
+        "stars": 45
+      },
+      {
+        "name": "daedalus/ImpactGuard",
+        "stars": 45
+      },
+      {
+        "name": "ionicthemes/ionic-navigation-and-routing",
+        "stars": 44
+      },
+      {
+        "name": "trafilea/nx-shopify",
+        "stars": 44
+      },
+      {
+        "name": "wyeworks/accountable-review",
+        "stars": 44
+      },
+      {
+        "name": "dcadenas/preforker",
+        "stars": 43
+      },
+      {
+        "name": "cancerberoSgx/accursed",
+        "stars": 42
+      },
+      {
+        "name": "wyeworks/nucore-open",
+        "stars": 41
+      },
+      {
+        "name": "cancerberoSgx/typescript-in-the-browser",
+        "stars": 36
+      },
+      {
+        "name": "mauricioszabo/repl-tooling",
+        "stars": 36
+      },
+      {
+        "name": "cancerberoSgx/jsx-alone",
+        "stars": 35
+      },
+      {
+        "name": "yetanotherco/lambda_vm",
+        "stars": 34
+      },
+      {
+        "name": "cancerberoSgx/camera-capture",
+        "stars": 33
+      },
+      {
+        "name": "dcadenas/rankable_graph",
+        "stars": 33
+      },
+      {
+        "name": "dangra/mkinitcpio-tailscale",
+        "stars": 32
+      },
+      {
+        "name": "santimattius/ktor-persistent-cache",
+        "stars": 31
+      },
+      {
+        "name": "ionicthemes/ionic-custom-components",
+        "stars": 30
+      },
+      {
+        "name": "dcadenas/state_pattern",
+        "stars": 29
+      },
+      {
+        "name": "ionicthemes/improved-ux-for-ionic-apps-with-skeleton-loading-screens",
+        "stars": 29
+      },
+      {
+        "name": "damiansire/cognitive-substrate",
+        "stars": 28
+      },
+      {
+        "name": "damiansire/web-ar-molecule-lab",
+        "stars": 28
+      },
+      {
+        "name": "luciofm/ifican",
+        "stars": 27
+      },
+      {
+        "name": "omab/psa-passwordless",
+        "stars": 27
+      },
+      {
+        "name": "yetanotherco/zkvm_benchmarks",
+        "stars": 27
+      },
+      {
+        "name": "yoandypv/springboot-ftpclient",
+        "stars": 27
+      },
+      {
+        "name": "ionicthemes/google-login-with-ionic-framework",
+        "stars": 26
+      },
+      {
+        "name": "davidmonterocrespo24/esp32s3-open-city",
+        "stars": 25
+      },
+      {
+        "name": "cancerberoSgx/node-lucene",
+        "stars": 24
+      },
+      {
+        "name": "omab/faces",
+        "stars": 24
+      },
+      {
+        "name": "ppazos/cabolabs-mirth",
+        "stars": 24
+      },
+      {
+        "name": "damiansire/web-vaccine-tracker",
+        "stars": 23
+      },
+      {
+        "name": "jpmonettas/magic-sheet",
+        "stars": 23
+      },
+      {
+        "name": "qualabs/obs-amd-ama-plugin",
+        "stars": 23
+      },
+      {
+        "name": "cancerberoSgx/bitmap",
+        "stars": 22
+      },
+      {
+        "name": "ladiaria/utopia-cms",
+        "stars": 22
+      },
+      {
+        "name": "eagerworks/skills",
+        "stars": 21
+      },
+      {
+        "name": "filipealva/RouteKit",
+        "stars": 21
+      },
+      {
+        "name": "ladiaria/utopia-crm",
+        "stars": 21
+      },
+      {
+        "name": "pln-fing-udelar/jojajovai",
+        "stars": 21
+      },
+      {
+        "name": "cancerberoSgx/short-jsdoc",
+        "stars": 19
+      },
+      {
+        "name": "dcadenas/gmail_sender",
+        "stars": 19
+      },
+      {
+        "name": "thisisqubika/rusen",
+        "stars": 19
+      },
+      {
+        "name": "spastorino/why-rust",
+        "stars": 18
+      },
+      {
+        "name": "streaver/libertadores-cli",
+        "stars": 18
+      },
+      {
+        "name": "damiansire/vamoose",
+        "stars": 17
+      },
+      {
+        "name": "mauricioszabo/bee-record",
+        "stars": 17
+      },
+      {
+        "name": "mauricioszabo/lt_parinfer",
+        "stars": 17
+      },
+      {
+        "name": "pote/int",
+        "stars": 17
+      },
+      {
+        "name": "itaybre/ScreenRecorder",
+        "stars": 16
+      },
+      {
+        "name": "streaver/whosnext",
+        "stars": 16
+      },
+      {
+        "name": "d4tagirl/uruguayan_parliamentary_session_diary",
+        "stars": 15
+      },
+      {
+        "name": "filipealva/virtual-workspace",
+        "stars": 15
+      },
+      {
+        "name": "jpmonettas/pretty-spec",
+        "stars": 15
+      },
+      {
+        "name": "pote/gohm",
+        "stars": 15
+      },
+      {
+        "name": "thisisqubika/ruy",
+        "stars": 14
+      },
+      {
+        "name": "thisisqubika/angus",
+        "stars": 13
+      },
+      {
+        "name": "agu-z/elm-zip",
+        "stars": 12
+      },
+      {
+        "name": "damiansire/google-api-wrappers",
+        "stars": 12
+      },
+      {
+        "name": "omab/django-tcms",
+        "stars": 12
+      },
+      {
+        "name": "itaybre/Chusma",
+        "stars": 11
+      },
+      {
+        "name": "mauricioszabo/check",
+        "stars": 11
+      },
+      {
+        "name": "mauricioszabo/lazuli",
+        "stars": 11
+      },
+      {
+        "name": "yetanotherco/yet-another-bridge",
+        "stars": 11
+      },
+      {
+        "name": "davidmonterocrespo24/DaveAgent",
+        "stars": 10
+      },
+      {
+        "name": "francocorreasosa/ci_py",
+        "stars": 10
+      },
+      {
+        "name": "mauricioszabo/generic-lsp",
+        "stars": 10
+      },
+      {
+        "name": "pln-fing-udelar/payador",
+        "stars": 10
+      },
+      {
+        "name": "santimattius/android-app-startup-extension",
+        "stars": 10
+      },
+      {
+        "name": "cancerberoSgx/ts-morph-playground",
+        "stars": 9
+      },
+      {
+        "name": "daedalus/fastBloomFilter",
+        "stars": 9
+      },
+      {
+        "name": "datauy/ATuServicio",
+        "stars": 9
+      },
+      {
+        "name": "diegomura/jay-peg",
+        "stars": 9
+      },
+      {
+        "name": "filipealva/swift-teleport",
+        "stars": 9
+      },
+      {
+        "name": "qualabs/SMPTE-Copilot",
+        "stars": 9
+      },
+      {
+        "name": "somnio-software/somnio-ai-tools",
+        "stars": 9
+      },
+      {
+        "name": "agu-z/gql-diff-action",
+        "stars": 8
+      },
+      {
+        "name": "damiansire/js-data-structures-algorithms",
+        "stars": 8
+      },
+      {
+        "name": "mauricioszabo/clojure-plus",
+        "stars": 8
+      },
+      {
+        "name": "mauricioszabo/fullstack-template",
+        "stars": 8
+      },
+      {
+        "name": "pln-fing-udelar/false-friends",
+        "stars": 8
+      },
+      {
+        "name": "pote/box",
+        "stars": 8
+      },
+      {
+        "name": "ppazos/cabolabs-ehrserver-js",
+        "stars": 8
+      },
+      {
+        "name": "qualabs/cmcd-toolkit",
+        "stars": 8
+      },
+      {
+        "name": "spastorino/exceptron",
+        "stars": 8
+      },
+      {
+        "name": "streaver/aws-multiple-accounts-extension",
+        "stars": 8
+      },
+      {
+        "name": "thisisqubika/trane",
+        "stars": 8
+      },
+      {
+        "name": "agu-z/sass3js",
+        "stars": 7
+      },
+      {
+        "name": "cancerberoSgx/ts-refactor",
+        "stars": 7
+      },
+      {
+        "name": "daedalus/agp_tool",
+        "stars": 7
+      },
+      {
+        "name": "dcadenas/auto_focusable_forms",
+        "stars": 7
+      },
+      {
+        "name": "mauricioszabo/clojuby",
+        "stars": 7
+      },
+      {
+        "name": "mauricioszabo/simple-git",
+        "stars": 7
+      },
+      {
+        "name": "cancerberoSgx/autumn-leaves",
+        "stars": 6
+      },
+      {
+        "name": "cancerberoSgx/typescript-ast-explorer",
+        "stars": 6
+      },
+      {
+        "name": "cancerberoSgx/yamat",
+        "stars": 6
+      },
+      {
+        "name": "daedalus/ai-vuln-harness",
+        "stars": 6
+      },
+      {
+        "name": "daedalus/hdd-toolkit",
+        "stars": 6
+      },
+      {
+        "name": "damiansire/gemini-inference-framework",
+        "stars": 6
+      },
+      {
+        "name": "dcadenas/depgraph",
+        "stars": 6
+      },
+      {
+        "name": "i5o/gcibot",
+        "stars": 6
+      },
+      {
+        "name": "luciofm/AndroidSalao",
+        "stars": 6
+      },
+      {
+        "name": "luciofm/MetroSP",
+        "stars": 6
+      },
+      {
+        "name": "omab/psa-recovery",
+        "stars": 6
+      },
+      {
+        "name": "pln-fing-udelar/curso_aa",
+        "stars": 6
+      },
+      {
+        "name": "pln-fing-udelar/cursos",
+        "stars": 6
+      },
+      {
+        "name": "pote/disco",
+        "stars": 6
+      },
+      {
+        "name": "ppazos/EHRCommitter",
+        "stars": 6
+      },
+      {
+        "name": "santimattius/android-hilt-extension",
+        "stars": 6
+      },
+      {
+        "name": "streaver/redhead",
+        "stars": 6
+      },
+      {
+        "name": "yetanotherco/zk_arcade",
+        "stars": 6
+      },
+      {
+        "name": "cancerberoSgx/fs-to-json",
+        "stars": 5
+      },
+      {
+        "name": "cancerberoSgx/suitescript-types-tools-and-frameworks",
+        "stars": 5
+      },
+      {
+        "name": "daedalus/sqlblindextract",
+        "stars": 5
+      },
+      {
+        "name": "datauy/DondeReciclo-3",
+        "stars": 5
+      },
+      {
+        "name": "datauy/ElijoEstudiar",
+        "stars": 5
+      },
+      {
+        "name": "davidmonterocrespo24/HNTurboVec",
+        "stars": 5
+      },
+      {
+        "name": "dcadenas/pagerank_rs",
+        "stars": 5
+      },
+      {
+        "name": "hchocobar/curso_python",
+        "stars": 5
+      },
+      {
+        "name": "omab/cloudbox",
+        "stars": 5
+      },
+      {
+        "name": "pote/philote-js",
+        "stars": 5
+      },
+      {
+        "name": "ppazos/openEHR-ADL",
+        "stars": 5
+      },
+      {
+        "name": "spastorino/contributing-to-rustc",
+        "stars": 5
+      },
+      {
+        "name": "streaver/supercharged-storage",
+        "stars": 5
+      },
+      {
+        "name": "wyeworks/boom_slack_notifier",
+        "stars": 5
+      },
+      {
+        "name": "cancerberoSgx/mujer",
+        "stars": 4
+      },
+      {
+        "name": "datauy/PorMiBarrio-apps",
+        "stars": 4
+      },
+      {
+        "name": "dcadenas/active_record_state_pattern",
+        "stars": 4
+      },
+      {
+        "name": "dcadenas/crest",
+        "stars": 4
+      },
+      {
+        "name": "eagerworks/git_timer",
+        "stars": 4
+      },
+      {
+        "name": "omab/electric-farm",
+        "stars": 4
+      },
+      {
+        "name": "omab/pychaterr",
+        "stars": 4
+      },
+      {
+        "name": "ppazos/archetype-flattener",
+        "stars": 4
+      },
+      {
+        "name": "ppazos/terminology-normalizer-js",
+        "stars": 4
+      },
+      {
+        "name": "somnio-software/pin-verification-code",
+        "stars": 4
+      },
+      {
+        "name": "cancerberoSgx/hyperquest-promise",
+        "stars": 3
+      },
+      {
+        "name": "cancerberoSgx/magic",
+        "stars": 3
+      },
+      {
+        "name": "cancerberoSgx/misc-utils-of-mine",
+        "stars": 3
+      },
+      {
+        "name": "cancerberoSgx/vscode-typescript-outline-view",
+        "stars": 3
+      },
+      {
+        "name": "daedalus/mcp-delonghi-ecam",
+        "stars": 3
+      },
+      {
+        "name": "daedalus/mcp-sigrok",
+        "stars": 3
+      },
+      {
+        "name": "daedalus/sac-agent",
+        "stars": 3
+      },
+      {
+        "name": "daedalus/TBC",
+        "stars": 3
+      },
+      {
+        "name": "eagerworks/sea_food",
+        "stars": 3
+      },
+      {
+        "name": "filipealva/WWDC15-Scholarship",
+        "stars": 3
+      },
+      {
+        "name": "georginapuig/intro-react",
+        "stars": 3
+      },
+      {
+        "name": "ionicthemes/c-coffee-icon",
+        "stars": 3
+      },
+      {
+        "name": "ionicthemes/questions-and-answers-tutorial-backend",
+        "stars": 3
+      },
+      {
+        "name": "Light-it-labs/lightit-auth-laravel",
+        "stars": 3
+      },
+      {
+        "name": "mauricioszabo/receitas",
+        "stars": 3
+      },
+      {
+        "name": "omab/fspotfs",
+        "stars": 3
+      },
+      {
+        "name": "omab/jocker",
+        "stars": 3
+      },
+      {
+        "name": "pote/chronicler",
+        "stars": 3
+      },
+      {
+        "name": "pote/takeoff",
+        "stars": 3
+      },
+      {
+        "name": "ppazos/openehr-basic",
+        "stars": 3
+      },
+      {
+        "name": "qualabs/c2pa-live-video-toolkit",
+        "stars": 3
+      },
+      {
+        "name": "santimattius/android-application-lifecycle",
+        "stars": 3
+      },
+      {
+        "name": "tchnorider/algoritmosI-Estructuras",
+        "stars": 3
+      },
+      {
+        "name": "agu-z/npm-publish-if-not-exists",
+        "stars": 2
+      },
+      {
+        "name": "cancerberoSgx/cancerberosgx-homepage",
+        "stars": 2
+      },
+      {
+        "name": "cancerberoSgx/hrtime-now",
+        "stars": 2
+      },
+      {
+        "name": "cancerberoSgx/jsx-explorer",
+        "stars": 2
+      },
+      {
+        "name": "cancerberoSgx/plugin-container",
+        "stars": 2
+      },
+      {
+        "name": "cancerberoSgx/unicode-fonts",
+        "stars": 2
+      },
+      {
+        "name": "daedalus/mcp-pwntools",
+        "stars": 2
+      },
+      {
+        "name": "daedalus/paranoic-scan",
+        "stars": 2
+      },
+      {
+        "name": "dangra/awesome",
+        "stars": 2
+      },
+      {
+        "name": "dcadenas/rspec_prank",
+        "stars": 2
+      },
+      {
+        "name": "dcadenas/stubborn",
+        "stars": 2
+      },
+      {
+        "name": "eagerworks/bootstrap_styleguide",
+        "stars": 2
+      },
+      {
+        "name": "eagerworks/trackplot",
+        "stars": 2
+      },
+      {
+        "name": "gonzalomelov/devcon-frame",
+        "stars": 2
+      },
+      {
+        "name": "gonzalomelov/goinspirexyz",
+        "stars": 2
+      },
+      {
+        "name": "i5o/sugar-irc",
+        "stars": 2
+      },
+      {
+        "name": "itaybre/cocoapods-protected-dependencies",
+        "stars": 2
+      },
+      {
+        "name": "itaybre/Sheliaj",
+        "stars": 2
+      },
+      {
+        "name": "ladiaria/talk4to6",
+        "stars": 2
+      },
+      {
+        "name": "luciofm/Anime-se",
+        "stars": 2
+      },
+      {
+        "name": "luciofm/ViewPagerHack",
+        "stars": 2
+      },
+      {
+        "name": "mauricioszabo/atom-everything",
+        "stars": 2
+      },
+      {
+        "name": "mauricioszabo/atom-parinfer-plus",
+        "stars": 2
+      },
+      {
+        "name": "mtnbarreto/chrome-extension-app",
+        "stars": 2
+      },
+      {
+        "name": "omab/psa-friendsinvite",
+        "stars": 2
+      },
+      {
+        "name": "pln-fing-udelar/newsqa-es",
+        "stars": 2
+      },
+      {
+        "name": "pln-fing-udelar/pghumor-demo-live",
+        "stars": 2
+      },
+      {
+        "name": "pln-fing-udelar/sentence-splitter",
+        "stars": 2
+      },
+      {
+        "name": "pote/wayfinder",
+        "stars": 2
+      },
+      {
+        "name": "ppazos/archetype-manager",
+        "stars": 2
+      },
+      {
+        "name": "ppazos/cabolabs-cda",
+        "stars": 2
+      },
+      {
+        "name": "ppazos/ehrserver-flow-demo",
+        "stars": 2
+      },
+      {
+        "name": "ppazos/hl7-benchmark",
+        "stars": 2
+      },
+      {
+        "name": "ppazos/levenshtein-distance-java",
+        "stars": 2
+      },
+      {
+        "name": "ppazos/testehr",
+        "stars": 2
+      },
+      {
+        "name": "qualabs/cmcdv2-hls-plugin",
+        "stars": 2
+      },
+      {
+        "name": "qualabs/summer-project-ads-identity",
+        "stars": 2
+      },
+      {
+        "name": "somnio-software/flutter-wordle-challenge",
+        "stars": 2
+      },
+      {
+        "name": "thisisqubika/angus-remote",
+        "stars": 2
+      },
+      {
+        "name": "UruBots/Rescue-Go2",
+        "stars": 2
+      },
+      {
+        "name": "agu-z/unwind",
+        "stars": 1
+      },
+      {
+        "name": "cancerberoSgx/embed-json-in-ts",
+        "stars": 1
+      },
+      {
+        "name": "cancerberoSgx/hoja",
+        "stars": 1
+      },
+      {
+        "name": "cancerberoSgx/inquirer-code-prompts",
+        "stars": 1
+      },
+      {
+        "name": "cancerberoSgx/suitecommerce-types",
+        "stars": 1
+      },
+      {
+        "name": "cancerberoSgx/tsd-check-runtime",
+        "stars": 1
+      },
+      {
+        "name": "cancerberoSgx/typedoc-plugins-of-mine",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/b256tests",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/duperemover",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/llm-distiller",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp_reverse_engineering",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-cryptography",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-ecdsa",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-hashlib",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-kicad",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-oeis",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-parigp",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-pcapy-ng",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-pymetasploit3",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-recon-ng",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-server-find",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-server-nmap",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-shodan",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-sqlite3",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-stl",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-sympy",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-telegram-bot",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/mcp-z3-prover",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/nanocode",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/oeis_validator",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/opencog",
+        "stars": 1
+      },
+      {
+        "name": "daedalus/SSA",
+        "stars": 1
+      },
+      {
+        "name": "damiansire/angular-schematics",
+        "stars": 1
+      },
+      {
+        "name": "damiansire/p5-toolkit",
+        "stars": 1
+      },
+      {
+        "name": "damiansire/pascal-toolchain",
+        "stars": 1
+      },
+      {
+        "name": "damiansire/react-ui",
+        "stars": 1
+      },
+      {
+        "name": "damiansire/ts-toolkit",
+        "stars": 1
+      },
+      {
+        "name": "dangra/durable",
+        "stars": 1
+      },
+      {
+        "name": "datauy/DerechosDeEstudiantes-2",
+        "stars": 1
+      },
+      {
+        "name": "datauy/DondeReciclo-2-app",
+        "stars": 1
+      },
+      {
+        "name": "datauy/DondeReciclo-3B",
+        "stars": 1
+      },
+      {
+        "name": "datauy/nomenclatorUDELAR",
+        "stars": 1
+      },
+      {
+        "name": "datauy/quesabes-theme",
+        "stars": 1
+      },
+      {
+        "name": "datauy/uvdesk",
+        "stars": 1
+      },
+      {
+        "name": "davidmonterocrespo24/ArduKidAI",
+        "stars": 1
+      },
+      {
+        "name": "davidmonterocrespo24/sinav",
+        "stars": 1
+      },
+      {
+        "name": "davidmonterocrespo24/vscode-websphere-server-tools",
+        "stars": 1
+      },
+      {
+        "name": "dcadenas/change_watcher",
+        "stars": 1
+      },
+      {
+        "name": "dcadenas/credchain",
+        "stars": 1
+      },
+      {
+        "name": "dcadenas/marmota",
+        "stars": 1
+      },
+      {
+        "name": "dcadenas/nostrkeytool",
+        "stars": 1
+      },
+      {
+        "name": "dcadenas/ouija",
+        "stars": 1
+      },
+      {
+        "name": "dcadenas/statusdotworld",
+        "stars": 1
+      },
+      {
+        "name": "diegomura/basscss-eight-point-grid",
+        "stars": 1
+      },
+      {
+        "name": "diegomura/clipboard-css",
+        "stars": 1
+      },
+      {
+        "name": "diegomura/twitter-cli",
+        "stars": 1
+      },
+      {
+        "name": "eagerworks/next-gen",
+        "stars": 1
+      },
+      {
+        "name": "fedegonc/app-directory",
+        "stars": 1
+      },
+      {
+        "name": "fedegonc/odyssey",
+        "stars": 1
+      },
+      {
+        "name": "fedegonc/sveltekit-1",
+        "stars": 1
+      },
+      {
+        "name": "francocorreasosa/cov-vaccine-uy-validate",
+        "stars": 1
+      },
+      {
+        "name": "gonzalomelov/adversariumxyz",
+        "stars": 1
+      },
+      {
+        "name": "gonzalomelov/claude-code-subagents",
+        "stars": 1
+      },
+      {
+        "name": "gonzalomelov/dw-calidad-aire-db-service",
+        "stars": 1
+      },
+      {
+        "name": "gonzalomelov/dw-calidad-aire-docker-pdi-ce",
+        "stars": 1
+      },
+      {
+        "name": "gonzalomelov/seo-tester",
+        "stars": 1
+      },
+      {
+        "name": "gonzalomelov/speech-assistant-openai-realtime-api-node",
+        "stars": 1
+      },
+      {
+        "name": "gonzalomelov/target-onchain-web",
+        "stars": 1
+      },
+      {
+        "name": "hchocobar/sqlalchemy-flask-example",
+        "stars": 1
+      },
+      {
+        "name": "hchocobar/ucu-oop-practice-2-api-request",
+        "stars": 1
+      },
+      {
+        "name": "hchocobar/ucu-oop-practice-3-webscraping",
+        "stars": 1
+      },
+      {
+        "name": "i5o/gcileaderboard",
+        "stars": 1
+      },
+      {
+        "name": "i5o/manage-homeviews",
+        "stars": 1
+      },
+      {
+        "name": "i5o/sugar-gdrive",
+        "stars": 1
+      },
+      {
+        "name": "i5o/xo-icon",
+        "stars": 1
+      },
+      {
+        "name": "itaybre/Siguiente",
+        "stars": 1
+      },
+      {
+        "name": "Light-it-labs/opencpr",
+        "stars": 1
+      },
+      {
+        "name": "luciofm/7masters-android",
+        "stars": 1
+      },
+      {
+        "name": "luciofm/AndroidCampLab",
+        "stars": 1
+      },
+      {
+        "name": "luciofm/qconrio",
+        "stars": 1
+      },
+      {
+        "name": "maniat1k/SlimWin-",
+        "stars": 1
+      },
+      {
+        "name": "mauricioszabo/cljs-skeleton",
+        "stars": 1
+      },
+      {
+        "name": "mauricioszabo/Yakusoku",
+        "stars": 1
+      },
+      {
+        "name": "MNoya/claude-plugins",
+        "stars": 1
+      },
+      {
+        "name": "omab/jocker-compose",
+        "stars": 1
+      },
+      {
+        "name": "omab/PointAndPick",
+        "stars": 1
+      },
+      {
+        "name": "pln-fing-udelar/intropln2013-lab1",
+        "stars": 1
+      },
+      {
+        "name": "pln-fing-udelar/intropln2013-lab2",
+        "stars": 1
+      },
+      {
+        "name": "pln-fing-udelar/lavinia",
+        "stars": 1
+      },
+      {
+        "name": "pln-fing-udelar/Obligatorio---IntroPLN-2016",
+        "stars": 1
+      },
+      {
+        "name": "pln-fing-udelar/papers",
+        "stars": 1
+      },
+      {
+        "name": "pote/hashdot",
+        "stars": 1
+      },
+      {
+        "name": "pote/kosmonaut",
+        "stars": 1
+      },
+      {
+        "name": "pote/philote-rb",
+        "stars": 1
+      },
+      {
+        "name": "ppazos/cabolabs-ckm",
+        "stars": 1
+      },
+      {
+        "name": "ppazos/cabolabs-ehrserver-groovy",
+        "stars": 1
+      },
+      {
+        "name": "ppazos/cabolabs-entity-server",
+        "stars": 1
+      },
+      {
+        "name": "ppazos/clinical-database-tests",
+        "stars": 1
+      },
+      {
+        "name": "ppazos/edu-openehr-archetypes",
+        "stars": 1
+      },
+      {
+        "name": "ppazos/knowledge",
+        "stars": 1
+      },
+      {
+        "name": "ppazos/openEHR-skeleton",
+        "stars": 1
+      },
+      {
+        "name": "ppazos/phersistence",
+        "stars": 1
+      },
+      {
+        "name": "ppazos/ResourceExtractor",
+        "stars": 1
+      },
+      {
+        "name": "qualabs/dash-overlay-samples",
+        "stars": 1
+      },
+      {
+        "name": "qualabs/moq-contribution-benchmark",
+        "stars": 1
+      },
+      {
+        "name": "qualabs/video-headline-videojs",
+        "stars": 1
+      },
+      {
+        "name": "spastorino/intro-to-rust-workshop",
+        "stars": 1
+      },
+      {
+        "name": "spastorino/intro-to-traits",
+        "stars": 1
+      },
+      {
+        "name": "tchnorider/algoritmosII-P0",
+        "stars": 1
+      },
+      {
+        "name": "tchnorider/algoritmosII-P1",
+        "stars": 1
+      },
+      {
+        "name": "tchnorider/algoritmosII-P3",
+        "stars": 1
+      },
+      {
+        "name": "tchnorider/dda-practico0",
+        "stars": 1
+      },
+      {
+        "name": "textileio/textileio.github.io",
+        "stars": 1
+      },
+      {
+        "name": "ucudal/ANDIS_ArchitectureMetrics",
+        "stars": 1
+      },
+      {
+        "name": "ucudal/GradingAgent_VSCode_Extension",
+        "stars": 1
+      },
+      {
+        "name": "yetanotherco/yab-explorer",
+        "stars": 1
+      },
+      {
+        "name": "agu-z/chart",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/br-fs-to-json",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/commands-queue",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/extract-interface-docs",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/flor",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/folder-drop-manager",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/hardcoded",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/html-meta-generator",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/jest-puppeteer-to-have",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/js-ast-experiments-of-mine",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/jsdoc-prevent-comment-parse-plugin",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/minify-fast",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/my-redis-backups",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/request-performance",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/resource-mocker",
+        "stars": 0
+      },
+      {
+        "name": "cancerberoSgx/typedoc-plugin-respect-name-tag",
+        "stars": 0
+      },
+      {
+        "name": "d4tagirl/uruguayan_names",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/bgp-test-framework",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/binary-inspect",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/bip39lib",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/convo-tools",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/ecdsa-attack-library",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/EnigmaMachine",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/execd",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/fastgcdpy",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/fp-sniffer",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/FreeFlash",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/freeotp-vault",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/github-pipeline-triage",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/libciphers",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/libfilewatcher",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/libtor",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/linux-security-audit-tool",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/llm-fusion",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/lp2",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-canbus",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-capstone",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-epochs",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-exa",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-external-memory",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-gdbserver",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-gmpy2",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-homeassistant",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-impo",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-llm-gateway",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-manimgl",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-mdns",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-metar",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-mysql-connector",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-number-theory",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-numpy",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-psycopg2",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-pyright",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-python-bitcoinlib",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-qiskit",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-redis-server",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-registry",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-rpcbind",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-rpn",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-rs232",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-rs485",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-server-mssql",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-smart-proxy",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-smbmap",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-snap7",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-sparql",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-whatsapp",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-zabbix",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mcp-zmq",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/mkswarm",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/opencode-session-extractor",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/pii-safe",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/ps3hvmemchardev",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/pwnatpy",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/pyiodine",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/pyneca",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/quadfix",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/quantum-synth",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/ssproxy",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/unicorn_linker",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/vlfrx",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/watson_lite",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/xnmapy",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/yaptpy",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/yt-cm",
+        "stars": 0
+      },
+      {
+        "name": "daedalus/zctw",
+        "stars": 0
+      },
+      {
+        "name": "damiansire/claude-flow-studio",
+        "stars": 0
+      },
+      {
+        "name": "damiansire/coming-for-your-job",
+        "stars": 0
+      },
+      {
+        "name": "damiansire/text-glyph-renderer-bench",
+        "stars": 0
+      },
+      {
+        "name": "damiansire/tiny-world-builders",
+        "stars": 0
+      },
+      {
+        "name": "datauy/a-tu-nombre-wp-theme",
+        "stars": 0
+      },
+      {
+        "name": "datauy/apelatron",
+        "stars": 0
+      },
+      {
+        "name": "datauy/buildings-processing",
+        "stars": 0
+      },
+      {
+        "name": "datauy/CaminosDePacientes",
+        "stars": 0
+      },
+      {
+        "name": "datauy/catalogo-datos",
+        "stars": 0
+      },
+      {
+        "name": "datauy/CentrosPromotoresDeDerechos",
+        "stars": 0
+      },
+      {
+        "name": "datauy/cpd",
+        "stars": 0
+      },
+      {
+        "name": "datauy/cuidados-en-el-b-wp-theme",
+        "stars": 0
+      },
+      {
+        "name": "datauy/data-admin",
+        "stars": 0
+      },
+      {
+        "name": "datauy/DondePinta",
+        "stars": 0
+      },
+      {
+        "name": "datauy/eficiencia-energetica",
+        "stars": 0
+      },
+      {
+        "name": "datauy/gemma",
+        "stars": 0
+      },
+      {
+        "name": "datauy/IonicMapsBaseApp",
+        "stars": 0
+      },
+      {
+        "name": "datauy/mapa-verde",
+        "stars": 0
+      },
+      {
+        "name": "datauy/observatorioCEMPRE",
+        "stars": 0
+      },
+      {
+        "name": "datauy/Plantilla--NombreDeProyecto-Version-backSiAplica",
+        "stars": 0
+      },
+      {
+        "name": "datauy/privacidad",
+        "stars": 0
+      },
+      {
+        "name": "datauy/privacidad_en_uruguay",
+        "stars": 0
+      },
+      {
+        "name": "datauy/UTEC",
+        "stars": 0
+      },
+      {
+        "name": "datauy/UYnidades",
+        "stars": 0
+      },
+      {
+        "name": "davidmonterocrespo24/robot_desktop",
+        "stars": 0
+      },
+      {
+        "name": "davidmonterocrespo24/Security2",
+        "stars": 0
+      },
+      {
+        "name": "dcadenas/kelpie",
+        "stars": 0
+      },
+      {
+        "name": "dcadenas/nostrherd",
+        "stars": 0
+      },
+      {
+        "name": "dcadenas/privdm",
+        "stars": 0
+      },
+      {
+        "name": "dcadenas/state-pattern-py",
+        "stars": 0
+      },
+      {
+        "name": "eagerworks/ror_interview",
+        "stars": 0
+      },
+      {
+        "name": "eagerworks/rowdy",
+        "stars": 0
+      },
+      {
+        "name": "fdiaz/9punto5-2025",
+        "stars": 0
+      },
+      {
+        "name": "fdiaz/ioslove-2020",
+        "stars": 0
+      },
+      {
+        "name": "fdiaz/NSCoderMexico-2021",
+        "stars": 0
+      },
+      {
+        "name": "gonzalomelov/dw-calidad-aire-dockprom",
+        "stars": 0
+      },
+      {
+        "name": "gonzalomelov/goinspirexyz-landing",
+        "stars": 0
+      },
+      {
+        "name": "gonzalomelov/product-recommender",
+        "stars": 0
+      },
+      {
+        "name": "gonzalomelov/shopify-app",
+        "stars": 0
+      },
+      {
+        "name": "gonzalomelov/showcase01-all-usdc-transfers",
+        "stars": 0
+      },
+      {
+        "name": "gonzalomelov/simple",
+        "stars": 0
+      },
+      {
+        "name": "gonzalomelov/squid-mq-store",
+        "stars": 0
+      },
+      {
+        "name": "gonzalomelov/target-onchain-nfts-for-you",
+        "stars": 0
+      },
+      {
+        "name": "i5o/chat",
+        "stars": 0
+      },
+      {
+        "name": "i5o/followme",
+        "stars": 0
+      },
+      {
+        "name": "i5o/gci-tasks-manager",
+        "stars": 0
+      },
+      {
+        "name": "i5o/Google-Code-In-Bot",
+        "stars": 0
+      },
+      {
+        "name": "i5o/install-extensions",
+        "stars": 0
+      },
+      {
+        "name": "i5o/letters",
+        "stars": 0
+      },
+      {
+        "name": "i5o/log",
+        "stars": 0
+      },
+      {
+        "name": "i5o/lyne-activity",
+        "stars": 0
+      },
+      {
+        "name": "i5o/numbers",
+        "stars": 0
+      },
+      {
+        "name": "i5o/openshot-sugar",
+        "stars": 0
+      },
+      {
+        "name": "i5o/slider-puzzle",
+        "stars": 0
+      },
+      {
+        "name": "i5o/spirolaterals",
+        "stars": 0
+      },
+      {
+        "name": "i5o/sugar-putlocker",
+        "stars": 0
+      },
+      {
+        "name": "i5o/triples",
+        "stars": 0
+      },
+      {
+        "name": "i5o/typing-turtle",
+        "stars": 0
+      },
+      {
+        "name": "i5o/xo-retroscope",
+        "stars": 0
+      },
+      {
+        "name": "itaybre/CocoapodsExploit",
+        "stars": 0
+      },
+      {
+        "name": "jpmonettas/cars-router",
+        "stars": 0
+      },
+      {
+        "name": "jpmonettas/clj-mqtt-component",
+        "stars": 0
+      },
+      {
+        "name": "jpmonettas/live-arena",
+        "stars": 0
+      },
+      {
+        "name": "jpmonettas/lock-manager",
+        "stars": 0
+      },
+      {
+        "name": "jpmonettas/mambobox-core",
+        "stars": 0
+      },
+      {
+        "name": "jpmonettas/mambobox-mobile",
+        "stars": 0
+      },
+      {
+        "name": "jpmonettas/pinocchio",
+        "stars": 0
+      },
+      {
+        "name": "jpmonettas/twitter-digest",
+        "stars": 0
+      },
+      {
+        "name": "ladiaria/django-amp-readerid",
+        "stars": 0
+      },
+      {
+        "name": "ladiaria/utopia-cms-library",
+        "stars": 0
+      },
+      {
+        "name": "ladiaria/utopia-cms-liveblog",
+        "stars": 0
+      },
+      {
+        "name": "Light-it-labs/laravel-langfuse",
+        "stars": 0
+      },
+      {
+        "name": "luciofm/HeapDetector",
+        "stars": 0
+      },
+      {
+        "name": "luciofm/LiquidDemocracy",
+        "stars": 0
+      },
+      {
+        "name": "luciofm/luciofm.github.io",
+        "stars": 0
+      },
+      {
+        "name": "luciofm/x-to-xcancel",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/annoying",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/atom-bubbles",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/atom-dependencies",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/atom-rails-i18n",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/atom-tmux-terminal",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/chlorine-koans",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/clojure-beautiful-api-example",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/matcher",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/microcosmos",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/microcosmos-kafka",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/microscope-schema-logger",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/nrepl-js",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/organizer",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/pink-panther",
+        "stars": 0
+      },
+      {
+        "name": "mauricioszabo/relational-clojure",
+        "stars": 0
+      },
+      {
+        "name": "MauroEldritch/commissar",
+        "stars": 0
+      },
+      {
+        "name": "MauroEldritch/commissar-canary",
+        "stars": 0
+      },
+      {
+        "name": "natydasilva/GSOC2017-metawrite",
+        "stars": 0
+      },
+      {
+        "name": "natydasilva/PPforestViz",
+        "stars": 0
+      },
+      {
+        "name": "natydasilva/shinyPPforest",
+        "stars": 0
+      },
+      {
+        "name": "natydasilva/SpICE",
+        "stars": 0
+      },
+      {
+        "name": "omab/actions-test",
+        "stars": 0
+      },
+      {
+        "name": "omab/docker-pyenv-tox",
+        "stars": 0
+      },
+      {
+        "name": "omab/laptop-bootstrap",
+        "stars": 0
+      },
+      {
+        "name": "omab/less-watch",
+        "stars": 0
+      },
+      {
+        "name": "omab/psa-geekout-src",
+        "stars": 0
+      },
+      {
+        "name": "omab/psa-talk",
+        "stars": 0
+      },
+      {
+        "name": "omab/semplice",
+        "stars": 0
+      },
+      {
+        "name": "omab/simpless-docker",
+        "stars": 0
+      },
+      {
+        "name": "omab/throw",
+        "stars": 0
+      },
+      {
+        "name": "pln-fing-udelar/prolog_problems",
+        "stars": 0
+      },
+      {
+        "name": "pote/rakefile",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/athena-health-client-php",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/cabolabs-cloud-manager",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/cabolabs-ehrserver-integrations",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/cabolabs-ehrserver-showcase",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/cabolabs-emr-framework",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/cabolabs-file-loadehr",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/cabolabs-isis-ejemplos",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/cabolabs-loadehr",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/contact-services",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/date_tests",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/edu-openehr-templates",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/FightingGame",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/geo-data-tests",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/grails-constraints-test",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/grails-security-stateless-ng",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/grails-simple-auth",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/groovy_xml",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/jquery-loading-button",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/jsInlineConfirm",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/json-viewer-xl",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/linkfix",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/mysql-fiddle",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/notes",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/openehr-cnf-tests-groovy",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/openehr-cnf-tests-java",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/openehr-electronic-signature",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/openehr-es-cms",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/openehr-web",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/patient-monitoring-dashboard",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/PhBasic",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/PhLogger",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/qr",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/RPI3-RF",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/simple-security",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/spock-vscode-theme",
+        "stars": 0
+      },
+      {
+        "name": "ppazos/sql-lint",
+        "stars": 0
+      },
+      {
+        "name": "qualabs/delightful-player-server",
+        "stars": 0
+      },
+      {
+        "name": "qualabs/live-streaming-latency-sync",
+        "stars": 0
+      },
+      {
+        "name": "qualabs/monitoring-agent-demo",
+        "stars": 0
+      },
+      {
+        "name": "qualabs/moq-x264",
+        "stars": 0
+      },
+      {
+        "name": "qualabs/shaka-player-cmcd-v2-plugin",
+        "stars": 0
+      },
+      {
+        "name": "qualabs/videojs-delightful-player",
+        "stars": 0
+      },
+      {
+        "name": "santimattius/cmp-book-playground",
+        "stars": 0
+      },
+      {
+        "name": "santimattius/swift-for-android-pricing-engine",
+        "stars": 0
+      },
+      {
+        "name": "somnio-software/somnio-ai-solutions",
+        "stars": 0
+      },
+      {
+        "name": "spastorino/intro-to-rust",
+        "stars": 0
+      },
+      {
+        "name": "spastorino/nvim",
+        "stars": 0
+      },
+      {
+        "name": "tchnorider/leetcode_problems",
+        "stars": 0
+      },
+      {
+        "name": "thisisqubika/ai-mast-challenge-promptazo",
+        "stars": 0
+      },
+      {
+        "name": "thisisqubika/angus-router",
+        "stars": 0
+      },
+      {
+        "name": "thisisqubika/angus-sdoc",
+        "stars": 0
+      },
+      {
+        "name": "thisisqubika/ios-dojo",
+        "stars": 0
+      },
+      {
+        "name": "tpiaggio/nextjs-admin-dashboard",
+        "stars": 0
+      },
+      {
+        "name": "tpiaggio/skycare-concierge",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/2025-reto-BASF-EQ1",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/2025-reto-BASF-EQ3",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/2025-reto-BASF-EQ4",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/2026-Desarrollo-Seguro",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/CompLogicasAle",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/Compuertas-L-gicas",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/Compuertas-Logicas",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/LOGIC_GATES_START",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/owasp-file-upload-plugin",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/owasp-n8n-plugin",
+        "stars": 0
+      },
+      {
+        "name": "ucudal/PII_202602_final_m2",
+        "stars": 0
+      },
+      {
+        "name": "UruBots/donkey-car-5-jetson-nano",
+        "stars": 0
+      },
+      {
+        "name": "UruBots/donkeycar-colab-training",
+        "stars": 0
+      },
+      {
+        "name": "UruBots/open_manipulator",
+        "stars": 0
+      },
+      {
+        "name": "UruBots/open_manipulator_msgs",
+        "stars": 0
+      },
+      {
+        "name": "UruBots/robbie-at-home",
+        "stars": 0
+      },
+      {
+        "name": "UruBots/robotis_manipulator",
+        "stars": 0
+      },
+      {
+        "name": "UruBots/urg_node2",
+        "stars": 0
+      },
+      {
+        "name": "wyeworks/ember-bluetooth",
+        "stars": 0
+      },
+      {
+        "name": "wyeworks/figma-to-astro-pipeline",
+        "stars": 0
+      },
+      {
+        "name": "wyeworks/wyvern",
+        "stars": 0
+      },
+      {
+        "name": "yetanotherco/actions",
+        "stars": 0
+      },
+      {
+        "name": "yetanotherco/gnark-crypto",
+        "stars": 0
+      },
+      {
+        "name": "yetanotherco/Plonky3",
+        "stars": 0
+      },
+      {
+        "name": "yetanotherco/rust",
+        "stars": 0
+      },
+      {
+        "name": "yetanotherco/scripts",
+        "stars": 0
+      },
+      {
+        "name": "yetanotherco/zk_sudoku",
+        "stars": 0
+      }
+    ]
+  }
+}
