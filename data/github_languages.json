@@ -1,10 +1,10 @@
 {
   "source": "github-languages",
-  "generated_at": "2027-01-02T00:10:22.646Z",
+  "generated_at": "2027-01-02T04:54:38.914Z",
   "totals": {
-    "JavaScript": 262448,
-    "HTML": 121817,
-    "CSS": 49323,
+    "JavaScript": 274576,
+    "HTML": 122329,
+    "CSS": 49770,
     "PowerShell": 77811,
     "C#": 13986,
     "Python": 5506,
@@ -13,11 +13,11 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 262448
+      "bytes": 274576
     },
     {
       "name": "HTML",
-      "bytes": 121817
+      "bytes": 122329
     },
     {
       "name": "PowerShell",
@@ -25,7 +25,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 49323
+      "bytes": 49770
     },
     {
       "name": "C#",
